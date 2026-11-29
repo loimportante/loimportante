@@ -1,19 +1,36 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:03",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Economía",
-      "titulo": "YPF y socios firman la megainversión para la planta de gas licuado en Río Negro",
+      "categoria": "Clima",
+      "titulo": "Triple alerta por fuertes tormentas y vientos para Bahía Blanca y la región",
       "resumen": [
-        "YPF, Eni y XRG rubricarán el acuerdo de inversión final por 50.750 millones de dólares para exportar gas de Vaca Muerta. El proyecto se radicará en Punta Colorada y no en Bahía Blanca, con desembolsos previstos de casi 15.000 millones en los primeros dos años."
+        "El Servicio Meteorológico Nacional emitió un alerta amarillo por tormentas y viento para Bahía Blanca y sus alrededores, luego de una jornada en la que la ciudad encabezó el ranking nacional de temperaturas al superar los 37 grados."
       ],
       "fuentes": [
         {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-11-29-15-34-0-el-tiempo-no-da-respiro-doble-alerta-por-tormentas-para-bahia-y-la-zona"
         },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/hay-alerta-amarilla-en-nuestra-zona-para-esta-noche-y-para-manana/"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/11/29/con-mas-de-37-grados-bahia-vuelve-a-ser-la-ciudad-mas-calurosa-del-pais-n533248/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "YPF y sus socios firman la megainversión de GNL que se radicará en Río Negro",
+      "resumen": [
+        "YPF, la italiana Eni y la emiratí XRG sellarán la inversión final de 50.750 millones de dólares para el proyecto Argentina LNG en Punta Colorada, confirmando que la planta no se instalará en Bahía Blanca. La iniciativa prevé desembolsos iniciales por casi 15.000 millones de dólares."
+      ],
+      "fuentes": [
         {
           "medio": "La Nueva",
           "url": "https://www.lanueva.com/nota/2026-11-29-17-1-0-para-punta-colorada-y-no-para-bahia-blanca-manana-se-firma-el-megaproyecto-argentina-lng"
@@ -28,7 +45,7 @@
       "categoria": "Sociedad",
       "titulo": "Un estudio advierte que siete de cada diez trabajadores no cubren la canasta básica",
       "resumen": [
-        "Un informe del Instituto Gino Germani de la UBA advirtió sobre el deterioro de los salarios en el país y señaló que el 72% de los empleados argentinos no logra cubrir el costo de una canasta básica familiar, lo que refleja un fuerte avance de la precarización laboral."
+        "Un informe del Instituto Gino Germani de la Universidad de Buenos Aires reveló que el 72% de los empleados en la Argentina no percibe ingresos suficientes para cubrir la canasta básica familiar, dando cuenta de un fuerte deterioro salarial y el avance de la precarización laboral."
       ],
       "fuentes": [
         {
@@ -43,9 +60,9 @@
     },
     {
       "categoria": "Servicios",
-      "titulo": "El Concejo Deliberante analiza una reestructuración del transporte urbano en Bahía",
+      "titulo": "Proyectan cambios en los recorridos y ramales del transporte público en Bahía",
       "resumen": [
-        "Ingresó al Concejo Deliberante una propuesta para rediseñar el sistema de colectivos en la ciudad. El proyecto incluye modificaciones a varios de los recorridos vigentes, una redistribución de trazas y el agregado de nuevos ramales para los usuarios bahienses."
+        "Ingresó al Concejo Deliberante una propuesta para reconfigurar el sistema de transporte público urbano en la ciudad. El proyecto en análisis incluye modificaciones en varios de los recorridos actuales de los colectivos, redistribución de trazas y la creación de nuevos ramales."
       ],
       "fuentes": [
         {
@@ -55,44 +72,23 @@
       ]
     },
     {
-      "categoria": "Clima",
-      "titulo": "Rige un doble alerta por tormentas en Bahía Blanca tras registrar calor récord",
-      "resumen": [
-        "Luego de ubicarse como la ciudad más calurosa del país con registros superiores a los 37 grados, el Servicio Meteorológico Nacional emitió un doble alerta por tormentas para Bahía Blanca y la región, previendo precipitaciones que traerán alivio térmico."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-29-15-34-0-el-tiempo-no-da-respiro-doble-alerta-por-tormentas-para-bahia-y-la-zona"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/11/29/con-mas-de-37-grados-bahia-vuelve-a-ser-la-ciudad-mas-calurosa-del-pais-n533248/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/hay-alerta-amarilla-en-nuestra-zona-para-esta-noche-y-para-manana/"
-        }
-      ]
-    },
-    {
       "categoria": "Mundo",
       "titulo": "El Partido Popular ganó las elecciones en España y podría formar gobierno con Vox",
       "resumen": [
-        "En una jornada electoral con concurrencia récord a las urnas, el Partido Popular de Alberto Núñez Feijóo fue el más votado y alcanzó una mayoría suficiente junto a Vox para asumir el gobierno, desplazando al socialista Pedro Sánchez tras ocho años de mandato."
+        "El Partido Popular de Alberto Núñez Feijóo superó los 130 escaños y venció al PSOE de Pedro Sánchez en los comicios generales. Con los resultados obtenidos junto a la fuerza Vox, la centroderecha alcanza la mayoría parlamentaria suficiente para desplazar al actual gobierno español."
       ],
       "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/"
-        },
         {
           "medio": "Ámbito",
           "url": "https://www.ambito.com/elecciones-espana-el-partido-popular-y-el-psoe-batallan-cabeza-cabeza-el-primer-lugar-n6350545"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/el-pp-fue-el-partido-mas-votado-en-espana/"
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-11-29-19-28-0-milei-celebro-el-resultado-de-las-elecciones-de-espana-gano-la-libertad-perdio-el-socialismo"
         }
       ]
     }
