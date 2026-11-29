@@ -1,14 +1,26 @@
 {
-  "fecha": "Sábado 28 de noviembre de 2026",
-  "actualizado": "19:27",
+  "fecha": "Domingo 29 de noviembre de 2026",
+  "actualizado": "08:08",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Clima",
-      "titulo": "Rige alerta amarilla en Bahía Blanca por temperaturas cercanas a los 38 grados y tormentas",
+      "categoria": "Economía",
+      "titulo": "ANSES confirmó cómo se cobrarán las jubilaciones con aumento, bono y aguinaldo",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió un aviso por calor extremo y el desarrollo de tormentas aisladas para la ciudad.",
-        "Se esperan máximas de entre 37 y 38 grados, con mayor probabilidad de precipitaciones durante la tarde y la noche."
+        "A partir del 9 de diciembre, los jubilados percibirán sus haberes con la actualización correspondiente, a la que se sumarán el bono extraordinario y la segunda cuota del sueldo anual complementario. El esquema contempla modificaciones tanto para quienes cobran la mínima como para los haberes máximos."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/anses-como-cambian-las-jubilaciones-desde-el-9-de-diciembre-con-aumento-bono-y-aguinaldo/"
+        }
+      ]
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Rige una alerta amarilla por calor extremo y tormentas en Bahía Blanca",
+      "resumen": [
+        "El Servicio Meteorológico Nacional advirtió sobre condiciones climáticas adversas en la ciudad y la región, con registros térmicos que se ubican entre los 36 y 38 grados. El aviso comprende la probabilidad de tormentas para la tarde y la noche, por lo que rigen recomendaciones oficiales de prevención."
       ],
       "fuentes": [
         {
@@ -16,87 +28,37 @@
           "url": "https://www.lanueva.com/nota/2026-11-28-8-14-0-con-38-grados-de-maxima-bahia-blanca-espera-tormentas-y-rige-una-alerta-amarilla"
         },
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/11/sabado-de-alerta-amarilla-en-la-ciudad/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/11/28/se-esperan-36-grados-para-este-domingo-y-rige-una-alerta-amarilla-por-tormentas-n533169/"
         },
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/11/27/panorama-meteorologico-para-bahia-blanca-por-alerta-amarilla/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "El Tribunal del Mar rechazó frenar la explotación petrolera en Malvinas",
-      "resumen": [
-        "El organismo internacional desestimó por 18 votos a 3 la medida cautelar que presentó Argentina para suspender de forma provisoria el proyecto Sea Lion en la Cuenca Malvinas Norte.",
-        "Pese al revés, el Gobierno remarcó que el tribunal admitió la existencia de la disputa de soberanía y anunció nuevas sanciones contra accionistas de la firma a cargo."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/energia/malvinas-el-tribunal-del-mar-decide-si-frena-el-proyecto-petrolero-sea-lion-n6350204"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/malvinas-tras-el-fallo-del-tribunal-del-mar-el-gobierno-va-por-nuevas-sanciones-contra-empresas-y-fondos/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "El Gobierno oficializó la convocatoria a sesiones extraordinarias en el Congreso",
-      "resumen": [
-        "A través de un decreto publicado en el Boletín Oficial, el Poder Ejecutivo llamó a sesionar a ambas cámaras entre el 1 y el 31 de diciembre.",
-        "El temario incluye once iniciativas, con foco principal en el tratamiento del Presupuesto, la suspensión de las elecciones primarias (PASO) y proyectos vinculados a la soberanía."
-      ],
-      "fuentes": [
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/el-gobierno-confirmo-el-llamado-sesiones-extraordinarias-cuales-son-los-proyectos-que-tratara-el-congreso-n6350334"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-28-10-13-0-se-oficializo-el-llamado-a-sesiones-para-tratar-el-presupuesto-2027-y-la-suspension-de-las-paso"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/quedo-oficializado-el-llamado-a-sesiones-extraordinarias-para-tratar-presupuesto-y-suspension-de-las-paso/"
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-29-de-noviembre-las-provincias-nid29112026/"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Susbielles criticó a la gestión anterior al recorrer las obras de desagüe en Villa Mitre",
+      "titulo": "Avanza una obra clave de desagües pluviales para cinco barrios de la ciudad",
       "resumen": [
-        "El intendente de Bahía Blanca supervisó los trabajos del recambio de pluviales en el sector de las Cinco Esquinas y apuntó contra el gobierno de Héctor Gay.",
-        "El jefe comunal exhibió la diferencia en el diámetro de los caños actuales respecto de los instalados en la obra original y calificó de burros a los responsables de esa etapa."
+        "Con una inversión superior a los 7.000 millones de pesos, el Municipio ejecuta tareas de recambio de tuberías y pluviales en Villa Mitre y áreas cercanas. Los trabajos buscan solucionar deficiencias históricas de escurrimiento en sectores críticos como las Cinco Esquinas tras las inundaciones."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-28-18-16-0-obra-en-las-cinco-esquinas-susbielles-le-dijo-burros-a-la-gestion-anterior"
+          "url": "https://www.lanueva.com/nota/2026-11-29-5-0-49-despues-de-la-inundacion-una-obra-clave-para-cinco-barrios"
         },
         {
           "medio": "BVC Noticias",
           "url": "https://bvcnoticias.com.ar/2026/11/como-carajos-no-se-iba-a-inundar-burros-dijo-susbielles-en-la-obra-de-villa-mitre/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/obra-en-villa-mitre-susbielles-tildo-de-burros-a-la-gestion-de-gay/"
         }
       ]
     },
     {
       "categoria": "Salud",
-      "titulo": "El Municipio organizará 23 jornadas de testeo gratuito de VIH y sífilis",
+      "titulo": "Realizarán jornadas de testeo gratuito de VIH y sífilis en centros de salud",
       "resumen": [
-        "En el marco del Día Mundial de la Respuesta al VIH, la Secretaría de Salud brindará controles sin costo en más de 20 centros de salud y unidades sanitarias de la ciudad.",
-        "La atención se llevará adelante a lo largo de cinco días y se realizará por orden de llegada para quienes deseen someterse a los análisis preventivos."
+        "En el marco del Día Mundial de la Respuesta al VIH, la Secretaría de Salud bahiense pondrá en marcha una campaña de detección de cinco días de duración. Los controles se realizarán sin costo y por orden de llegada en más de 20 centros de salud y unidades sanitarias de la ciudad."
       ],
       "fuentes": [
         {
@@ -104,12 +66,33 @@
           "url": "https://www.lanueva.com/nota/2026-11-28-16-49-0-el-municipio-realizara-23-jornadas-de-testeo-de-vih-gratuitas"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-dia-mundial-de-la-respuesta-al-vih-el-municipio-realizara-23-jornadas-de-testeo-gratuitas/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/11/28/dia-mundial-de-la-respuesta-al-vih-en-bahia-se-haran-23-jornadas-de-testeo-gratuitas-n533133/"
         },
         {
           "medio": "BVC Noticias",
           "url": "https://bvcnoticias.com.ar/2026/11/testeos-de-vih-gratis-toda-la-semana-en-distintos-lugares/"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "El Tribunal del Mar rechazó frenar la explotación petrolera británica en Malvinas",
+      "resumen": [
+        "Por 18 votos contra 3, el tribunal internacional desestimó el pedido argentino para suspender las tareas hidrocarburíferas en la Cuenca Malvina Norte. Tras el fallo, el Gobierno nacional repudió la decisión, valoró el reconocimiento de la disputa de soberanía e inició procesos de sanción contra accionistas del proyecto."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/malvinas-tras-el-fallo-del-tribunal-del-mar-el-gobierno-va-por-nuevas-sanciones-contra-empresas-y-fondos/"
+        },
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/11/28/el-gobierno-celebro-un-reconocimiento-del-tribunal-del-mar-por-la-disputa-con-reino-unido/"
         }
       ]
     }
