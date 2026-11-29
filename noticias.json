@@ -1,98 +1,98 @@
 {
   "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "08:08",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Economía",
-      "titulo": "ANSES confirmó cómo se cobrarán las jubilaciones con aumento, bono y aguinaldo",
+      "titulo": "YPF y socios firman la megainversión para la planta de gas licuado en Río Negro",
       "resumen": [
-        "A partir del 9 de diciembre, los jubilados percibirán sus haberes con la actualización correspondiente, a la que se sumarán el bono extraordinario y la segunda cuota del sueldo anual complementario. El esquema contempla modificaciones tanto para quienes cobran la mínima como para los haberes máximos."
+        "YPF, Eni y XRG rubricarán el acuerdo de inversión final por 50.750 millones de dólares para exportar gas de Vaca Muerta. El proyecto se radicará en Punta Colorada y no en Bahía Blanca, con desembolsos previstos de casi 15.000 millones en los primeros dos años."
       ],
       "fuentes": [
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/anses-como-cambian-las-jubilaciones-desde-el-9-de-diciembre-con-aumento-bono-y-aguinaldo/"
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/argentina-lng-manana-firma-la-mayor-inversion-privada-de-la-historia-argentina-nid29112026/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-11-29-17-1-0-para-punta-colorada-y-no-para-bahia-blanca-manana-se-firma-el-megaproyecto-argentina-lng"
+        },
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/energia/ypf-anunciara-la-mayor-inversion-la-historia-argentina-desembolsara-casi-us15000-millones-los-primeros-dos-anos-n6350493"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Un estudio advierte que siete de cada diez trabajadores no cubren la canasta básica",
+      "resumen": [
+        "Un informe del Instituto Gino Germani de la UBA advirtió sobre el deterioro de los salarios en el país y señaló que el 72% de los empleados argentinos no logra cubrir el costo de una canasta básica familiar, lo que refleja un fuerte avance de la precarización laboral."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/11/advierten-que-el-72-de-los-empleados-argentinos-no-llega-a-cubrir-la-canasta-basica/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "El Concejo Deliberante analiza una reestructuración del transporte urbano en Bahía",
+      "resumen": [
+        "Ingresó al Concejo Deliberante una propuesta para rediseñar el sistema de colectivos en la ciudad. El proyecto incluye modificaciones a varios de los recorridos vigentes, una redistribución de trazas y el agregado de nuevos ramales para los usuarios bahienses."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-11-29-5-0-49-como-sera-el-nuevo-sistema-de-transporte-publico-de-bahia"
         }
       ]
     },
     {
       "categoria": "Clima",
-      "titulo": "Rige una alerta amarilla por calor extremo y tormentas en Bahía Blanca",
+      "titulo": "Rige un doble alerta por tormentas en Bahía Blanca tras registrar calor récord",
       "resumen": [
-        "El Servicio Meteorológico Nacional advirtió sobre condiciones climáticas adversas en la ciudad y la región, con registros térmicos que se ubican entre los 36 y 38 grados. El aviso comprende la probabilidad de tormentas para la tarde y la noche, por lo que rigen recomendaciones oficiales de prevención."
+        "Luego de ubicarse como la ciudad más calurosa del país con registros superiores a los 37 grados, el Servicio Meteorológico Nacional emitió un doble alerta por tormentas para Bahía Blanca y la región, previendo precipitaciones que traerán alivio térmico."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-28-8-14-0-con-38-grados-de-maxima-bahia-blanca-espera-tormentas-y-rige-una-alerta-amarilla"
+          "url": "https://www.lanueva.com/nota/2026-11-29-15-34-0-el-tiempo-no-da-respiro-doble-alerta-por-tormentas-para-bahia-y-la-zona"
         },
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/11/28/se-esperan-36-grados-para-este-domingo-y-rige-una-alerta-amarilla-por-tormentas-n533169/"
+          "url": "https://www.labrujula24.com/notas/2026/11/29/con-mas-de-37-grados-bahia-vuelve-a-ser-la-ciudad-mas-calurosa-del-pais-n533248/"
         },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/hay-alerta-amarilla-en-nuestra-zona-para-esta-noche-y-para-manana/"
+        }
+      ]
+    },
+    {
+      "categoria": "Mundo",
+      "titulo": "El Partido Popular ganó las elecciones en España y podría formar gobierno con Vox",
+      "resumen": [
+        "En una jornada electoral con concurrencia récord a las urnas, el Partido Popular de Alberto Núñez Feijóo fue el más votado y alcanzó una mayoría suficiente junto a Vox para asumir el gobierno, desplazando al socialista Pedro Sánchez tras ocho años de mandato."
+      ],
+      "fuentes": [
         {
           "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/sociedad/hay-alerta-amarilla-por-tormentas-y-calor-extremo-para-este-domingo-29-de-noviembre-las-provincias-nid29112026/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Avanza una obra clave de desagües pluviales para cinco barrios de la ciudad",
-      "resumen": [
-        "Con una inversión superior a los 7.000 millones de pesos, el Municipio ejecuta tareas de recambio de tuberías y pluviales en Villa Mitre y áreas cercanas. Los trabajos buscan solucionar deficiencias históricas de escurrimiento en sectores críticos como las Cinco Esquinas tras las inundaciones."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-29-5-0-49-despues-de-la-inundacion-una-obra-clave-para-cinco-barrios"
+          "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/"
         },
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/11/como-carajos-no-se-iba-a-inundar-burros-dijo-susbielles-en-la-obra-de-villa-mitre/"
-        }
-      ]
-    },
-    {
-      "categoria": "Salud",
-      "titulo": "Realizarán jornadas de testeo gratuito de VIH y sífilis en centros de salud",
-      "resumen": [
-        "En el marco del Día Mundial de la Respuesta al VIH, la Secretaría de Salud bahiense pondrá en marcha una campaña de detección de cinco días de duración. Los controles se realizarán sin costo y por orden de llegada en más de 20 centros de salud y unidades sanitarias de la ciudad."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-28-16-49-0-el-municipio-realizara-23-jornadas-de-testeo-de-vih-gratuitas"
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/elecciones-espana-el-partido-popular-y-el-psoe-batallan-cabeza-cabeza-el-primer-lugar-n6350545"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/11/28/dia-mundial-de-la-respuesta-al-vih-en-bahia-se-haran-23-jornadas-de-testeo-gratuitas-n533133/"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/11/testeos-de-vih-gratis-toda-la-semana-en-distintos-lugares/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "El Tribunal del Mar rechazó frenar la explotación petrolera británica en Malvinas",
-      "resumen": [
-        "Por 18 votos contra 3, el tribunal internacional desestimó el pedido argentino para suspender las tareas hidrocarburíferas en la Cuenca Malvina Norte. Tras el fallo, el Gobierno nacional repudió la decisión, valoró el reconocimiento de la disputa de soberanía e inició procesos de sanción contra accionistas del proyecto."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-tribunal-del-mar-rechazo-el-pedido-argentino-para-frenar-la-explotacion-petrolera-en-malvinas/"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/malvinas-tras-el-fallo-del-tribunal-del-mar-el-gobierno-va-por-nuevas-sanciones-contra-empresas-y-fondos/"
-        },
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/11/28/el-gobierno-celebro-un-reconocimiento-del-tribunal-del-mar-por-la-disputa-con-reino-unido/"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/el-pp-fue-el-partido-mas-votado-en-espana/"
         }
       ]
     }
