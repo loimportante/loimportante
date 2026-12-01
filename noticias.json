@@ -1,78 +1,86 @@
 {
   "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "08:02",
+  "actualizado": "19:27",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Economía",
-      "titulo": "El Gobierno oficializó el aumento del 2,17% para jubilaciones y asignaciones",
+      "categoria": "Servicios",
+      "titulo": "ABSA anunció un corte de agua de 36 horas en gran parte de Bahía Blanca",
       "resumen": [
-        "La suba regirá a partir de diciembre en base al índice de inflación de octubre. Con esta actualización, el haber mínimo previsional superará los 453 mil pesos, cifra que no incluye el bono extraordinario de 70 mil pesos ni el medio aguinaldo."
+        "La prestataria informó que interrumpirá el suministro por un lapso de 36 horas en una amplia zona de la ciudad, por lo que se recomienda a los usuarios extremar el cuidado del recurso."
+      ],
+      "fuentes": [
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/absa-anuncio-un-nuevo-corte-de-36-horas-para-gran-parte-de-la-ciudad/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "Comenzó a regir el Fondo de Asistencia Laboral para el pago de indemnizaciones",
+      "resumen": [
+        "El nuevo esquema de la reforma laboral alcanza a unos 5,8 millones de trabajadores registrados del sector privado. Establece aportes mensuales obligatorios para las empresas con el objetivo de constituir fondos de reserva para cesantías."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/01/el-gobierno-oficializa-suba-de-jubilaciones-y-asignaciones-para-diciembre-n533527/"
+          "url": "https://www.labrujula24.com/notas/2026/12/01/fondo-de-asistencia-laboral-como-se-pagaran-las-indemnizaciones-y-que-pasara-con-los-juicios-n533635/"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/quedo-oficializado-el-aumento-de-las-jubilaciones-y-asignaciones-para-diciembre/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/comienza-a-regir-el-fondo-de-reserva-para-despidos-de-la-reforma-laboral-como-funciona/"
+        },
+        {
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/economia/reforma-laboral-articulos-vigentes-todavia-encuentran-frenados-justicia_0_GVxbMuHPei.html"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "Oficializaron las nuevas tarifas de luz y gas para el mes de diciembre",
+      "titulo": "ANSES oficializó una suba del 2,17% para jubilaciones y asignaciones en diciembre",
       "resumen": [
-        "La Secretaría de Energía confirmó los cuadros tarifarios para el último mes del año. Las boletas de gas natural registrarán un aumento del 2,26% en todo el país, mientras que en el servicio eléctrico se implementó una ampliación en el bloque de consumo con subsidio."
+        "El organismo previsional formalizó el incremento correspondiente al último mes del año en función del índice de inflación de octubre. La medida abarca haberes de jubilados, pensionados y los montos de asignaciones familiares."
       ],
       "fuentes": [
         {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/economia/el-gobierno-oficializo-las-nuevas-tarifas-de-luz-y-gas-de-diciembre-cuanto-habra-que-pagar-aaMBK9u7LKMd"
-        }
-      ]
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Rige un alerta amarillo por fuertes vientos en Bahía Blanca y la zona",
-      "resumen": [
-        "El Servicio Meteorológico Nacional emitió una advertencia para la tarde y noche de este martes en la ciudad y el sudoeste bonaerense. Se pronostican vientos del sector sur con ráfagas que podrían alcanzar hasta los 70 kilómetros por hora."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-30-18-58-0-viento-lluvia-y-granizo-ratifican-los-alertas-para-bahia-blanca-y-el-sudoeste-bonaerense"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/alerta-amarillo-por-viento-para-la-tarde-noche-de-hoy/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "Piden cuidar el agua en General Cerri por la rotura de un acueducto",
-      "resumen": [
-        "Un grupo de operarios que instalaba fibra óptica provocó la rotura de la cañería principal que abastece a la localidad. La empresa prestataria evalúa la gravedad de los daños y solicitó a los vecinos reducir el consumo hasta que el servicio quede normalizado."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-30-21-23-0-general-cerri-se-rompio-el-acueducto-que-abastece-a-la-localidad-y-piden-cuidar-el-agua"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/anses-oficializo-la-suba-en-jubilaciones-y-asignaciones-para-diciembre/"
         }
       ]
     },
     {
       "categoria": "Salud",
-      "titulo": "Advierten en Bahía Blanca por el aumento de casos de VIH y sífilis",
+      "titulo": "Operativo de vacunación antirrábica tras hallar un murciélago infectado en Bahía Blanca",
       "resumen": [
-        "El secretario de Salud municipal, Federico Bugatti, alertó sobre el crecimiento en los diagnósticos de estas infecciones de transmisión sexual en el distrito y remarcó las dificultades generadas por la falta de insumos provistos por el Gobierno nacional."
+        "Salud y Bienestar Animal confirmó un caso positivo de rabia en un murciélago que tuvo contacto con animales domésticos. Se desplegará una campaña preventiva y gratuita en un radio de 200 metros entre los barrios Bosque Alto y Mirasoles."
       ],
       "fuentes": [
         {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/advierten-sobre-el-aumento-de-casos-de-vih-y-sifilis-y-destacan-la-falta-de-insumos-nacionales/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-1-13-18-0-caso-positivo-de-rabia-en-murcielago-operativo-preventivo-entre-bosque-alto-y-mirasoles"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/01/detectaron-un-murcielago-con-rabia-y-realizaran-un-operativo-de-vacunacion-en-dos-barrios-de-bahia-n533619/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-alertan-por-un-caso-de-rabia-en-la-ciudad-y-realizaran-una-vacunacion-casa-por-casa-en-dos-barrios/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "YPF, Eni y XRG habilitaron el inicio del proyecto Argentina LNG",
+      "resumen": [
+        "Las tres compañías firmaron la decisión final de inversión para avanzar con el desarrollo de la iniciativa energética, que prevé desembolsos estimados por 51.000 millones de dólares durante su ejecución."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/negocios/ypf-eni-y-xrg-habilitaron-el-inicio-del-proyecto-energetico-mas-importante-la-historia-argentina-n6351289"
         }
       ]
     }
