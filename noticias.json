@@ -1,94 +1,78 @@
 {
-  "fecha": "Domingo 29 de noviembre de 2026",
-  "actualizado": "20:03",
+  "fecha": "Martes 1 de diciembre de 2026",
+  "actualizado": "08:02",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Clima",
-      "titulo": "Triple alerta por fuertes tormentas y vientos para Bahía Blanca y la región",
+      "categoria": "Economía",
+      "titulo": "El Gobierno oficializó el aumento del 2,17% para jubilaciones y asignaciones",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió un alerta amarillo por tormentas y viento para Bahía Blanca y sus alrededores, luego de una jornada en la que la ciudad encabezó el ranking nacional de temperaturas al superar los 37 grados."
+        "La suba regirá a partir de diciembre en base al índice de inflación de octubre. Con esta actualización, el haber mínimo previsional superará los 453 mil pesos, cifra que no incluye el bono extraordinario de 70 mil pesos ni el medio aguinaldo."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-29-15-34-0-el-tiempo-no-da-respiro-doble-alerta-por-tormentas-para-bahia-y-la-zona"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/01/el-gobierno-oficializa-suba-de-jubilaciones-y-asignaciones-para-diciembre-n533527/"
         },
         {
           "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/hay-alerta-amarilla-en-nuestra-zona-para-esta-noche-y-para-manana/"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/11/29/con-mas-de-37-grados-bahia-vuelve-a-ser-la-ciudad-mas-calurosa-del-pais-n533248/"
+          "url": "https://frenteacano.com.ar/quedo-oficializado-el-aumento-de-las-jubilaciones-y-asignaciones-para-diciembre/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "YPF y sus socios firman la megainversión de GNL que se radicará en Río Negro",
+      "titulo": "Oficializaron las nuevas tarifas de luz y gas para el mes de diciembre",
       "resumen": [
-        "YPF, la italiana Eni y la emiratí XRG sellarán la inversión final de 50.750 millones de dólares para el proyecto Argentina LNG en Punta Colorada, confirmando que la planta no se instalará en Bahía Blanca. La iniciativa prevé desembolsos iniciales por casi 15.000 millones de dólares."
+        "La Secretaría de Energía confirmó los cuadros tarifarios para el último mes del año. Las boletas de gas natural registrarán un aumento del 2,26% en todo el país, mientras que en el servicio eléctrico se implementó una ampliación en el bloque de consumo con subsidio."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-29-17-1-0-para-punta-colorada-y-no-para-bahia-blanca-manana-se-firma-el-megaproyecto-argentina-lng"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/energia/ypf-anunciara-la-mayor-inversion-la-historia-argentina-desembolsara-casi-us15000-millones-los-primeros-dos-anos-n6350493"
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/economia/el-gobierno-oficializo-las-nuevas-tarifas-de-luz-y-gas-de-diciembre-cuanto-habra-que-pagar-aaMBK9u7LKMd"
         }
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "Un estudio advierte que siete de cada diez trabajadores no cubren la canasta básica",
+      "categoria": "Clima",
+      "titulo": "Rige un alerta amarillo por fuertes vientos en Bahía Blanca y la zona",
       "resumen": [
-        "Un informe del Instituto Gino Germani de la Universidad de Buenos Aires reveló que el 72% de los empleados en la Argentina no percibe ingresos suficientes para cubrir la canasta básica familiar, dando cuenta de un fuerte deterioro salarial y el avance de la precarización laboral."
+        "El Servicio Meteorológico Nacional emitió una advertencia para la tarde y noche de este martes en la ciudad y el sudoeste bonaerense. Se pronostican vientos del sector sur con ráfagas que podrían alcanzar hasta los 70 kilómetros por hora."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/crisis-salarial-siete-cada-diez-trabajadores-argentinos-no-cubren-la-canasta-basica-familiar-n6350542"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-11-30-18-58-0-viento-lluvia-y-granizo-ratifican-los-alertas-para-bahia-blanca-y-el-sudoeste-bonaerense"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/11/advierten-que-el-72-de-los-empleados-argentinos-no-llega-a-cubrir-la-canasta-basica/"
+          "url": "https://bvcnoticias.com.ar/2026/12/alerta-amarillo-por-viento-para-la-tarde-noche-de-hoy/"
         }
       ]
     },
     {
       "categoria": "Servicios",
-      "titulo": "Proyectan cambios en los recorridos y ramales del transporte público en Bahía",
+      "titulo": "Piden cuidar el agua en General Cerri por la rotura de un acueducto",
       "resumen": [
-        "Ingresó al Concejo Deliberante una propuesta para reconfigurar el sistema de transporte público urbano en la ciudad. El proyecto en análisis incluye modificaciones en varios de los recorridos actuales de los colectivos, redistribución de trazas y la creación de nuevos ramales."
+        "Un grupo de operarios que instalaba fibra óptica provocó la rotura de la cañería principal que abastece a la localidad. La empresa prestataria evalúa la gravedad de los daños y solicitó a los vecinos reducir el consumo hasta que el servicio quede normalizado."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-29-5-0-49-como-sera-el-nuevo-sistema-de-transporte-publico-de-bahia"
+          "url": "https://www.lanueva.com/nota/2026-11-30-21-23-0-general-cerri-se-rompio-el-acueducto-que-abastece-a-la-localidad-y-piden-cuidar-el-agua"
         }
       ]
     },
     {
-      "categoria": "Mundo",
-      "titulo": "El Partido Popular ganó las elecciones en España y podría formar gobierno con Vox",
+      "categoria": "Salud",
+      "titulo": "Advierten en Bahía Blanca por el aumento de casos de VIH y sífilis",
       "resumen": [
-        "El Partido Popular de Alberto Núñez Feijóo superó los 130 escaños y venció al PSOE de Pedro Sánchez en los comicios generales. Con los resultados obtenidos junto a la fuerza Vox, la centroderecha alcanza la mayoría parlamentaria suficiente para desplazar al actual gobierno español."
+        "El secretario de Salud municipal, Federico Bugatti, alertó sobre el crecimiento en los diagnósticos de estas infecciones de transmisión sexual en el distrito y remarcó las dificultades generadas por la falta de insumos provistos por el Gobierno nacional."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/elecciones-espana-el-partido-popular-y-el-psoe-batallan-cabeza-cabeza-el-primer-lugar-n6350545"
-        },
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/el-mundo/elecciones-espana-2026-en-vivo-sanchez-y-feijoo-disputan-la-presidencia-y-las-ultimas-noticias-del-nid29112026/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-11-29-19-28-0-milei-celebro-el-resultado-de-las-elecciones-de-espana-gano-la-libertad-perdio-el-socialismo"
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/advierten-sobre-el-aumento-de-casos-de-vih-y-sifilis-y-destacan-la-falta-de-insumos-nacionales/"
         }
       ]
     }
