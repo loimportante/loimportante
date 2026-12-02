@@ -1,47 +1,34 @@
 {
-  "fecha": "Martes 1 de diciembre de 2026",
-  "actualizado": "19:27",
+  "fecha": "Miércoles 2 de diciembre de 2026",
+  "actualizado": "08:04",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Servicios",
-      "titulo": "ABSA anunció un corte de agua de 36 horas en gran parte de Bahía Blanca",
+      "titulo": "Corte de agua de 36 horas afectará a gran parte de Bahía Blanca e Ingeniero White",
       "resumen": [
-        "La prestataria informó que interrumpirá el suministro por un lapso de 36 horas en una amplia zona de la ciudad, por lo que se recomienda a los usuarios extremar el cuidado del recurso."
+        "ABSA informó que a partir de la medianoche del jueves interrumpirá el servicio por trabajos en el acueducto de Brandsen y Napostá. La falta y baja presión de agua se extenderá durante 36 horas en una amplia zona que incluye el centro de la ciudad e Ingeniero White."
       ],
       "fuentes": [
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/absa-anuncio-un-nuevo-corte-de-36-horas-para-gran-parte-de-la-ciudad/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "Comenzó a regir el Fondo de Asistencia Laboral para el pago de indemnizaciones",
-      "resumen": [
-        "El nuevo esquema de la reforma laboral alcanza a unos 5,8 millones de trabajadores registrados del sector privado. Establece aportes mensuales obligatorios para las empresas con el objetivo de constituir fondos de reserva para cesantías."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/01/fondo-de-asistencia-laboral-como-se-pagaran-las-indemnizaciones-y-que-pasara-con-los-juicios-n533635/"
-        },
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/comienza-a-regir-el-fondo-de-reserva-para-despidos-de-la-reforma-laboral-como-funciona/"
+          "url": "https://360masnoticias.com/bahia-blanca-anuncian-un-corte-de-agua-de-36-horas-en-la-ciudad-que-barrios-seran-afectados/"
         },
         {
-          "medio": "Clarín",
-          "url": "https://www.clarin.com/economia/reforma-laboral-articulos-vigentes-todavia-encuentran-frenados-justicia_0_GVxbMuHPei.html"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-1-20-44-0-parte-de-bahia-tendra-escasez-y-baja-presion-de-agua-por-un-dia-y-medio"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/una-gran-parte-de-la-ciudad-vera-afectado-el-suministro-de-agua-por-trabajos-en-el-acueducto-brandsen/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "ANSES oficializó una suba del 2,17% para jubilaciones y asignaciones en diciembre",
+      "titulo": "ANSES confirmó un aumento del 2,17% para jubilaciones y asignaciones familiares",
       "resumen": [
-        "El organismo previsional formalizó el incremento correspondiente al último mes del año en función del índice de inflación de octubre. La medida abarca haberes de jubilados, pensionados y los montos de asignaciones familiares."
+        "El organismo oficializó una suba del 2,17% para los haberes de diciembre de jubilados y pensionados, en sintonía con la inflación de octubre. La medida también abarca los montos de las asignaciones familiares y actualiza los límites de ingresos de los grupos familiares."
       ],
       "fuentes": [
         {
@@ -52,35 +39,56 @@
     },
     {
       "categoria": "Salud",
-      "titulo": "Operativo de vacunación antirrábica tras hallar un murciélago infectado en Bahía Blanca",
+      "titulo": "Operativo de vacunación antirrábica tras detectarse un caso positivo en un murciélago",
       "resumen": [
-        "Salud y Bienestar Animal confirmó un caso positivo de rabia en un murciélago que tuvo contacto con animales domésticos. Se desplegará una campaña preventiva y gratuita en un radio de 200 metros entre los barrios Bosque Alto y Mirasoles."
+        "El Municipio inició un operativo preventivo de vacunación antirrábica casa por casa luego de confirmarse un murciélago con rabia que tuvo contacto con animales domésticos. Las tareas abarcan un radio de 200 metros entre los barrios Bosque Alto y Mirasoles."
       ],
       "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-alertan-por-un-caso-de-rabia-en-la-ciudad-y-realizaran-una-vacunacion-casa-por-casa-en-dos-barrios/"
+        },
         {
           "medio": "La Nueva",
           "url": "https://www.lanueva.com/nota/2026-12-1-13-18-0-caso-positivo-de-rabia-en-murcielago-operativo-preventivo-entre-bosque-alto-y-mirasoles"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/01/detectaron-un-murcielago-con-rabia-y-realizaran-un-operativo-de-vacunacion-en-dos-barrios-de-bahia-n533619/"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-alertan-por-un-caso-de-rabia-en-la-ciudad-y-realizaran-una-vacunacion-casa-por-casa-en-dos-barrios/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/caso-positivo-de-rabia-en-murcielago-operativo-preventivo-entre-bosque-alto-y-mirasoles/"
         }
       ]
     },
     {
-      "categoria": "Economía",
-      "titulo": "YPF, Eni y XRG habilitaron el inicio del proyecto Argentina LNG",
+      "categoria": "Política",
+      "titulo": "La CGT definirá este jueves la fecha de una medida de fuerza con asambleas",
       "resumen": [
-        "Las tres compañías firmaron la decisión final de inversión para avanzar con el desarrollo de la iniciativa energética, que prevé desembolsos estimados por 51.000 millones de dólares durante su ejecución."
+        "La central obrera mantendrá un encuentro para acordar los lineamientos de una protesta que contempla asambleas de hasta cuatro horas en los lugares de trabajo. La conducción sindical busca llevar adelante la medida evitando descuentos salariales a los empleados."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/negocios/ypf-eni-y-xrg-habilitaron-el-inicio-del-proyecto-energetico-mas-importante-la-historia-argentina-n6351289"
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/politica/la-cgt-se-reunira-este-jueves-para-definir-la-fecha-y-los-lineamientos-del-cese-de-actividades-aT2lJ1L9e41P"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "Este sábado realizarán una jornada de recepción de residuos peligrosos del hogar",
+      "resumen": [
+        "Se llevará a cabo en la Estación de Trenes, de 9 a 14, la 26° campaña para desechar residuos especiales domiciliarios. Los vecinos podrán acercar envases vacíos de pintura, solventes, productos de limpieza, además de cartuchos y tóners en desuso."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-26-campana-de-recoleccion-de-residuos-peligrosos-domiciliarios/"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/realizaran-una-nueva-campana-de-recoleccion-de-residuos-peligrosos-domiciliarios/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/26-campana-de-recoleccion-de-residuos-peligrosos-domiciliarios/"
         }
       ]
     }
