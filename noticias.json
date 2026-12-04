@@ -1,34 +1,13 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Servicios",
-      "titulo": "Esquema de servicios en Bahía Blanca por los feriados del lunes y martes",
-      "resumen": [
-        "Por el día no laborable con fines turísticos del lunes y el feriado del martes por la Inmaculada Concepción de María, el Municipio dispuso modificaciones en las prestaciones locales. El transporte público circulará el lunes con frecuencias de sábado y el martes con cronograma de domingo."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-11-51-0-finde-xxl-como-funcionaran-los-servicios-el-lunes-y-martes-en-bahia-blanca"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
-        }
-      ]
-    },
-    {
       "categoria": "Bahía Blanca",
-      "titulo": "El Municipio sorteó 156 lotes con servicios tras una década sin adjudicaciones",
+      "titulo": "El Municipio sorteó 156 lotes con servicios entre más de 9.000 familias inscriptas",
       "resumen": [
-        "Con más de 9 mil familias inscriptas, el intendente Federico Susbielles encabezó el sorteo de 156 terrenos del programa Apoyo Habitacional. El procedimiento se realizó en el Aula Magna de la UNS con un método elaborado por el Departamento de Matemática y la fiscalización de un escribano."
+        "La Municipalidad de Bahía Blanca adjudicó 156 terrenos del programa “Apoyo Habitacional”, en un sorteo fiscalizado por escribano público y con formato diseñado por la UNS. La iniciativa busca facilitar el acceso a la tierra con servicios tras más de diez años sin convocatorias de este tipo en la ciudad."
       ],
       "fuentes": [
         {
@@ -47,11 +26,15 @@
     },
     {
       "categoria": "Economía",
-      "titulo": "La OCDE recortó sus previsiones de crecimiento económico para la Argentina",
+      "titulo": "La OCDE recortó la proyección de crecimiento para la Argentina a 0,8%",
       "resumen": [
-        "La Organización para la Cooperación y el Desarrollo Económicos redujo su proyección para el país y estimó que el producto bruto crecerá solo un 0,8 %. Se trata del segundo ajuste a la baja que el organismo internacional aplica para la economía argentina durante este año."
+        "El organismo internacional revisó a la baja sus estimaciones para la economía argentina, recortando su previsión en 1,8 puntos y ubicando el avance del Producto Bruto en apenas 0,8%. La modificación contrasta con la mejora de las perspectivas para el resto del mundo."
       ],
       "fuentes": [
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/pronostico-para-la-argentina-la-ocde-bajo-a-08-la-proyeccion-de-crecimiento-para-2026-nid04122026/"
+        },
         {
           "medio": "La Nueva",
           "url": "https://www.lanueva.com/nota/2026-12-4-17-44-0-la-ocde-empeoro-sus-proyecciones-de-crecimiento-para-argentina"
@@ -59,35 +42,52 @@
         {
           "medio": "El Cronista",
           "url": "https://www.cronista.com/economia-politica/el-boom-exportador-no-alcanza-la-ocde-recorto-sus-previsiones-para-la-economia-argentina/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "Feriados del 7 y 8 de diciembre: cómo funcionarán los servicios en Bahía Blanca",
+      "resumen": [
+        "Ante el día no laborable del lunes y el feriado nacional del martes, el Municipio dispuso un cronograma especial. En transporte público, los colectivos circularán con frecuencias de día sábado el lunes y con horarios de domingo el martes. Los usuarios pueden consultar los recorridos en gpsbahia.com.ar."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-4-11-51-0-finde-xxl-como-funcionaran-los-servicios-el-lunes-y-martes-en-bahia-blanca"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/la-ocde-lanzo-advertencias-y-recorto-las-proyecciones-de-crecimiento-para-argentina/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
         }
       ]
     },
     {
       "categoria": "Política",
-      "titulo": "Cruces entre Milei y Lula en el Mercosur por el arancel común y acuerdos comerciales",
+      "titulo": "Cumbre del Mercosur: Milei pidió flexibilizar el bloque comercial y cruzó a Lula",
       "resumen": [
-        "En la cumbre de Montevideo, donde la Argentina asumirá la conducción regional, Javier Milei propuso eliminar el arancel externo común, flexibilizar el bloque y recortar gastos. En ese marco, Luiz Inácio Lula da Silva cuestionó las negociaciones comerciales unilaterales con Estados Unidos."
+        "En la cumbre de mandatarios en Montevideo, donde Argentina asume la conducción del bloque regional, Javier Milei reclamó eliminar el arancel externo común y ajustar gastos. Por su parte, el mandatario brasileño cuestionó las negociaciones comerciales unilaterales impulsadas por el Gobierno argentino."
       ],
       "fuentes": [
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/04/milei-reclamo-flexibilizar-el-mercosur-en-medio-de-una-nueva-tension-con-lula-da-silva-n534135/"
-        },
-        {
           "medio": "La Nueva",
           "url": "https://www.lanueva.com/nota/2026-12-4-12-19-0-mercosur-milei-dijo-que-quiere-eliminar-el-arancel-externo-comun-y-pidio-ajustar-los-gastos-del-bloque"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/04/milei-reclamo-flexibilizar-el-mercosur-en-medio-de-una-nueva-tension-con-lula-da-silva-n534135/"
         }
       ]
     },
     {
       "categoria": "Deportes",
-      "titulo": "La Corte Suprema dejó firme la cautelar que frena las Sociedades Anónimas Deportivas",
+      "titulo": "La Corte Suprema ratificó la suspensión de las Sociedades Anónimas Deportivas",
       "resumen": [
-        "El máximo tribunal rechazó los recursos presentados por el Gobierno nacional y mantuvo en vigencia la suspensión judicial sobre los artículos del decreto de necesidad y urgencia que habilitaban el desembarco de las SAD en las entidades deportivas."
+        "El máximo tribunal rechazó los recursos presentados por el Gobierno nacional y dejó firme la medida cautelar que frena los artículos del DNU destinados a habilitar las SAD en los clubes. La decisión representa un revés judicial para una de las reformas centrales promovidas por el Poder Ejecutivo."
       ],
       "fuentes": [
         {
