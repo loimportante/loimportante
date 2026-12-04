@@ -1,13 +1,13 @@
 {
   "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "13:04",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Servicios",
-      "titulo": "Feriados del 7 y 8: cómo funcionarán los servicios y el comercio en Bahía Blanca",
+      "titulo": "Esquema de servicios en Bahía Blanca por los feriados del lunes y martes",
       "resumen": [
-        "Por el fin de semana largo, el transporte público funcionará el lunes con frecuencias de sábado y el martes con esquema de domingo. La recolección y otros servicios tendrán modificaciones, mientras que las cámaras del sector señalaron que la mayoría de los comercios abrirá con normalidad."
+        "Por el día no laborable con fines turísticos del lunes y el feriado del martes por la Inmaculada Concepción de María, el Municipio dispuso modificaciones en las prestaciones locales. El transporte público circulará el lunes con frecuencias de sábado y el martes con cronograma de domingo."
       ],
       "fuentes": [
         {
@@ -20,79 +20,79 @@
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/la-mayoria-de-los-comercios-abriran-sus-puertas-el-7-y-8-de-diciembre/"
+          "url": "https://bvcnoticias.com.ar/2026/12/prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "El Municipio sorteó 156 lotes con servicios tras una década sin adjudicaciones",
+      "resumen": [
+        "Con más de 9 mil familias inscriptas, el intendente Federico Susbielles encabezó el sorteo de 156 terrenos del programa Apoyo Habitacional. El procedimiento se realizó en el Aula Magna de la UNS con un método elaborado por el Departamento de Matemática y la fiscalización de un escribano."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/04/hace-mas-de-10-anos-que-en-bahia-blanca-no-se-realizaba-un-sorteo-de-lotes-n534142/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-4-14-21-0-mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "La OCDE recortó sus previsiones de crecimiento económico para la Argentina",
+      "resumen": [
+        "La Organización para la Cooperación y el Desarrollo Económicos redujo su proyección para el país y estimó que el producto bruto crecerá solo un 0,8 %. Se trata del segundo ajuste a la baja que el organismo internacional aplica para la economía argentina durante este año."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-4-17-44-0-la-ocde-empeoro-sus-proyecciones-de-crecimiento-para-argentina"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/el-boom-exportador-no-alcanza-la-ocde-recorto-sus-previsiones-para-la-economia-argentina/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/la-ocde-lanzo-advertencias-y-recorto-las-proyecciones-de-crecimiento-para-argentina/"
         }
       ]
     },
     {
       "categoria": "Política",
-      "titulo": "Tensión en el Mercosur: Milei asumió la presidencia y pidió terminar con el arancel común",
+      "titulo": "Cruces entre Milei y Lula en el Mercosur por el arancel común y acuerdos comerciales",
       "resumen": [
-        "En la cumbre de Montevideo, Javier Milei recibió la presidencia pro tempore del bloque y reclamó permitir acuerdos comerciales bilaterales sin aval de los socios, además de reducir gastos. Su par de Brasil, Lula Da Silva, cuestionó la postura y se mantuvo la distancia diplomática entre ambos."
+        "En la cumbre de Montevideo, donde la Argentina asumirá la conducción regional, Javier Milei propuso eliminar el arancel externo común, flexibilizar el bloque y recortar gastos. En ese marco, Luiz Inácio Lula da Silva cuestionó las negociaciones comerciales unilaterales con Estados Unidos."
       ],
       "fuentes": [
         {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/04/milei-reclamo-flexibilizar-el-mercosur-en-medio-de-una-nueva-tension-con-lula-da-silva-n534135/"
         },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-4-12-19-0-mercosur-milei-dijo-que-quiere-eliminar-el-arancel-externo-comun-y-pidio-ajustar-los-gastos-del-bloque"
+        }
+      ]
+    },
+    {
+      "categoria": "Deportes",
+      "titulo": "La Corte Suprema dejó firme la cautelar que frena las Sociedades Anónimas Deportivas",
+      "resumen": [
+        "El máximo tribunal rechazó los recursos presentados por el Gobierno nacional y mantuvo en vigencia la suspensión judicial sobre los artículos del decreto de necesidad y urgencia que habilitaban el desembarco de las SAD en las entidades deportivas."
+      ],
+      "fuentes": [
         {
           "medio": "Clarín",
-          "url": "https://www.clarin.com/politica/javier-milei-hablo-mercosur-vetusto-advirtio-coincidencias-iremos-juntos-pais-seguira-camino_0_T4lNnXCmmE.html"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/mundo/mercosur-lula-da-silva-cuestiono-la-politica-acuerdos-comerciales-javier-milei-n6352647"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "La CGT anunció un paro general de cuatro horas con asambleas para el 21 de diciembre",
-      "resumen": [
-        "El Consejo Directivo de la central sindical dispuso una jornada de protesta para el lunes 21 de diciembre que incluirá ceses de tareas por cuatro horas y asambleas en los lugares de trabajo. Cada sindicato definirá cómo aplicará la medida en su respectiva actividad."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/la-cgt-confirmo-la-fecha-del-nuevo-paro-sera-de-4-horas-el-21-de-diciembre/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Inauguraron el nuevo puente de Pampa Central sobre el canal Maldonado",
-      "resumen": [
-        "Quedó habilitado el paso vehicular sobre la calle Pampa Central, la primera de las 16 estructuras previstas dentro del plan integral financiado por la Provincia. La apertura normaliza la circulación vial y modifica el trayecto habitual de las líneas de colectivos de la zona."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-inauguraron-el-nuevo-puente-de-pampa-central-sobre-el-canal-maldonado-y-cambiaron-recorridos-de-colectivos/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-3-21-19-0-habilitaron-el-nuevo-puente-de-pampa-central-sobre-el-canal-maldonado"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/katopodis-sobre-el-puente-de-pampa-central-hoy-no-llegamos-a-ningun-lado-hoy-arrancamos/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio sorteó 156 lotes con servicios entre más de nueve mil inscriptos",
-      "resumen": [
-        "Se realizó en el Aula Magna de la Universidad Nacional del Sur el sorteo público del Programa de Apoyo Habitacional. Los 156 terrenos con servicios están ubicados en Villa Serra y Villa Talleres, a los que aspiraban 9.016 bahienses que completaron su registro mediante Mi Bahía."
-      ],
-      "fuentes": [
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/el-municipio-sorteo-156-lotes-con-servicios-en-bahia-blanca-hubo-mas-de-9-mil-inscriptos/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-3-16-4-0-programa-de-apoyo-habitacional-el-municipio-sorteara-este-viernes-156-lotes-con-servicios"
+          "url": "https://www.clarin.com/politica/reves-milei-corte-dejo-firme-cautelar-frena-sociedades-anonimas-deportivas_0_rzsRB1IabC.html"
         }
       ]
     }
