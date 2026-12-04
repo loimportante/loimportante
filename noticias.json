@@ -1,94 +1,98 @@
 {
-  "fecha": "Miércoles 2 de diciembre de 2026",
-  "actualizado": "08:04",
+  "fecha": "Viernes 4 de diciembre de 2026",
+  "actualizado": "13:04",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Servicios",
-      "titulo": "Corte de agua de 36 horas afectará a gran parte de Bahía Blanca e Ingeniero White",
+      "titulo": "Feriados del 7 y 8: cómo funcionarán los servicios y el comercio en Bahía Blanca",
       "resumen": [
-        "ABSA informó que a partir de la medianoche del jueves interrumpirá el servicio por trabajos en el acueducto de Brandsen y Napostá. La falta y baja presión de agua se extenderá durante 36 horas en una amplia zona que incluye el centro de la ciudad e Ingeniero White."
+        "Por el fin de semana largo, el transporte público funcionará el lunes con frecuencias de sábado y el martes con esquema de domingo. La recolección y otros servicios tendrán modificaciones, mientras que las cámaras del sector señalaron que la mayoría de los comercios abrirá con normalidad."
       ],
       "fuentes": [
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-anuncian-un-corte-de-agua-de-36-horas-en-la-ciudad-que-barrios-seran-afectados/"
+          "url": "https://360masnoticias.com/bahia-blanca-prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-1-20-44-0-parte-de-bahia-tendra-escasez-y-baja-presion-de-agua-por-un-dia-y-medio"
+          "url": "https://www.lanueva.com/nota/2026-12-4-11-51-0-finde-xxl-como-funcionaran-los-servicios-el-lunes-y-martes-en-bahia-blanca"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/una-gran-parte-de-la-ciudad-vera-afectado-el-suministro-de-agua-por-trabajos-en-el-acueducto-brandsen/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "ANSES confirmó un aumento del 2,17% para jubilaciones y asignaciones familiares",
-      "resumen": [
-        "El organismo oficializó una suba del 2,17% para los haberes de diciembre de jubilados y pensionados, en sintonía con la inflación de octubre. La medida también abarca los montos de las asignaciones familiares y actualiza los límites de ingresos de los grupos familiares."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/anses-oficializo-la-suba-en-jubilaciones-y-asignaciones-para-diciembre/"
-        }
-      ]
-    },
-    {
-      "categoria": "Salud",
-      "titulo": "Operativo de vacunación antirrábica tras detectarse un caso positivo en un murciélago",
-      "resumen": [
-        "El Municipio inició un operativo preventivo de vacunación antirrábica casa por casa luego de confirmarse un murciélago con rabia que tuvo contacto con animales domésticos. Las tareas abarcan un radio de 200 metros entre los barrios Bosque Alto y Mirasoles."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-alertan-por-un-caso-de-rabia-en-la-ciudad-y-realizaran-una-vacunacion-casa-por-casa-en-dos-barrios/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-1-13-18-0-caso-positivo-de-rabia-en-murcielago-operativo-preventivo-entre-bosque-alto-y-mirasoles"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/caso-positivo-de-rabia-en-murcielago-operativo-preventivo-entre-bosque-alto-y-mirasoles/"
+          "url": "https://bvcnoticias.com.ar/2026/12/la-mayoria-de-los-comercios-abriran-sus-puertas-el-7-y-8-de-diciembre/"
         }
       ]
     },
     {
       "categoria": "Política",
-      "titulo": "La CGT definirá este jueves la fecha de una medida de fuerza con asambleas",
+      "titulo": "Tensión en el Mercosur: Milei asumió la presidencia y pidió terminar con el arancel común",
       "resumen": [
-        "La central obrera mantendrá un encuentro para acordar los lineamientos de una protesta que contempla asambleas de hasta cuatro horas en los lugares de trabajo. La conducción sindical busca llevar adelante la medida evitando descuentos salariales a los empleados."
+        "En la cumbre de Montevideo, Javier Milei recibió la presidencia pro tempore del bloque y reclamó permitir acuerdos comerciales bilaterales sin aval de los socios, además de reducir gastos. Su par de Brasil, Lula Da Silva, cuestionó la postura y se mantuvo la distancia diplomática entre ambos."
       ],
       "fuentes": [
         {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/politica/la-cgt-se-reunira-este-jueves-para-definir-la-fecha-y-los-lineamientos-del-cese-de-actividades-aT2lJ1L9e41P"
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
+        },
+        {
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/politica/javier-milei-hablo-mercosur-vetusto-advirtio-coincidencias-iremos-juntos-pais-seguira-camino_0_T4lNnXCmmE.html"
+        },
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/mundo/mercosur-lula-da-silva-cuestiono-la-politica-acuerdos-comerciales-javier-milei-n6352647"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "La CGT anunció un paro general de cuatro horas con asambleas para el 21 de diciembre",
+      "resumen": [
+        "El Consejo Directivo de la central sindical dispuso una jornada de protesta para el lunes 21 de diciembre que incluirá ceses de tareas por cuatro horas y asambleas en los lugares de trabajo. Cada sindicato definirá cómo aplicará la medida en su respectiva actividad."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/la-cgt-confirmo-la-fecha-del-nuevo-paro-sera-de-4-horas-el-21-de-diciembre/"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Este sábado realizarán una jornada de recepción de residuos peligrosos del hogar",
+      "titulo": "Inauguraron el nuevo puente de Pampa Central sobre el canal Maldonado",
       "resumen": [
-        "Se llevará a cabo en la Estación de Trenes, de 9 a 14, la 26° campaña para desechar residuos especiales domiciliarios. Los vecinos podrán acercar envases vacíos de pintura, solventes, productos de limpieza, además de cartuchos y tóners en desuso."
+        "Quedó habilitado el paso vehicular sobre la calle Pampa Central, la primera de las 16 estructuras previstas dentro del plan integral financiado por la Provincia. La apertura normaliza la circulación vial y modifica el trayecto habitual de las líneas de colectivos de la zona."
       ],
       "fuentes": [
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-26-campana-de-recoleccion-de-residuos-peligrosos-domiciliarios/"
+          "url": "https://360masnoticias.com/bahia-blanca-inauguraron-el-nuevo-puente-de-pampa-central-sobre-el-canal-maldonado-y-cambiaron-recorridos-de-colectivos/"
         },
         {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/realizaran-una-nueva-campana-de-recoleccion-de-residuos-peligrosos-domiciliarios/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-3-21-19-0-habilitaron-el-nuevo-puente-de-pampa-central-sobre-el-canal-maldonado"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/26-campana-de-recoleccion-de-residuos-peligrosos-domiciliarios/"
+          "url": "https://bvcnoticias.com.ar/2026/12/katopodis-sobre-el-puente-de-pampa-central-hoy-no-llegamos-a-ningun-lado-hoy-arrancamos/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "El Municipio sorteó 156 lotes con servicios entre más de nueve mil inscriptos",
+      "resumen": [
+        "Se realizó en el Aula Magna de la Universidad Nacional del Sur el sorteo público del Programa de Apoyo Habitacional. Los 156 terrenos con servicios están ubicados en Villa Serra y Villa Talleres, a los que aspiraban 9.016 bahienses que completaron su registro mediante Mi Bahía."
+      ],
+      "fuentes": [
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/el-municipio-sorteo-156-lotes-con-servicios-en-bahia-blanca-hubo-mas-de-9-mil-inscriptos/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-3-16-4-0-programa-de-apoyo-habitacional-el-municipio-sorteara-este-viernes-156-lotes-con-servicios"
         }
       ]
     }
