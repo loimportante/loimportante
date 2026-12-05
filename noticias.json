@@ -1,13 +1,13 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Economía",
-      "titulo": "El Gobierno envió al Congreso un proyecto para abaratar créditos a pymes y pagarés",
+      "titulo": "El Gobierno envió al Congreso el proyecto de reforma y competitividad financiera",
       "resumen": [
-        "El Poder Ejecutivo presentó el proyecto de Ley de Competitividad Financiera, que busca digitalizar títulos valores y abaratar el financiamiento para pymes. La iniciativa plantea pagarés ajustables por inflación, regula plazos fijos y propone habilitar la negociación en el mercado de deudas de cupones de tarjetas de crédito."
+        "El Ejecutivo elevó una iniciativa para digitalizar títulos valores, abaratar créditos a pymes y habilitar pagarés ajustables o en especie. El texto también contempla cambios para plazos fijos y permite comercializar las deudas de cupones de tarjetas."
       ],
       "fuentes": [
         {
@@ -15,33 +15,20 @@
           "url": "https://www.ambito.com/politica/el-gobierno-reenvio-su-proyecto-competitividad-financiera-que-propone-plazos-fijos-y-el-mercado-valores-n6352980"
         },
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-5-15-28-0-el-gobierno-envia-al-congreso-una-ley-para-digitalizar-titulos-valores-y-abaratar-el-credito-a-pymes"
-        },
-        {
           "medio": "La Brújula 24",
           "url": "https://www.labrujula24.com/notas/2026/12/05/plazos-fijos-tarjetas-y-prestamos-que-cambia-con-la-reforma-financiera-que-impulsa-el-gobierno-n534228/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Puerto y TGS firmaron una concesión para una planta de 3.000 millones de dólares",
-      "resumen": [
-        "El Consorcio del Puerto de Bahía Blanca y la empresa TGS rubricaron un contrato de concesión para desarrollar una nueva planta de almacenamiento. El proyecto contempla cinco etapas desde Neuquén hacia la estación portuaria local, con una inversión estimada que ronda los 3.000 millones de dólares."
-      ],
-      "fuentes": [
+        },
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/04/el-puerto-de-bahia-blanca-y-tgs-firmaron-un-contrato-de-concesion-para-el-desarrollo-de-una-nueva-planta-de-almacenamiento/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-5-15-28-0-el-gobierno-envia-al-congreso-una-ley-para-digitalizar-titulos-valores-y-abaratar-el-credito-a-pymes"
         }
       ]
     },
     {
       "categoria": "Política",
-      "titulo": "Las dietas de los senadores subirán a 13 millones de pesos por paritarias legislativas",
+      "titulo": "Las dietas de los senadores aumentarán a 13 millones de pesos mensuales",
       "resumen": [
-        "A partir de la aplicación del último tramo del acuerdo paritario entre autoridades del Congreso y gremios legislativos, los sueldos de los senadores ascenderán a 13 millones de pesos mensuales. La medida profundiza la brecha salarial con la Cámara de Diputados y reavivó la tensión política."
+        "Por la aplicación del último tramo del acuerdo paritario acordado entre autoridades del Congreso y gremios legislativos, los sueldos en la Cámara alta llegarán a esa cifra mensual a partir de 2027, lo que amplía la diferencia salarial frente a Diputados."
       ],
       "fuentes": [
         {
@@ -60,9 +47,9 @@
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "El intendente Susbielles anunció que el puente Don Bosco se habilitará el 15 de febrero",
+      "titulo": "El Municipio anunció que el puente Don Bosco quedará habilitado el 15 de febrero",
       "resumen": [
-        "El intendente Federico Susbielles confirmó que los trabajos en el puente Don Bosco avanzan y estiman inaugurar la estructura el 15 de febrero. Luego de las tareas de hormigonado concluidas esta semana, el cruce quedará rehabilitado tanto para la circulación de vehículos como para el tránsito peatonal."
+        "Tras la inauguración del paso de Pampa Central y los recientes trabajos de hormigonado, la comuna confirmó que a mediados de febrero quedará abierta la estructura del puente Don Bosco para la circulación de vehículos y peatones."
       ],
       "fuentes": [
         {
@@ -72,19 +59,36 @@
         {
           "medio": "BVC Noticias",
           "url": "https://bvcnoticias.com.ar/2026/12/tras-la-inauguracion-del-puente-de-pampa-central-el-municipio-apunta-a-habilitar-el-de-don-bosco-en-febrero/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/susbielles-mostro-como-avanza-la-obra-del-puente-de-don-bosco/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Terrenos municipales: qué deben presentar las familias que salieron sorteadas",
+      "titulo": "Detallan los pasos a seguir para las familias que salieron sorteadas por un terreno",
       "resumen": [
-        "Luego del sorteo para acceder a lotes en Bahía Blanca, el director de la Agencia de Salud, Desarrollo y Hábitat, Diego Palomo, detalló cuáles son los requisitos administrativos a cumplir, los plazos de adjudicación y las condiciones establecidas para abonar las tierras."
+        "El director de la Agencia de Salud, Desarrollo y Hábitat local, Diego Palomo, precisó los requisitos que deben presentar, los plazos de adjudicación y las condiciones de pago que tendrán las familias beneficiarias tras el sorteo de tierras."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
           "url": "https://www.labrujula24.com/notas/2026/12/05/que-deben-hacer-las-familias-que-salieron-sorteadas-para-acceder-a-un-terreno-n534222/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "El Puerto y TGS firmaron la concesión para construir una planta de almacenamiento",
+      "resumen": [
+        "El acuerdo contempla un desarrollo en cinco etapas entre Neuquén y Bahía Blanca, con un desembolso estimado en 3.000 millones de dólares para emplazar nueva infraestructura de almacenamiento en la terminal portuaria."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/04/el-puerto-de-bahia-blanca-y-tgs-firmaron-un-contrato-de-concesion-para-el-desarrollo-de-una-nueva-planta-de-almacenamiento/"
         }
       ]
     }
