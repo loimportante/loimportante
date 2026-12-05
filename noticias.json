@@ -1,94 +1,90 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "13:03",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio sorteó 156 lotes con servicios del programa Apoyo Habitacional",
-      "resumen": [
-        "Con más de 9 mil familias inscriptas, la comuna realizó el sorteo fiscalizado por la Universidad Nacional del Sur. Los adjudicatarios accederán a terrenos urbanizados, mientras que desde el área de Hábitat detallaron que se informarán los plazos y condiciones de pago."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-14-21-0-mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional/"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/05/que-deben-hacer-las-familias-que-salieron-sorteadas-para-acceder-a-un-terreno-n534222/"
-        }
-      ]
-    },
-    {
       "categoria": "Economía",
-      "titulo": "La UCA advirtió que casi la mitad de los hogares argentinos sufre estrés económico",
+      "titulo": "El Gobierno envió al Congreso un proyecto para abaratar créditos a pymes y pagarés",
       "resumen": [
-        "Un informe de la UCA reveló que el estrés económico trepó al 46,7% y que casi la mitad de las familias no logra cubrir sus gastos mensuales. Según el relevamiento, los sectores medios acumulan carencias, se endeudan y pierden capacidad de ahorro ante el riesgo de caer en la pobreza."
+        "El Poder Ejecutivo presentó el proyecto de Ley de Competitividad Financiera, que busca digitalizar títulos valores y abaratar el financiamiento para pymes. La iniciativa plantea pagarés ajustables por inflación, regula plazos fijos y propone habilitar la negociación en el mercado de deudas de cupones de tarjetas de crédito."
       ],
       "fuentes": [
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/la-clase-media-al-limite-el-estres-economico-llego-al-467-y-se-profundiza-el-riesgo-caer-la-pobreza-n6352630"
+          "url": "https://www.ambito.com/politica/el-gobierno-reenvio-su-proyecto-competitividad-financiera-que-propone-plazos-fijos-y-el-mercado-valores-n6352980"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/la-clase-media-al-limite-el-estres-economico-llego-al-467-y-se-profundiza-el-riesgo-de-caer-en-la-pobreza/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-5-15-28-0-el-gobierno-envia-al-congreso-una-ley-para-digitalizar-titulos-valores-y-abaratar-el-credito-a-pymes"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/05/plazos-fijos-tarjetas-y-prestamos-que-cambia-con-la-reforma-financiera-que-impulsa-el-gobierno-n534228/"
         }
       ]
     },
     {
-      "categoria": "Servicios",
-      "titulo": "La mayoría del comercio en Bahía Blanca atenderá con normalidad el lunes y martes",
+      "categoria": "Bahía Blanca",
+      "titulo": "El Puerto y TGS firmaron una concesión para una planta de 3.000 millones de dólares",
       "resumen": [
-        "A pesar del feriado y de la jornada no laborable con fines turísticos, un relevamiento de las cámaras comerciales locales confirmó que la mayoría de los negocios abrirá sus puertas en ambas jornadas para sostener la actividad habitual."
+        "El Consorcio del Puerto de Bahía Blanca y la empresa TGS rubricaron un contrato de concesión para desarrollar una nueva planta de almacenamiento. El proyecto contempla cinco etapas desde Neuquén hacia la estación portuaria local, con una inversión estimada que ronda los 3.000 millones de dólares."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/04/el-puerto-de-bahia-blanca-y-tgs-firmaron-un-contrato-de-concesion-para-el-desarrollo-de-una-nueva-planta-de-almacenamiento/"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "Las dietas de los senadores subirán a 13 millones de pesos por paritarias legislativas",
+      "resumen": [
+        "A partir de la aplicación del último tramo del acuerdo paritario entre autoridades del Congreso y gremios legislativos, los sueldos de los senadores ascenderán a 13 millones de pesos mensuales. La medida profundiza la brecha salarial con la Cámara de Diputados y reavivó la tensión política."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/nuevo-aumento-para-los-senadores-cobraran-13-millones-por-mes-y-crece-la-tension-en-diputados/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-5-17-12-0-rige-un-nuevo-aumento-y-los-senadores-pasaran-a-cobrar-13-millones-a-partir-de-2027"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/rige-un-nuevo-aumento-y-los-senadores-pasaran-a-cobrar-13-millones-a-partir-de-2027/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "El intendente Susbielles anunció que el puente Don Bosco se habilitará el 15 de febrero",
+      "resumen": [
+        "El intendente Federico Susbielles confirmó que los trabajos en el puente Don Bosco avanzan y estiman inaugurar la estructura el 15 de febrero. Luego de las tareas de hormigonado concluidas esta semana, el cruce quedará rehabilitado tanto para la circulación de vehículos como para el tránsito peatonal."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-18-57-0-que-pasara-con-los-comercios-de-bahia-blanca-el-lunes-y-el-martes"
+          "url": "https://www.lanueva.com/nota/2026-12-5-13-33-0-susbielles-dijo-que-en-15-dias-se-habilitara-el-puente-don-bosco"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/fin-de-semana-largo-la-mayoria-de-los-comercios-bahienses-abrira-el-lunes-y-el-martes/"
+          "url": "https://bvcnoticias.com.ar/2026/12/tras-la-inauguracion-del-puente-de-pampa-central-el-municipio-apunta-a-habilitar-el-de-don-bosco-en-febrero/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Docentes bonaerenses anunciaron un paro provincial por reclamos salariales",
+      "titulo": "Terrenos municipales: qué deben presentar las familias que salieron sorteadas",
       "resumen": [
-        "Los gremios docentes de la provincia de Buenos Aires convocaron a una medida de fuerza para el próximo miércoles en demanda de aumentos salariales al gobierno de Axel Kicillof, lo que afectará el normal dictado de clases en el territorio provincial."
+        "Luego del sorteo para acceder a lotes en Bahía Blanca, el director de la Agencia de Salud, Desarrollo y Hábitat, Diego Palomo, detalló cuáles son los requisitos administrativos a cumplir, los plazos de adjudicación y las condiciones establecidas para abonar las tierras."
       ],
       "fuentes": [
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/los-docentes-bonaerenses-se-le-plantan-a-kicillof-y-convocan-a-un-paro-por-los-salarios/"
-        }
-      ]
-    },
-    {
-      "categoria": "Deportes",
-      "titulo": "Agostina Hein logró un histórico bronce y récord sudamericano en natación",
-      "resumen": [
-        "La nadadora argentina de 18 años obtuvo el tercer lugar en los 400 metros combinados del Mundial de pileta corta de Beijing, con una marca de 4:22.66. Con ese registro estableció un nuevo récord continental y cortó una sequía de 20 años sin medallas para el país en esta competencia."
-      ],
-      "fuentes": [
-        {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/deportes/agostina-hein-gano-la-medalla-de-bronce-en-el-mundial-de-pileta-corta-y-rompio-otro-record-a3ulK8H4eNzL"
-        },
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/deportes/natacion/agostina-hein-descomunal-en-el-mundial-de-beijing-gano-la-medalla-de-bronce-en-400-combinados-y-no-nid05122026/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-5-10-35-0-records-y-medalla-enorme-e-historico-logro-de-agostina-hein-en-el-mundial-de-beijing"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/05/que-deben-hacer-las-familias-que-salieron-sorteadas-para-acceder-a-un-terreno-n534222/"
         }
       ]
     }
