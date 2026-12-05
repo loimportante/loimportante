@@ -1,51 +1,68 @@
 {
   "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "08:01",
+  "actualizado": "13:03",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Servicios",
-      "titulo": "Fin de semana largo: cómo funcionan el comercio y los servicios en Bahía Blanca",
+      "categoria": "Bahía Blanca",
+      "titulo": "El Municipio sorteó 156 lotes con servicios del programa Apoyo Habitacional",
       "resumen": [
-        "Por el feriado del Día de la Inmaculada Concepción y el día no laborable puente, los servicios municipales modifican sus cronogramas este lunes y martes, con cambios en colectivos y recolección. En tanto, la mayoría de los comercios locales abrirá normalmente."
+        "Con más de 9 mil familias inscriptas, la comuna realizó el sorteo fiscalizado por la Universidad Nacional del Sur. Los adjudicatarios accederán a terrenos urbanizados, mientras que desde el área de Hábitat detallaron que se informarán los plazos y condiciones de pago."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-11-51-0-finde-xxl-como-funcionaran-los-servicios-el-lunes-y-martes-en-bahia-blanca"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
+          "url": "https://www.lanueva.com/nota/2026-12-4-14-21-0-mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional"
         },
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
+          "url": "https://360masnoticias.com/bahia-blanca-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional/"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/05/que-deben-hacer-las-familias-que-salieron-sorteadas-para-acceder-a-un-terreno-n534222/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "YPF aplicará un esquema para evitar subas bruscas en el precio de las garrafas",
+      "titulo": "La UCA advirtió que casi la mitad de los hogares argentinos sufre estrés económico",
       "resumen": [
-        "La empresa utilizará un sistema similar al de las naftas para moderar el impacto de las fluctuaciones internacionales en el gas envasado. El mecanismo rige desde este sábado e incluye un 10% de descuento adicional para compras hechas desde su aplicación móvil."
+        "Un informe de la UCA reveló que el estrés económico trepó al 46,7% y que casi la mitad de las familias no logra cubrir sus gastos mensuales. Según el relevamiento, los sectores medios acumulan carencias, se endeudan y pierden capacidad de ahorro ante el riesgo de caer en la pobreza."
       ],
       "fuentes": [
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/ypf-aplicara-las-garrafas-el-sistema-que-usa-amortiguar-los-aumentos-los-combustibles-n6352864"
+          "url": "https://www.ambito.com/economia/la-clase-media-al-limite-el-estres-economico-llego-al-467-y-se-profundiza-el-riesgo-caer-la-pobreza-n6352630"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/04/ypf-anuncia-un-nuevo-sistema-para-evitar-aumentos-bruscos-en-las-garrafas-n534179/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/la-clase-media-al-limite-el-estres-economico-llego-al-467-y-se-profundiza-el-riesgo-de-caer-en-la-pobreza/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "La mayoría del comercio en Bahía Blanca atenderá con normalidad el lunes y martes",
+      "resumen": [
+        "A pesar del feriado y de la jornada no laborable con fines turísticos, un relevamiento de las cámaras comerciales locales confirmó que la mayoría de los negocios abrirá sus puertas en ambas jornadas para sostener la actividad habitual."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-4-18-57-0-que-pasara-con-los-comercios-de-bahia-blanca-el-lunes-y-el-martes"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/fin-de-semana-largo-la-mayoria-de-los-comercios-bahienses-abrira-el-lunes-y-el-martes/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Docentes bonaerenses convocaron a un paro por mejoras salariales",
+      "titulo": "Docentes bonaerenses anunciaron un paro provincial por reclamos salariales",
       "resumen": [
-        "Los gremios de la educación en la provincia de Buenos Aires anunciaron una medida de fuerza para el próximo miércoles en reclamo de aumentos en los haberes al gobierno de Axel Kicillof, lo que afectará el dictado de clases en las escuelas del distrito."
+        "Los gremios docentes de la provincia de Buenos Aires convocaron a una medida de fuerza para el próximo miércoles en demanda de aumentos salariales al gobierno de Axel Kicillof, lo que afectará el normal dictado de clases en el territorio provincial."
       ],
       "fuentes": [
         {
@@ -55,36 +72,23 @@
       ]
     },
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio sorteó 156 lotes con servicios para familias bahienses",
+      "categoria": "Deportes",
+      "titulo": "Agostina Hein logró un histórico bronce y récord sudamericano en natación",
       "resumen": [
-        "Con más de 9 mil familias inscriptas, la comuna realizó la adjudicación del plan de Apoyo Habitacional en el Aula Magna de la UNS. La propuesta incluyó terrenos urbanizados en diversos sectores de la ciudad, de los cuales 36 corresponden a Ingeniero White."
+        "La nadadora argentina de 18 años obtuvo el tercer lugar en los 400 metros combinados del Mundial de pileta corta de Beijing, con una marca de 4:22.66. Con ese registro estableció un nuevo récord continental y cortó una sequía de 20 años sin medallas para el país en esta competencia."
       ],
       "fuentes": [
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/deportes/agostina-hein-gano-la-medalla-de-bronce-en-el-mundial-de-pileta-corta-y-rompio-otro-record-a3ulK8H4eNzL"
+        },
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/deportes/natacion/agostina-hein-descomunal-en-el-mundial-de-beijing-gano-la-medalla-de-bronce-en-400-combinados-y-no-nid05122026/"
+        },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-14-21-0-mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional"
-        },
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/04/mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional-con-36-puntos-en-white/"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional/"
-        }
-      ]
-    },
-    {
-      "categoria": "Salud",
-      "titulo": "PAMI implementó un token digital para retirar medicamentos en farmacias",
-      "resumen": [
-        "La obra social puso en marcha un nuevo mecanismo electrónico que jubilados y pensionados deberán utilizar para validar y retirar sus remedios en los comercios farmacéuticos."
-      ],
-      "fuentes": [
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/pami-que-es-el-token-digital-y-como-deberan-usarlo-los-jubilados-y-pensionados-para-retirar-medicamentos/"
+          "url": "https://www.lanueva.com/nota/2026-12-5-10-35-0-records-y-medalla-enorme-e-historico-logro-de-agostina-hein-en-el-mundial-de-beijing"
         }
       ]
     }
