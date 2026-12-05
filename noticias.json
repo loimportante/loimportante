@@ -1,22 +1,73 @@
 {
-  "fecha": "Viernes 4 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Sábado 5 de diciembre de 2026",
+  "actualizado": "08:01",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio sorteó 156 lotes con servicios entre más de 9.000 familias inscriptas",
+      "categoria": "Servicios",
+      "titulo": "Fin de semana largo: cómo funcionan el comercio y los servicios en Bahía Blanca",
       "resumen": [
-        "La Municipalidad de Bahía Blanca adjudicó 156 terrenos del programa “Apoyo Habitacional”, en un sorteo fiscalizado por escribano público y con formato diseñado por la UNS. La iniciativa busca facilitar el acceso a la tierra con servicios tras más de diez años sin convocatorias de este tipo en la ciudad."
+        "Por el feriado del Día de la Inmaculada Concepción y el día no laborable puente, los servicios municipales modifican sus cronogramas este lunes y martes, con cambios en colectivos y recolección. En tanto, la mayoría de los comercios locales abrirá normalmente."
       ],
       "fuentes": [
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/04/hace-mas-de-10-anos-que-en-bahia-blanca-no-se-realizaba-un-sorteo-de-lotes-n534142/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-4-11-51-0-finde-xxl-como-funcionaran-los-servicios-el-lunes-y-martes-en-bahia-blanca"
         },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "YPF aplicará un esquema para evitar subas bruscas en el precio de las garrafas",
+      "resumen": [
+        "La empresa utilizará un sistema similar al de las naftas para moderar el impacto de las fluctuaciones internacionales en el gas envasado. El mecanismo rige desde este sábado e incluye un 10% de descuento adicional para compras hechas desde su aplicación móvil."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/economia/ypf-aplicara-las-garrafas-el-sistema-que-usa-amortiguar-los-aumentos-los-combustibles-n6352864"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/04/ypf-anuncia-un-nuevo-sistema-para-evitar-aumentos-bruscos-en-las-garrafas-n534179/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Docentes bonaerenses convocaron a un paro por mejoras salariales",
+      "resumen": [
+        "Los gremios de la educación en la provincia de Buenos Aires anunciaron una medida de fuerza para el próximo miércoles en reclamo de aumentos en los haberes al gobierno de Axel Kicillof, lo que afectará el dictado de clases en las escuelas del distrito."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/los-docentes-bonaerenses-se-le-plantan-a-kicillof-y-convocan-a-un-paro-por-los-salarios/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "El Municipio sorteó 156 lotes con servicios para familias bahienses",
+      "resumen": [
+        "Con más de 9 mil familias inscriptas, la comuna realizó la adjudicación del plan de Apoyo Habitacional en el Aula Magna de la UNS. La propuesta incluyó terrenos urbanizados en diversos sectores de la ciudad, de los cuales 36 corresponden a Ingeniero White."
+      ],
+      "fuentes": [
         {
           "medio": "La Nueva",
           "url": "https://www.lanueva.com/nota/2026-12-4-14-21-0-mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional"
+        },
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/04/mas-acceso-a-la-tierra-el-municipio-sorteo-los-156-lotes-con-servicios-lotes-del-programa-apoyo-habitacional-con-36-puntos-en-white/"
         },
         {
           "medio": "360 Más Noticias",
@@ -25,74 +76,15 @@
       ]
     },
     {
-      "categoria": "Economía",
-      "titulo": "La OCDE recortó la proyección de crecimiento para la Argentina a 0,8%",
+      "categoria": "Salud",
+      "titulo": "PAMI implementó un token digital para retirar medicamentos en farmacias",
       "resumen": [
-        "El organismo internacional revisó a la baja sus estimaciones para la economía argentina, recortando su previsión en 1,8 puntos y ubicando el avance del Producto Bruto en apenas 0,8%. La modificación contrasta con la mejora de las perspectivas para el resto del mundo."
+        "La obra social puso en marcha un nuevo mecanismo electrónico que jubilados y pensionados deberán utilizar para validar y retirar sus remedios en los comercios farmacéuticos."
       ],
       "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/economia/pronostico-para-la-argentina-la-ocde-bajo-a-08-la-proyeccion-de-crecimiento-para-2026-nid04122026/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-17-44-0-la-ocde-empeoro-sus-proyecciones-de-crecimiento-para-argentina"
-        },
         {
           "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/el-boom-exportador-no-alcanza-la-ocde-recorto-sus-previsiones-para-la-economia-argentina/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "Feriados del 7 y 8 de diciembre: cómo funcionarán los servicios en Bahía Blanca",
-      "resumen": [
-        "Ante el día no laborable del lunes y el feriado nacional del martes, el Municipio dispuso un cronograma especial. En transporte público, los colectivos circularán con frecuencias de día sábado el lunes y con horarios de domingo el martes. Los usuarios pueden consultar los recorridos en gpsbahia.com.ar."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-11-51-0-finde-xxl-como-funcionaran-los-servicios-el-lunes-y-martes-en-bahia-blanca"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/prestacion-de-los-servicios-en-la-ciudad-durante-el-7-y-8-de-diciembre/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "Cumbre del Mercosur: Milei pidió flexibilizar el bloque comercial y cruzó a Lula",
-      "resumen": [
-        "En la cumbre de mandatarios en Montevideo, donde Argentina asume la conducción del bloque regional, Javier Milei reclamó eliminar el arancel externo común y ajustar gastos. Por su parte, el mandatario brasileño cuestionó las negociaciones comerciales unilaterales impulsadas por el Gobierno argentino."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-4-12-19-0-mercosur-milei-dijo-que-quiere-eliminar-el-arancel-externo-comun-y-pidio-ajustar-los-gastos-del-bloque"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/04/milei-reclamo-flexibilizar-el-mercosur-en-medio-de-una-nueva-tension-con-lula-da-silva-n534135/"
-        }
-      ]
-    },
-    {
-      "categoria": "Deportes",
-      "titulo": "La Corte Suprema ratificó la suspensión de las Sociedades Anónimas Deportivas",
-      "resumen": [
-        "El máximo tribunal rechazó los recursos presentados por el Gobierno nacional y dejó firme la medida cautelar que frena los artículos del DNU destinados a habilitar las SAD en los clubes. La decisión representa un revés judicial para una de las reformas centrales promovidas por el Poder Ejecutivo."
-      ],
-      "fuentes": [
-        {
-          "medio": "Clarín",
-          "url": "https://www.clarin.com/politica/reves-milei-corte-dejo-firme-cautelar-frena-sociedades-anonimas-deportivas_0_rzsRB1IabC.html"
+          "url": "https://www.cronista.com/economia-politica/pami-que-es-el-token-digital-y-como-deberan-usarlo-los-jubilados-y-pensionados-para-retirar-medicamentos/"
         }
       ]
     }
