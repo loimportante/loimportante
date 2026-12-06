@@ -1,55 +1,30 @@
 {
-  "fecha": "Sábado 5 de diciembre de 2026",
-  "actualizado": "20:01",
+  "fecha": "Domingo 6 de diciembre de 2026",
+  "actualizado": "13:02",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Economía",
-      "titulo": "El Gobierno envió al Congreso el proyecto de reforma y competitividad financiera",
+      "titulo": "Aguinaldo de diciembre: plazos de cobro y cómo se calcula la segunda cuota",
       "resumen": [
-        "El Ejecutivo elevó una iniciativa para digitalizar títulos valores, abaratar créditos a pymes y habilitar pagarés ajustables o en especie. El texto también contempla cambios para plazos fijos y permite comercializar las deudas de cupones de tarjetas."
+        "La legislación laboral establece una fecha límite durante este mes para abonar el segundo medio aguinaldo. El Sueldo Anual Complementario corresponde al 50% de la mayor remuneración mensual devengada en el segundo semestre y alcanza a los trabajadores registrados."
       ],
       "fuentes": [
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/el-gobierno-reenvio-su-proyecto-competitividad-financiera-que-propone-plazos-fijos-y-el-mercado-valores-n6352980"
+          "url": "https://www.ambito.com/economia/aguinaldo-diciembre-2026-cuando-se-cobra-quienes-lo-reciben-fecha-limite-y-como-calcular-el-monto-segun-tu-sueldo-n6353060"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/05/plazos-fijos-tarjetas-y-prestamos-que-cambia-con-la-reforma-financiera-que-impulsa-el-gobierno-n534228/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-5-15-28-0-el-gobierno-envia-al-congreso-una-ley-para-digitalizar-titulos-valores-y-abaratar-el-credito-a-pymes"
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/economia/calendario-del-aguinaldo-2026-cuando-se-cobra-y-como-se-calcula-nid24112026/"
         }
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "Las dietas de los senadores aumentarán a 13 millones de pesos mensuales",
+      "categoria": "Servicios",
+      "titulo": "El municipio prevé habilitar el tránsito en el puente Don Bosco a mediados de febrero",
       "resumen": [
-        "Por la aplicación del último tramo del acuerdo paritario acordado entre autoridades del Congreso y gremios legislativos, los sueldos en la Cámara alta llegarán a esa cifra mensual a partir de 2027, lo que amplía la diferencia salarial frente a Diputados."
-      ],
-      "fuentes": [
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/nuevo-aumento-para-los-senadores-cobraran-13-millones-por-mes-y-crece-la-tension-en-diputados/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-5-17-12-0-rige-un-nuevo-aumento-y-los-senadores-pasaran-a-cobrar-13-millones-a-partir-de-2027"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/rige-un-nuevo-aumento-y-los-senadores-pasaran-a-cobrar-13-millones-a-partir-de-2027/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio anunció que el puente Don Bosco quedará habilitado el 15 de febrero",
-      "resumen": [
-        "Tras la inauguración del paso de Pampa Central y los recientes trabajos de hormigonado, la comuna confirmó que a mediados de febrero quedará abierta la estructura del puente Don Bosco para la circulación de vehículos y peatones."
+        "El intendente Federico Susbielles confirmó que el 15 de febrero se abrirá la circulación vehicular y peatonal en el puente Don Bosco. Tras completarse tareas de hormigonado, la obra busca restablecer la conectividad en ese sector de la ciudad luego del estreno del paso en Pampa Central."
       ],
       "fuentes": [
         {
@@ -59,36 +34,49 @@
         {
           "medio": "BVC Noticias",
           "url": "https://bvcnoticias.com.ar/2026/12/tras-la-inauguracion-del-puente-de-pampa-central-el-municipio-apunta-a-habilitar-el-de-don-bosco-en-febrero/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "Proyectan construir una planta de urea en la ciudad que generará miles de empleos",
+      "resumen": [
+        "La empresa Pampa Energía planea levantar una fábrica para elaborar 2,1 millones de toneladas anuales de fertilizante a partir de gas de Vaca Muerta. El proyecto contempla cintas de transporte hacia el muelle y prevé demandar 3.500 puestos de trabajo directos y 8.000 indirectos."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-6-5-0-34-asi-sera-la-megaplanta-de-urea-de-fertil-pampa-en-bahia-blanca"
+        }
+      ]
+    },
+    {
+      "categoria": "Salud",
+      "titulo": "Especialistas advierten por el riesgo de una nueva propagación del dengue en el país",
+      "resumen": [
+        "Advierten que los efectos del fenómeno climático El Súper Niño, con lluvias intensas y sequías alternadas, podrían multiplicar los reservorios de mosquitos en el territorio nacional. Los expertos señalan que este escenario podría complicar la situación epidemiológica hacia 2027."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/el-super-nino-enciende-las-alarmas-el-riesgo-una-nueva-expansion-del-dengue-argentina-n6353055"
+        }
+      ]
+    },
+    {
+      "categoria": "Deportes",
+      "titulo": "Olimpo juega esta noche en el Carminatti el partido de ida por el ascenso",
+      "resumen": [
+        "El conjunto aurinegro recibe a Cipolletti a partir de las 20:30 por la final de la Reválida del Torneo Federal A. La serie definirá el segundo ascenso a la Primera Nacional y el primer cruce se disputará en Bahía Blanca con el arbitraje de Gustavo Benites."
+      ],
+      "fuentes": [
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/a-180-minutos-del-ascenso-olimpo-recibe-a-cipolletti-en-una-final-historica/"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/susbielles-mostro-como-avanza-la-obra-del-puente-de-don-bosco/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "Detallan los pasos a seguir para las familias que salieron sorteadas por un terreno",
-      "resumen": [
-        "El director de la Agencia de Salud, Desarrollo y Hábitat local, Diego Palomo, precisó los requisitos que deben presentar, los plazos de adjudicación y las condiciones de pago que tendrán las familias beneficiarias tras el sorteo de tierras."
-      ],
-      "fuentes": [
-        {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/05/que-deben-hacer-las-familias-que-salieron-sorteadas-para-acceder-a-un-terreno-n534222/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "El Puerto y TGS firmaron la concesión para construir una planta de almacenamiento",
-      "resumen": [
-        "El acuerdo contempla un desarrollo en cinco etapas entre Neuquén y Bahía Blanca, con un desembolso estimado en 3.000 millones de dólares para emplazar nueva infraestructura de almacenamiento en la terminal portuaria."
-      ],
-      "fuentes": [
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/04/el-puerto-de-bahia-blanca-y-tgs-firmaron-un-contrato-de-concesion-para-el-desarrollo-de-una-nueva-planta-de-almacenamiento/"
+          "url": "https://www.labrujula24.com/notas/2026/12/06/por-el-sueno-del-ascenso-olimpo-recibe-a-cipolletti-en-la-primera-final-n534287/"
         }
       ]
     }
