@@ -1,52 +1,22 @@
 {
   "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "19:27",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Servicios",
-      "titulo": "Cronograma de servicios por el día no laborable y el feriado nacional",
+      "categoria": "Clima",
+      "titulo": "Alerta meteorológica por calor y tormentas fuertes en Bahía Blanca",
       "resumen": [
-        "El lunes 7 de diciembre rige como día no laborable y el martes 8 es feriado nacional por la Inmaculada Concepción. Ambas jornadas implican modificaciones y esquemas especiales en la atención estatal y en el funcionamiento del transporte público."
-      ],
-      "fuentes": [
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/informacion-general/como-funcionan-los-trenes-colectivos-subtes-y-servicios-publicos-el-fin-semana-largo-n6352947"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/prestacion-de-los-servicios-para-manana-y-el-martes/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio licita la repavimentación de 65 cuadras en cuatro sectores",
-      "resumen": [
-        "La comuna abrió la licitación para ejecutar trabajos de nueva carpeta asfáltica, reconstrucción de pavimentos de hormigón y arreglo de baches. Las obras se distribuirán en cuatro zonas de la ciudad y tendrán plazos de ejecución de entre 60 y 90 días."
+        "El Servicio Meteorológico Nacional emitió un alerta por tormentas, viento y precipitaciones que podrían registrarse hacia la noche del martes feriado. Mientras tanto, continuarán las altas temperaturas en la ciudad, con marcas superiores a los 30 grados."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-5-0-34-cuatro-sectores-y-65-cuadras-como-sera-el-nuevo-plan-de-repavimentacion"
-        }
-      ]
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Calor con más de 30 grados en Bahía Blanca y alerta de tormentas para el martes",
-      "resumen": [
-        "El Servicio Meteorológico Nacional emitió una alerta amarilla por tormentas para el feriado del martes por la noche. En el inicio de la semana predominarán las altas temperaturas en la ciudad, con máximas que superarán los 30 grados, acompañadas por viento."
-      ],
-      "fuentes": [
+          "url": "https://www.lanueva.com/nota/2026-12-6-19-25-0-tormentas-viento-y-lluvia-emiten-un-alerta-para-bahia-blanca-y-la-zona"
+        },
         {
           "medio": "La Brújula 24",
           "url": "https://www.labrujula24.com/notas/2026/12/06/el-calor-seguira-instalado-en-bahia-y-anticipan-tormentas-para-el-martes-n534358/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-17-12-0-calor-y-viento-como-sera-el-inicio-de-la-semana-en-bahia-blanca"
         },
         {
           "medio": "Frente a Cano",
@@ -55,10 +25,40 @@
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "Javier Milei intensificó sus críticas a Lula y creció la tensión con Brasil",
+      "categoria": "Sociedad",
+      "titulo": "Debate por los datos de pobreza: el Gobierno cuestiona a la UCA y la CGT la defiende",
       "resumen": [
-        "El presidente argentino profundizó sus cuestionamientos públicos a Luiz Inácio Lula da Silva tras la cumbre de Montevideo. Lo acusó de perjudicar al Mercosur con políticas proteccionistas y criticó su reciente encuentro con el mandatario de Irán."
+        "Javier Milei difundió una carta docente que objeta la metodología del Observatorio de la UCA y pide guiarse por el Indec. En respuesta, la CGT respaldó a la institución y defendió sus mediciones, que ubicaron la pobreza en el 43,4% y la indigencia en el 9,8%."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/milei-difundio-una-carta-de-profesores-de-la-uca-que-critican-el-uso-de-la-medicion-de-la-pobreza-y-nid06122026/"
+        },
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/economia/la-cgt-respaldo-a-la-uca-y-cuestiono-al-gobierno-por-sus-ataques-contra-agustin-salvia-atE1M0G8QybE"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "Combustibles en Bahía Blanca: confirman estabilidad en precios y descartan faltantes",
+      "resumen": [
+        "En las estaciones de servicio de Bahía Blanca se constató un repunte en la venta de nafta y se descartaron nuevos incrementos en el corto plazo. Asimismo, garantizaron que no habrá problemas de suministro de gasoil para atender las labores de cosecha en la zona."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-6-15-20-0-nafta-en-bahia-blanca-aumentan-las-ventas-y-descartan-aumentos"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "Javier Milei profundizó sus críticas a Lula da Silva y sumó tensión al Mercosur",
+      "resumen": [
+        "El mandatario argentino renovó sus cuestionamientos al presidente brasileño luego de la cumbre en Montevideo. Lo acusó de sostener posturas proteccionistas y criticó su reunión en Turquía con el líder de Irán, al recordar los atentados sufridos en el país."
       ],
       "fuentes": [
         {
@@ -66,25 +66,25 @@
           "url": "https://www.ambito.com/politica/javier-milei-escala-las-criticas-lula-da-silva-y-tensa-aun-mas-la-relacion-brasil-el-futuro-del-mercosur-n6353094"
         },
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-16-56-0-milei-volvio-a-cargar-contra-lula-se-abrazo-con-los-que-nos-pusieron-dos-bombas-en-la-argentina"
-        },
-        {
           "medio": "El Cronista",
           "url": "https://www.cronista.com/economia-politica/milei-redoblo-las-criticas-contra-lula-da-silva-lo-acuso-de-perjudicar-al-mercosur-y-apunto-contra-su-vinculo-con-iran/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-6-16-56-0-milei-volvio-a-cargar-contra-lula-se-abrazo-con-los-que-nos-pusieron-dos-bombas-en-la-argentina"
         }
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "Cierra la inscripción para cursar carreras gratuitas en la UNS durante 2027",
+      "categoria": "Bahía Blanca",
+      "titulo": "Licitan la repavimentación y arreglo de 65 cuadras en cuatro sectores de Bahía Blanca",
       "resumen": [
-        "El próximo jueves 10 de diciembre vence el plazo de registro para las más de 60 carreras gratuitas que ofrece la Universidad Nacional del Sur. La casa de estudios local también cuenta con programas de becas y subsidios para los ingresantes."
+        "El Municipio abrió la licitación para reconstruir pavimentos de hormigón, tapar baches y renovar carpetas asfálticas. Los trabajos abarcarán cuatro zonas distintas de la ciudad y contarán con plazos de ejecución estipulados entre 60 y 90 días."
       ],
       "fuentes": [
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/06/ultimos-dias-para-inscribirse-en-las-carreras-que-la-uns-dictara-en-2027-n534347/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-6-5-0-34-cuatro-sectores-y-65-cuadras-como-sera-el-nuevo-plan-de-repavimentacion"
         }
       ]
     }
