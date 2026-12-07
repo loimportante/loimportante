@@ -1,90 +1,102 @@
 {
-  "fecha": "Domingo 6 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Lunes 7 de diciembre de 2026",
+  "actualizado": "19:29",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Clima",
-      "titulo": "Alerta meteorológica por calor y tormentas fuertes en Bahía Blanca",
+      "categoria": "Servicios",
+      "titulo": "Se normaliza la provisión de agua en Bahía tras solucionarse una falla eléctrica",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió un alerta por tormentas, viento y precipitaciones que podrían registrarse hacia la noche del martes feriado. Mientras tanto, continuarán las altas temperaturas en la ciudad, con marcas superiores a los 30 grados."
+        "Luego de un corte de energía que afectó el bombeo en la Planta Patagonia, comenzó a restablecerse en forma paulatina el suministro en diversos barrios de la zona alta de la ciudad, entre ellos Patagonia, Las Cañitas y San Agustín."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-19-25-0-tormentas-viento-y-lluvia-emiten-un-alerta-para-bahia-blanca-y-la-zona"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/07/absa-confirmo-que-se-reanudo-el-bombeo-de-agua-en-planta-patagonia-n534496/"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/06/el-calor-seguira-instalado-en-bahia-y-anticipan-tormentas-para-el-martes-n534358/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-7-11-8-0-por-un-corte-de-luz-en-absa-se-corto-el-agua-en-numerosos-barrios-de-bahia"
         },
         {
           "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/se-anticipan-tormentas-fuertes-para-el-martes-a-la-noche/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "Debate por los datos de pobreza: el Gobierno cuestiona a la UCA y la CGT la defiende",
-      "resumen": [
-        "Javier Milei difundió una carta docente que objeta la metodología del Observatorio de la UCA y pide guiarse por el Indec. En respuesta, la CGT respaldó a la institución y defendió sus mediciones, que ubicaron la pobreza en el 43,4% y la indigencia en el 9,8%."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/milei-difundio-una-carta-de-profesores-de-la-uca-que-critican-el-uso-de-la-medicion-de-la-pobreza-y-nid06122026/"
-        },
-        {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/economia/la-cgt-respaldo-a-la-uca-y-cuestiono-al-gobierno-por-sus-ataques-contra-agustin-salvia-atE1M0G8QybE"
+          "url": "https://frenteacano.com.ar/comienza-a-normalizarse-el-servicio-de-agua-luego-del-corte-de-luz/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "Combustibles en Bahía Blanca: confirman estabilidad en precios y descartan faltantes",
+      "titulo": "ARCA aplicó más de 250.000 recategorizaciones de oficio en el monotributo",
       "resumen": [
-        "En las estaciones de servicio de Bahía Blanca se constató un repunte en la venta de nafta y se descartaron nuevos incrementos en el corto plazo. Asimismo, garantizaron que no habrá problemas de suministro de gasoil para atender las labores de cosecha en la zona."
+        "El organismo fiscal ejecutó más de 250.000 cambios de categoría de oficio a contribuyentes. Ante estas modificaciones, durante el año se aceptaron cerca de 5.000 apelaciones, por lo que se recomienda revisar la situación tributaria."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-15-20-0-nafta-en-bahia-blanca-aumentan-las-ventas-y-descartan-aumentos"
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/arca-hizo-mas-de-250000-recategorizaciones-de-oficio-que-revisar-para-evitar-sorpresas-con-el-monotributo/"
         }
       ]
     },
     {
       "categoria": "Política",
-      "titulo": "Javier Milei profundizó sus críticas a Lula da Silva y sumó tensión al Mercosur",
+      "titulo": "Cruces entre el Gobierno y la UCA por el informe sobre los índices de pobreza",
       "resumen": [
-        "El mandatario argentino renovó sus cuestionamientos al presidente brasileño luego de la cumbre en Montevideo. Lo acusó de sostener posturas proteccionistas y criticó su reunión en Turquía con el líder de Irán, al recordar los atentados sufridos en el país."
+        "El ministro de Economía, Luis Caputo, afirmó que el director del observatorio social de la universidad actúa con fines políticos y cuestionó sus mediciones. En respuesta, la CGT respaldó a la entidad y sostuvo que negar la realidad no soluciona los problemas."
       ],
       "fuentes": [
         {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/politica/caputo-invoco-su-pasado-como-profesor-de-la-uca-y-apunto-contra-salvia-arjwy7v4UOqp"
+        },
+        {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/javier-milei-escala-las-criticas-lula-da-silva-y-tensa-aun-mas-la-relacion-brasil-el-futuro-del-mercosur-n6353094"
+          "url": "https://www.ambito.com/politica/la-cgt-respaldo-la-uca-y-agustin-salvia-frente-al-gobierno-negar-la-realidad-no-soluciona-los-problemas-n6353413"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/milei-redoblo-las-criticas-contra-lula-da-silva-lo-acuso-de-perjudicar-al-mercosur-y-apunto-contra-su-vinculo-con-iran/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-16-56-0-milei-volvio-a-cargar-contra-lula-se-abrazo-con-los-que-nos-pusieron-dos-bombas-en-la-argentina"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/caputo-siguio-con-la-polemica-contra-la-uca-persigue-un-objetivo-politico/"
         }
       ]
     },
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "Licitan la repavimentación y arreglo de 65 cuadras en cuatro sectores de Bahía Blanca",
+      "categoria": "Clima",
+      "titulo": "Prevén una jornada de intenso calor y tormentas fuertes en la ciudad",
       "resumen": [
-        "El Municipio abrió la licitación para reconstruir pavimentos de hormigón, tapar baches y renovar carpetas asfálticas. Los trabajos abarcarán cuatro zonas distintas de la ciudad y contarán con plazos de ejecución estipulados entre 60 y 90 días."
+        "El pronóstico meteorológico anticipa temperaturas elevadas acompañadas por tormentas fuertes para la zona. Especialistas aconsejan tomar precauciones para evitar cuadros de agotamiento o golpes de calor."
       ],
       "fuentes": [
         {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/calor-y-tormentas-fuertes-para-manana/"
+        },
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/07/alerta-por-las-altas-temperaturas-las-medidas-clave-para-prevenir-agotamiento-y-golpes-de-calor/"
+        },
+        {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-6-5-0-34-cuatro-sectores-y-65-cuadras-como-sera-el-nuevo-plan-de-repavimentacion"
+          "url": "https://www.lanueva.com/nota/2026-12-7-17-24-0-el-pronostico-como-estara-el-tiempo-este-martes-en-la-ciudad"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Abren las inscripciones para las colonias municipales de verano",
+      "resumen": [
+        "El trámite para anotar a niños de entre 5 y 13 años se desarrollará del miércoles 9 al viernes 11 de diciembre. El programa contará con siete sedes habilitadas en distintas dependencias de la ciudad, incluida la delegación de Comercial."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/07/abren-las-inscripciones-para-las-colonias-municipales-de-verano-2-n534499/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-7-14-4-0-vacaciones-2027-comienza-el-ciclo-de-inscripciones-para-las-colonias-municipales-de-verano"
+        },
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/07/las-inscripciones-para-las-colonias-municipales-2027-comienzan-este-miercoles-9-incluida-la-de-comercial/"
         }
       ]
     }
