@@ -1,13 +1,13 @@
 {
   "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "19:29",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Servicios",
-      "titulo": "Se normaliza la provisión de agua en Bahía tras solucionarse una falla eléctrica",
+      "titulo": "Se restablece paulatinamente el servicio de agua potable en los barrios afectados",
       "resumen": [
-        "Luego de un corte de energía que afectó el bombeo en la Planta Patagonia, comenzó a restablecerse en forma paulatina el suministro en diversos barrios de la zona alta de la ciudad, entre ellos Patagonia, Las Cañitas y San Agustín."
+        "Tras solucionarse un corte de energía que paralizó el bombeo en la Planta Patagonia de ABSA, el suministro de agua comenzó a normalizarse de forma gradual. El desperfecto afectó a diversos sectores de la zona alta de Bahía Blanca, entre ellos Patagonia, Las Cañitas, San Agustín y San Ignacio."
       ],
       "fuentes": [
         {
@@ -19,59 +19,42 @@
           "url": "https://www.lanueva.com/nota/2026-12-7-11-8-0-por-un-corte-de-luz-en-absa-se-corto-el-agua-en-numerosos-barrios-de-bahia"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/comienza-a-normalizarse-el-servicio-de-agua-luego-del-corte-de-luz/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "ARCA aplicó más de 250.000 recategorizaciones de oficio en el monotributo",
-      "resumen": [
-        "El organismo fiscal ejecutó más de 250.000 cambios de categoría de oficio a contribuyentes. Ante estas modificaciones, durante el año se aceptaron cerca de 5.000 apelaciones, por lo que se recomienda revisar la situación tributaria."
-      ],
-      "fuentes": [
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/arca-hizo-mas-de-250000-recategorizaciones-de-oficio-que-revisar-para-evitar-sorpresas-con-el-monotributo/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/absa-se-recupero-el-bombeo-de-agua-en-la-zona-alta/"
         }
       ]
     },
     {
       "categoria": "Política",
-      "titulo": "Cruces entre el Gobierno y la UCA por el informe sobre los índices de pobreza",
+      "titulo": "El Gobierno y la CGT se cruzaron por las mediciones de pobreza del observatorio de la UCA",
       "resumen": [
-        "El ministro de Economía, Luis Caputo, afirmó que el director del observatorio social de la universidad actúa con fines políticos y cuestionó sus mediciones. En respuesta, la CGT respaldó a la entidad y sostuvo que negar la realidad no soluciona los problemas."
+        "El ministro de Economía, Luis Caputo, afirmó que el director del área social de la UCA persigue un objetivo político y usa el nombre universitario. La CGT respaldó al investigador Agustín Salvia y advirtió que negar la realidad no soluciona los problemas, mientras docentes elevaron quejas internas a la institución."
       ],
       "fuentes": [
         {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/politica/caputo-invoco-su-pasado-como-profesor-de-la-uca-y-apunto-contra-salvia-arjwy7v4UOqp"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-7-14-40-0-sigue-la-polemica-por-el-informe-de-la-uca-caputo-aseguro-que-salvia-persigue-un-objetivo-politico"
         },
         {
           "medio": "Ámbito",
           "url": "https://www.ambito.com/politica/la-cgt-respaldo-la-uca-y-agustin-salvia-frente-al-gobierno-negar-la-realidad-no-soluciona-los-problemas-n6353413"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/caputo-siguio-con-la-polemica-contra-la-uca-persigue-un-objetivo-politico/"
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/politica/polemica-datos-pobreza-uca-profesores-envian-carta-rector-criticando-autor-redes-circula-video-francisco-defiende_0_xp5oAfASdJ.html"
         }
       ]
     },
     {
       "categoria": "Clima",
-      "titulo": "Prevén una jornada de intenso calor y tormentas fuertes en la ciudad",
+      "titulo": "Rige una alerta meteorológica para Bahía Blanca por tormentas y máximas de 32 grados",
       "resumen": [
-        "El pronóstico meteorológico anticipa temperaturas elevadas acompañadas por tormentas fuertes para la zona. Especialistas aconsejan tomar precauciones para evitar cuadros de agotamiento o golpes de calor."
+        "El pronóstico anticipa para este martes una jornada con temperaturas elevadas que rondarán los 32 grados. Hacia la noche, la ciudad ingresará bajo alerta amarilla por la llegada de lluvias y tormentas."
       ],
       "fuentes": [
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/calor-y-tormentas-fuertes-para-manana/"
-        },
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/07/alerta-por-las-altas-temperaturas-las-medidas-clave-para-prevenir-agotamiento-y-golpes-de-calor/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/07/se-anticipa-un-martes-con-calor-y-lluvias-hay-alerta-amarilla-para-la-noche-n534536/"
         },
         {
           "medio": "La Nueva",
@@ -80,10 +63,23 @@
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "Abren las inscripciones para las colonias municipales de verano",
+      "categoria": "Economía",
+      "titulo": "ANSES inicia el calendario de cobros de diciembre para jubilados con aguinaldo y aumento",
       "resumen": [
-        "El trámite para anotar a niños de entre 5 y 13 años se desarrollará del miércoles 9 al viernes 11 de diciembre. El programa contará con siete sedes habilitadas en distintas dependencias de la ciudad, incluida la delegación de Comercial."
+        "El organismo previsional habilitó el cronograma de pagos correspondiente a este mes para jubilaciones, pensiones y beneficiarios de la AUH. Las liquidaciones se realizan según la terminación del documento de identidad e incluyen el medio aguinaldo y los aumentos fijados."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/anses-abre-el-calendario-de-pagos-de-diciembre-2026-para-jubilados-y-pensionados-cuando-cobro-con-aguinaldo-y-aumento-todas-las-fechas/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "Abre la inscripción para las colonias municipales de verano en siete sedes de la ciudad",
+      "resumen": [
+        "El registro se llevará a cabo entre el miércoles 9 y el viernes 11 de diciembre en diferentes puntos y delegaciones comunales, incluida la de Ingeniero White. La propuesta recreativa contempla siete sedes destinadas a chicas y chicos de entre 5 y 13 años."
       ],
       "fuentes": [
         {
