@@ -1,98 +1,106 @@
 {
-  "fecha": "Lunes 7 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Martes 8 de diciembre de 2026",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Servicios",
-      "titulo": "Se restablece paulatinamente el servicio de agua potable en los barrios afectados",
+      "categoria": "Clima",
+      "titulo": "Rige un alerta meteorológico por tormentas fuertes para Bahía Blanca y la región",
       "resumen": [
-        "Tras solucionarse un corte de energía que paralizó el bombeo en la Planta Patagonia de ABSA, el suministro de agua comenzó a normalizarse de forma gradual. El desperfecto afectó a diversos sectores de la zona alta de Bahía Blanca, entre ellos Patagonia, Las Cañitas, San Agustín y San Ignacio."
+        "El Servicio Meteorológico Nacional emitió un alerta amarillo que prevé precipitaciones intensas en lapsos cortos, importante actividad eléctrica, ráfagas de viento y eventual caída de granizo para la ciudad y distritos vecinos."
       ],
       "fuentes": [
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/07/absa-confirmo-que-se-reanudo-el-bombeo-de-agua-en-planta-patagonia-n534496/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-alerta-amarilla-por-tormentas-para-la-ciudad-y-la-region-se-esperan-fuertes-rafagas-y-posible-caida-de-granizo/"
         },
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-7-11-8-0-por-un-corte-de-luz-en-absa-se-corto-el-agua-en-numerosos-barrios-de-bahia"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/08/sigue-vigente-la-alerta-amarilla-por-tormentas-para-bahia-que-se-espera-en-las-proximas-horas-n534656/"
+        }
+      ]
+    },
+    {
+      "categoria": "Seguridad",
+      "titulo": "Un grupo armado asaltó a una familia en una vivienda del barrio San Miguel",
+      "resumen": [
+        "Al menos cuatro delincuentes armados irrumpieron durante la madrugada en una casa de calle Bouchard al 4400. Tras amenazar a dos adultos y dos menores presentes en el domicilio, escaparon con una suma millonaria en efectivo y diversos elementos de valor."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-violento-robo-en-el-barrio-san-miguel-cuatro-delincuentes-armados-asaltaron-una-vivienda-y-amenazaron-a-una-familia/"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/absa-se-recupero-el-bombeo-de-agua-en-la-zona-alta/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "El Gobierno y la CGT se cruzaron por las mediciones de pobreza del observatorio de la UCA",
-      "resumen": [
-        "El ministro de Economía, Luis Caputo, afirmó que el director del área social de la UCA persigue un objetivo político y usa el nombre universitario. La CGT respaldó al investigador Agustín Salvia y advirtió que negar la realidad no soluciona los problemas, mientras docentes elevaron quejas internas a la institución."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-7-14-40-0-sigue-la-polemica-por-el-informe-de-la-uca-caputo-aseguro-que-salvia-persigue-un-objetivo-politico"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/la-cgt-respaldo-la-uca-y-agustin-salvia-frente-al-gobierno-negar-la-realidad-no-soluciona-los-problemas-n6353413"
-        },
-        {
-          "medio": "Clarín",
-          "url": "https://www.clarin.com/politica/polemica-datos-pobreza-uca-profesores-envian-carta-rector-criticando-autor-redes-circula-video-francisco-defiende_0_xp5oAfASdJ.html"
-        }
-      ]
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Rige una alerta meteorológica para Bahía Blanca por tormentas y máximas de 32 grados",
-      "resumen": [
-        "El pronóstico anticipa para este martes una jornada con temperaturas elevadas que rondarán los 32 grados. Hacia la noche, la ciudad ingresará bajo alerta amarilla por la llegada de lluvias y tormentas."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/07/se-anticipa-un-martes-con-calor-y-lluvias-hay-alerta-amarilla-para-la-noche-n534536/"
+          "url": "https://bvcnoticias.com.ar/2026/12/barrio-san-miguel-amenazaron-con-armas-a-cuatro-personas-y-se-llevaron-una-suma-millonaria/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-7-17-24-0-el-pronostico-como-estara-el-tiempo-este-martes-en-la-ciudad"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "ANSES inicia el calendario de cobros de diciembre para jubilados con aguinaldo y aumento",
-      "resumen": [
-        "El organismo previsional habilitó el cronograma de pagos correspondiente a este mes para jubilaciones, pensiones y beneficiarios de la AUH. Las liquidaciones se realizan según la terminación del documento de identidad e incluyen el medio aguinaldo y los aumentos fijados."
-      ],
-      "fuentes": [
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/anses-abre-el-calendario-de-pagos-de-diciembre-2026-para-jubilados-y-pensionados-cuando-cobro-con-aguinaldo-y-aumento-todas-las-fechas/"
+          "url": "https://www.lanueva.com/nota/2026-12-8-9-6-0-asalto-en-una-vivienda-delincuentes-armados-robaron-dinero-dos-televisores-y-celulares"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Abre la inscripción para las colonias municipales de verano en siete sedes de la ciudad",
+      "titulo": "Un choque entre camiones en la Ruta 51 dejó un muerto y un herido",
       "resumen": [
-        "El registro se llevará a cabo entre el miércoles 9 y el viernes 11 de diciembre en diferentes puntos y delegaciones comunales, incluida la de Ingeniero White. La propuesta recreativa contempla siete sedes destinadas a chicas y chicos de entre 5 y 13 años."
+        "El siniestro vial ocurrió en el kilómetro 467, cerca del puente Querandíes, en el tramo entre Pringles y Olavarría. A raíz del impacto, uno de los transportistas falleció en el acto, mientras que el otro conductor debió ser internado fuera de peligro."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/07/abren-las-inscripciones-para-las-colonias-municipales-de-verano-2-n534499/"
+          "url": "https://www.labrujula24.com/notas/2026/12/08/impactante-choque-de-camiones-en-la-ruta-51-un-muerto-n534649/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-7-14-4-0-vacaciones-2027-comienza-el-ciclo-de-inscripciones-para-las-colonias-municipales-de-verano"
+          "url": "https://www.lanueva.com/nota/2026-12-8-18-44-0-un-hombre-murio-tras-un-violento-choque-entre-dos-camiones-en-la-ruta-51"
         },
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/07/las-inscripciones-para-las-colonias-municipales-2027-comienzan-este-miercoles-9-incluida-la-de-comercial/"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/ruta-51-un-muerto-en-un-impactante-choque-entre-camiones/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "El fin de semana largo movilizó a 1,5 millones de turistas con caída en el gasto diario",
+      "resumen": [
+        "El feriado por la Inmaculada Concepción registró un impacto cercano a los 400.000 millones de pesos y un aumento en la cantidad de viajeros respecto a 2025. Sin embargo, las mediciones sectoriales advirtieron una baja real en el desembolso por persona."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/finde-xxl-viajaron-mas-de-15-millones-de-turistas-pero-cayo-el-gasto-por-persona/"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/el-fin-de-semana-largo-movilizo-casi-400000-millones-y-dejo-una-senal-clave-de-cara-al-verano/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/fin-de-semana-largo-viajaron-mas-de-15-millones-pero-gastaron-menos/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Hallaron muerta en El Calafate a la turista bonaerense que era buscada",
+      "resumen": [
+        "Los equipos de rescate localizaron el cuerpo de Romina Lescano Díaz en el interior de una grieta en el cerro Calafate tras cinco días de rastrillajes. La mujer de 38 años, oriunda de Tigre, estaba desaparecida desde el 30 de noviembre."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/hallan-sin-vida-a-romina-lescano-en-el-calafate/"
+        },
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/sociedad/tras-una-semana-sin-rastros-concentran-la-busqueda-en-una-nueva-zona-clave-del-cerro-calafate-nid07122026/"
+        },
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/informacion-general/desesperada-busqueda-romina-lescano-santa-cruz-ampliaron-los-rastrillajes-y-no-descartan-que-permanezca-la-montana-n6353707"
         }
       ]
     }
