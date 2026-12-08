@@ -1,18 +1,22 @@
 {
   "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Clima",
-      "titulo": "Rige un alerta meteorológico por tormentas fuertes para Bahía Blanca y la región",
+      "titulo": "Rige una alerta amarilla por tormentas fuertes para Bahía Blanca y la región",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió un alerta amarillo que prevé precipitaciones intensas en lapsos cortos, importante actividad eléctrica, ráfagas de viento y eventual caída de granizo para la ciudad y distritos vecinos."
+        "El Servicio Meteorológico Nacional mantiene un aviso por tormentas intensas en la ciudad y distritos cercanos. El fenómeno prevé abundante caída de agua en lapsos cortos, intensa actividad eléctrica, ráfagas de viento y ocasional caída de granizo, con temperaturas que rondarán entre los 20 y 29 grados."
       ],
       "fuentes": [
         {
           "medio": "360 Más Noticias",
           "url": "https://360masnoticias.com/bahia-blanca-alerta-amarilla-por-tormentas-para-la-ciudad-y-la-region-se-esperan-fuertes-rafagas-y-posible-caida-de-granizo/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-8-19-33-0-alerta-por-tormentas-fuertes-en-bahia-blanca-como-seguira-el-tiempo-durante-las-proximas-horas"
         },
         {
           "medio": "La Brújula 24",
@@ -21,73 +25,23 @@
       ]
     },
     {
-      "categoria": "Seguridad",
-      "titulo": "Un grupo armado asaltó a una familia en una vivienda del barrio San Miguel",
+      "categoria": "Servicios",
+      "titulo": "El Concejo Deliberante empieza a tratar el presupuesto municipal y el transporte",
       "resumen": [
-        "Al menos cuatro delincuentes armados irrumpieron durante la madrugada en una casa de calle Bouchard al 4400. Tras amenazar a dos adultos y dos menores presentes en el domicilio, escaparon con una suma millonaria en efectivo y diversos elementos de valor."
+        "Funcionarios de diversas áreas comunales concurren al Concejo Deliberante local para exponer el proyecto del presupuesto 2027. La discusión incluye una revisión integral del sistema de transporte público de pasajeros, un punto clave para los usuarios bahienses."
       ],
       "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-violento-robo-en-el-barrio-san-miguel-cuatro-delincuentes-armados-asaltaron-una-vivienda-y-amenazaron-a-una-familia/"
-        },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/barrio-san-miguel-amenazaron-con-armas-a-cuatro-personas-y-se-llevaron-una-suma-millonaria/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-8-9-6-0-asalto-en-una-vivienda-delincuentes-armados-robaron-dinero-dos-televisores-y-celulares"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Un choque entre camiones en la Ruta 51 dejó un muerto y un herido",
-      "resumen": [
-        "El siniestro vial ocurrió en el kilómetro 467, cerca del puente Querandíes, en el tramo entre Pringles y Olavarría. A raíz del impacto, uno de los transportistas falleció en el acto, mientras que el otro conductor debió ser internado fuera de peligro."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/08/impactante-choque-de-camiones-en-la-ruta-51-un-muerto-n534649/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-8-18-44-0-un-hombre-murio-tras-un-violento-choque-entre-dos-camiones-en-la-ruta-51"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/ruta-51-un-muerto-en-un-impactante-choque-entre-camiones/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "El fin de semana largo movilizó a 1,5 millones de turistas con caída en el gasto diario",
-      "resumen": [
-        "El feriado por la Inmaculada Concepción registró un impacto cercano a los 400.000 millones de pesos y un aumento en la cantidad de viajeros respecto a 2025. Sin embargo, las mediciones sectoriales advirtieron una baja real en el desembolso por persona."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/finde-xxl-viajaron-mas-de-15-millones-de-turistas-pero-cayo-el-gasto-por-persona/"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/el-fin-de-semana-largo-movilizo-casi-400000-millones-y-dejo-una-senal-clave-de-cara-al-verano/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/fin-de-semana-largo-viajaron-mas-de-15-millones-pero-gastaron-menos/"
+          "url": "https://bvcnoticias.com.ar/2026/12/el-hcd-empieza-a-debatir-el-presupuesto-y-el-sistema-de-transporte-publico/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Hallaron muerta en El Calafate a la turista bonaerense que era buscada",
+      "titulo": "Encontraron muerta en El Calafate a la turista que buscaban hace una semana",
       "resumen": [
-        "Los equipos de rescate localizaron el cuerpo de Romina Lescano Díaz en el interior de una grieta en el cerro Calafate tras cinco días de rastrillajes. La mujer de 38 años, oriunda de Tigre, estaba desaparecida desde el 30 de noviembre."
+        "Los equipos de rescate hallaron sin vida a Romina Lescano Díaz en el interior de una grieta del cerro Calafate. La mujer de 38 años, oriunda del partido de Tigre, permanecía desaparecida desde fines de noviembre tras salir hacia la zona montañosa. Se investigan las causas del hecho, con la presunción inicial de una caída."
       ],
       "fuentes": [
         {
@@ -96,11 +50,49 @@
         },
         {
           "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/sociedad/tras-una-semana-sin-rastros-concentran-la-busqueda-en-una-nueva-zona-clave-del-cerro-calafate-nid07122026/"
+          "url": "https://www.lanacion.com.ar/sociedad/encontraron-muerta-a-romina-la-turista-argentina-de-38-anos-que-habia-desaparecido-en-el-calafate-nid08122026/"
         },
         {
           "medio": "Ámbito",
           "url": "https://www.ambito.com/informacion-general/desesperada-busqueda-romina-lescano-santa-cruz-ampliaron-los-rastrillajes-y-no-descartan-que-permanezca-la-montana-n6353707"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "Obispos bonaerenses reclaman la aprobación urgente de la ley contra la ludopatía",
+      "resumen": [
+        "La Iglesia de la provincia de Buenos Aires exigió al Senado provincial que avance con la sanción de una norma para prevenir la adicción al juego y regular las apuestas. A través de un documento oficial, los prelados remarcaron la urgencia de lograr acuerdos legislativos para proteger a la comunidad frente a esta problemática."
+      ],
+      "fuentes": [
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/no-se-puede-jugar-con-la-vida-obispos-reclaman-al-senado-bonaerense-que-apruebe-la-ley-contra-la-ludopatia/"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/08/obispos-reclaman-al-senado-bonaerense-que-apruebe-la-ley-contra-la-ludopatia-n534637/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "Viajaron 1,5 millones de turistas el fin de semana largo pero bajó el gasto diario",
+      "resumen": [
+        "Más de 1,5 millones de personas se trasladaron por el país durante el último feriado, lo que significó un alza de turistas respecto del año previo. Sin embargo, los relevamientos mostraron un retroceso en el gasto promedio que realizó cada visitante por jornada, una señal que el sector comercial sigue de cerca de cara al verano."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/el-fin-de-semana-largo-movilizo-casi-400000-millones-y-dejo-una-senal-clave-de-cara-al-verano/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/finde-xxl-viajaron-mas-de-15-millones-de-turistas-pero-cayo-el-gasto-por-persona/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/fin-de-semana-largo-viajaron-mas-de-15-millones-pero-gastaron-menos/"
         }
       ]
     }
