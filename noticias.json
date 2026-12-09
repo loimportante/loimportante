@@ -1,98 +1,102 @@
 {
-  "fecha": "Martes 8 de diciembre de 2026",
-  "actualizado": "20:01",
+  "fecha": "Miércoles 9 de diciembre de 2026",
+  "actualizado": "08:02",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Clima",
-      "titulo": "Rige una alerta amarilla por tormentas fuertes para Bahía Blanca y la región",
-      "resumen": [
-        "El Servicio Meteorológico Nacional mantiene un aviso por tormentas intensas en la ciudad y distritos cercanos. El fenómeno prevé abundante caída de agua en lapsos cortos, intensa actividad eléctrica, ráfagas de viento y ocasional caída de granizo, con temperaturas que rondarán entre los 20 y 29 grados."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-alerta-amarilla-por-tormentas-para-la-ciudad-y-la-region-se-esperan-fuertes-rafagas-y-posible-caida-de-granizo/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-8-19-33-0-alerta-por-tormentas-fuertes-en-bahia-blanca-como-seguira-el-tiempo-durante-las-proximas-horas"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/08/sigue-vigente-la-alerta-amarilla-por-tormentas-para-bahia-que-se-espera-en-las-proximas-horas-n534656/"
-        }
-      ]
-    },
-    {
       "categoria": "Servicios",
-      "titulo": "El Concejo Deliberante empieza a tratar el presupuesto municipal y el transporte",
+      "titulo": "ATE anunció medidas de fuerza en 24 aeropuertos del país entre el 15 y el 31 de diciembre",
       "resumen": [
-        "Funcionarios de diversas áreas comunales concurren al Concejo Deliberante local para exponer el proyecto del presupuesto 2027. La discusión incluye una revisión integral del sistema de transporte público de pasajeros, un punto clave para los usuarios bahienses."
+        "La Asociación Trabajadores del Estado confirmó medidas de fuerza por reclamos salariales que afectarán 24 terminales aéreas durante la segunda quincena del mes. La protesta pone en alerta los vuelos durante las fiestas, aunque se informó que se garantizarán traslados sanitarios, humanitarios y oficiales."
       ],
       "fuentes": [
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/el-hcd-empieza-a-debatir-el-presupuesto-y-el-sistema-de-transporte-publico/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "Encontraron muerta en El Calafate a la turista que buscaban hace una semana",
-      "resumen": [
-        "Los equipos de rescate hallaron sin vida a Romina Lescano Díaz en el interior de una grieta del cerro Calafate. La mujer de 38 años, oriunda del partido de Tigre, permanecía desaparecida desde fines de noviembre tras salir hacia la zona montañosa. Se investigan las causas del hecho, con la presunción inicial de una caída."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/hallan-sin-vida-a-romina-lescano-en-el-calafate/"
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/paro-en-aeropuertos-ate-confirmo-17-dias-de-protesta-y-hay-alerta-por-los-vuelos-en-las-fiestas/"
         },
         {
           "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/sociedad/encontraron-muerta-a-romina-la-turista-argentina-de-38-anos-que-habia-desaparecido-en-el-calafate-nid08122026/"
+          "url": "https://www.lanacion.com.ar/sociedad/ate-anuncio-un-paro-en-24-aeropuertos-del-pais-por-15-dias-nid09122026/"
         },
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/informacion-general/desesperada-busqueda-romina-lescano-santa-cruz-ampliaron-los-rastrillajes-y-no-descartan-que-permanezca-la-montana-n6353707"
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/ate-anuncio-medidas-de-fuerza-en-24-aeropuertos-del-pais-a-partir-del-15-de-diciembre/"
         }
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "Obispos bonaerenses reclaman la aprobación urgente de la ley contra la ludopatía",
+      "categoria": "Bahía Blanca",
+      "titulo": "El Concejo Deliberante comenzó a debatir el Presupuesto 2027 y el transporte público",
       "resumen": [
-        "La Iglesia de la provincia de Buenos Aires exigió al Senado provincial que avance con la sanción de una norma para prevenir la adicción al juego y regular las apuestas. A través de un documento oficial, los prelados remarcaron la urgencia de lograr acuerdos legislativos para proteger a la comunidad frente a esta problemática."
+        "Funcionarios municipales iniciaron reuniones con concejales para evaluar el proyecto de gastos comunales, que contempla 412.000 millones de pesos, con un alza en salud y sin fondos previstos desde la Nación. En simultáneo, las comisiones legislativas continúan con el análisis de la licitación del transporte público bahiense."
       ],
       "fuentes": [
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/no-se-puede-jugar-con-la-vida-obispos-reclaman-al-senado-bonaerense-que-apruebe-la-ley-contra-la-ludopatia/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-9-5-0-35-presupuesto-2027-fuerte-aumento-en-salud-cero-pesos-de-nacion-y-algunos-cambios-en-provincia"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/08/obispos-reclaman-al-senado-bonaerense-que-apruebe-la-ley-contra-la-ludopatia-n534637/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/el-hcd-empieza-a-debatir-el-presupuesto-y-el-sistema-de-transporte-publico/"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/el-concejo-deliberante-comenzara-a-analizar-el-presupuesto-municipal-2027/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "Viajaron 1,5 millones de turistas el fin de semana largo pero bajó el gasto diario",
+      "titulo": "El Gobierno promulgó la reforma de la Carta Orgánica del Banco Central",
       "resumen": [
-        "Más de 1,5 millones de personas se trasladaron por el país durante el último feriado, lo que significó un alza de turistas respecto del año previo. Sin embargo, los relevamientos mostraron un retroceso en el gasto promedio que realizó cada visitante por jornada, una señal que el sector comercial sigue de cerca de cara al verano."
+        "A través del Decreto 1446/2026, entró en vigencia la Ley 27.833, que establece como misión principal y exclusiva del Banco Central preservar el valor de la moneda. La nueva normativa prohíbe a la entidad financiar al Tesoro y dispone auditorías externas con rotación obligatoria."
       ],
       "fuentes": [
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/el-fin-de-semana-largo-movilizo-casi-400000-millones-y-dejo-una-senal-clave-de-cara-al-verano/"
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/economia/reforma-del-banco-central-que-cambia-con-la-nueva-carta-organica-que-promulgo-el-gobierno-aoFR72N0yLKt"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/finde-xxl-viajaron-mas-de-15-millones-de-turistas-pero-cayo-el-gasto-por-persona/"
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/economia/el-gobierno-promulgo-la-reforma-la-carta-organica-del-bcra-que-cambia-las-reservas-y-el-financiamiento-al-tesoro-n6353833"
         },
         {
           "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/fin-de-semana-largo-viajaron-mas-de-15-millones-pero-gastaron-menos/"
+          "url": "https://frenteacano.com.ar/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-banco-central/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "El gremio docente FEB realiza un paro de actividades en escuelas bonaerenses",
+      "resumen": [
+        "La Federación de Educadores Bonaerenses dispuso una medida de fuerza para este miércoles en reclamo de un aumento salarial urgente. La protesta de la organización marca una diferencia con el resto de los sindicatos que componen el Frente de Unidad Docente."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/gremio-docente-realiza-este-miercoles-un-paro-en-reclamo-de-aumento-salarial-ya/"
+        }
+      ]
+    },
+    {
+      "categoria": "Seguridad",
+      "titulo": "Un camionero murió tras un choque entre dos camiones sobre la ruta 51",
+      "resumen": [
+        "Un hombre de 52 años perdió la vida tras una violenta colisión entre dos vehículos de carga cerca del puente Querandíes, a la altura del kilómetro 467 en dirección a Laprida. El conductor del otro camión involucrado fue trasladado a un centro médico fuera de peligro."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/murio-un-camionero-de-52-anos-tras-un-choque-entre-dos-camiones-en-la-ruta-51/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-8-18-44-0-un-hombre-murio-tras-un-violento-choque-entre-dos-camiones-en-la-ruta-51"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/un-hombre-murio-en-el-choque-entre-dos-camiones-sobre-la-ruta-51/"
         }
       ]
     }
