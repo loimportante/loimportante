@@ -1,22 +1,22 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Escape de gas generó alarma e internaron a una vecina en Ingeniero White",
+      "titulo": "Una nube de gas tóxico causó alarma y una internación en Ingeniero White",
       "resumen": [
-        "Una sustancia almacenada al aire libre reaccionó con la lluvia y provocó una nube tóxica en la calle Cárrega, en Ingeniero White. Una mujer debió ser trasladada a un centro médico, mientras personal especializado logró controlar el episodio."
+        "Un escape de sustancias químicas al aire libre, que reaccionaron al contacto con la lluvia, provocó alerta en la calle Cárrega al 3.700. Personal especializado debió intervenir para controlar la situación y una empleada de la firma Ecotec Fumigation fue trasladada a un centro médico para su atención."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-17-9-0-alarma-en-ingeniero-white-por-una-nube-de-gas-toxico-en-plena-calle"
-        },
-        {
           "medio": "La Brújula 24",
           "url": "https://www.labrujula24.com/notas/2026/12/09/una-nube-de-gas-causo-alarma-en-white-una-persona-fue-internada-n534811/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-9-17-9-0-alarma-en-ingeniero-white-por-una-nube-de-gas-toxico-en-plena-calle"
         },
         {
           "medio": "Ingeniero White",
@@ -26,9 +26,9 @@
     },
     {
       "categoria": "Economía",
-      "titulo": "Javier Milei presentó los cambios en la Carta Orgánica del Banco Central",
+      "titulo": "El Gobierno promulgó la reforma a la Carta Orgánica del Banco Central",
       "resumen": [
-        "El Presidente encabezó un acto en la sede del Banco Central para formalizar la nueva Carta Orgánica. Durante la actividad, afirmó que la medida frena la emisión de billetes y quitó una placa del ingreso para reflejar el nuevo mandato institucional."
+        "El presidente Javier Milei encabezó un acto en la sede del Banco Central para formalizar las modificaciones a la Carta Orgánica de la entidad. Durante la actividad se retiró una placa instalada en 2012 y el mandatario afirmó que la nueva normativa busca ponerle fin a la emisión descontrolada de billetes para preservar la moneda."
       ],
       "fuentes": [
         {
@@ -40,16 +40,16 @@
           "url": "https://www.lanacion.com.ar/politica/javier-milei-encabeza-un-acto-para-celebrar-la-reforma-de-la-carta-organica-del-bcra-nid09122026/"
         },
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-19-4-0-en-la-vieja-carta-organica-la-moneda-era-el-juguete-de-los-gobiernos-dijo-milei-sobre-el-central"
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/politica/javier-milei-encabezara-un-acto-el-banco-central-la-reforma-la-carta-organica-n6353489"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Las universidades rechazaron la oferta del Gobierno para el Presupuesto 2027",
+      "titulo": "Rectores universitarios rechazaron la propuesta de presupuesto del Gobierno nacional",
       "resumen": [
-        "Los rectores nucleados en el CIN consideraron insuficiente la oferta del Ejecutivo de 9,3 billones de pesos para 2027 y ratificaron su reclamo de 11 billones. La negociación se tensó a la espera de definiciones en el Congreso."
+        "Las autoridades de las universidades nacionales desestimaron la partida de 9,3 billones de pesos planteada por el Ejecutivo para 2027, tras considerarla insuficiente para el funcionamiento del sector. Desde el Consejo Interuniversitario Nacional reclamaron precisiones y elevaron una solicitud de 11 billones de pesos."
       ],
       "fuentes": [
         {
@@ -68,9 +68,9 @@
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Causa Bahiense del Norte: citan a indagatoria a un perito y a un directivo",
+      "titulo": "Causa Bahiense del Norte: citan a indagatoria a un dirigente y a un perito",
       "resumen": [
-        "La fiscalía citó como imputados a un dirigente del club y a un perito por presuntas anomalías en los informes técnicos. La causa investiga sospechas de interferencias indebidas en los peritajes del derrumbe fatal que provocó 13 muertes."
+        "La fiscal Marina Lara convocó como imputados a un miembro de la comisión directiva del club y a un perito de la causa que analiza el colapso del gimnasio ocurrido durante el temporal de diciembre de 2023. La investigación busca determinar si existieron contactos o agregados indebidos en los informes sobre el derrumbe fatal."
       ],
       "fuentes": [
         {
@@ -78,29 +78,29 @@
           "url": "https://www.lanueva.com/nota/2026-12-9-11-7-0-bahiense-del-norte-ii-citan-a-indagatoria-a-un-perito-y-a-un-dirigente-del-club"
         },
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/derrumbe-en-bahiense-del-norte-citan-a-declarar-a-un-perito-y-un-dirigente/"
-        },
-        {
           "medio": "360 Más Noticias",
           "url": "https://360masnoticias.com/bahia-blanca-bahiense-del-norte-citan-como-imputado-a-un-perito-y-a-un-integrante-de-la-comision-directiva-club/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/derrumbe-en-bahiense-del-norte-citan-a-declarar-a-un-perito-y-un-dirigente/"
         }
       ]
     },
     {
       "categoria": "Servicios",
-      "titulo": "ATE anunció medidas de fuerza en aeropuertos durante las fiestas de fin de año",
+      "titulo": "Las estaciones de servicio tendrán atención reducida durante las noches de las fiestas",
       "resumen": [
-        "La Asociación Trabajadores del Estado convocó a protestas gremiales entre el 15 y el 31 de diciembre en reclamo salarial. El gremio advirtió que las medidas podrían ocasionar demoras en los vuelos en todo el país hacia fin de año."
+        "Los expendios de combustible no brindarán atención habitual al público durante las noches del 24 y el 31 de diciembre. En ambas fechas se mantendrán únicamente guardias mínimas operativas para atender vehículos afectados a emergencias, por lo que los usuarios deberán prever la carga con anticipación."
       ],
       "fuentes": [
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-9-18-39-0-horario-restringido-como-funcionaran-las-estaciones-de-servicio-durante-las-fiestas-de-fin-de-ano"
         },
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/09/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/estaciones-de-servicio-cerraran-en-navidad-y-ano-nuevo/"
         }
       ]
     }
