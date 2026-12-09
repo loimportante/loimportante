@@ -1,13 +1,76 @@
 {
   "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "13:03",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Causa Bahiense del Norte: imputan a un perito y a un directivo del club",
+      "titulo": "Escape de gas generó alarma e internaron a una vecina en Ingeniero White",
       "resumen": [
-        "En el marco de la investigación derivada del derrumbe en Bahiense del Norte ocurrido en diciembre de 2023, la fiscalía citó a indagatoria a un perito y a un integrante de la comisión directiva. La Justicia busca determinar si existieron interferencias indebidas en los informes técnicos sobre la caída de la estructura."
+        "Una sustancia almacenada al aire libre reaccionó con la lluvia y provocó una nube tóxica en la calle Cárrega, en Ingeniero White. Una mujer debió ser trasladada a un centro médico, mientras personal especializado logró controlar el episodio."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-9-17-9-0-alarma-en-ingeniero-white-por-una-nube-de-gas-toxico-en-plena-calle"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/09/una-nube-de-gas-causo-alarma-en-white-una-persona-fue-internada-n534811/"
+        },
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/09/la-calle-carrega-se-vio-afectada-por-una-nube-toxica-que-genero-preocupacion-en-los-vecinos/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "Javier Milei presentó los cambios en la Carta Orgánica del Banco Central",
+      "resumen": [
+        "El Presidente encabezó un acto en la sede del Banco Central para formalizar la nueva Carta Orgánica. Durante la actividad, afirmó que la medida frena la emisión de billetes y quitó una placa del ingreso para reflejar el nuevo mandato institucional."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/milei-celebro-al-reforma-de-la-carta-organica-le-estamos-poniendo-un-cepo-a-la-maquina-de-imprimir-billetes/"
+        },
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-encabeza-un-acto-para-celebrar-la-reforma-de-la-carta-organica-del-bcra-nid09122026/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-9-19-4-0-en-la-vieja-carta-organica-la-moneda-era-el-juguete-de-los-gobiernos-dijo-milei-sobre-el-central"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Las universidades rechazaron la oferta del Gobierno para el Presupuesto 2027",
+      "resumen": [
+        "Los rectores nucleados en el CIN consideraron insuficiente la oferta del Ejecutivo de 9,3 billones de pesos para 2027 y ratificaron su reclamo de 11 billones. La negociación se tensó a la espera de definiciones en el Congreso."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/09/los-rectores-rechazaron-la-oferta-del-gobierno-y-se-tensa-la-negociacion-por-el-presupuesto-universitario-n534785/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-9-14-21-0-los-rectores-rechazaron-la-oferta-del-gobierno-y-se-tensa-la-negociacion-por-el-presupuesto-universitario"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/el-cin-exigio-11-billones-para-el-sector-universitario-en-2027/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "Causa Bahiense del Norte: citan a indagatoria a un perito y a un directivo",
+      "resumen": [
+        "La fiscalía citó como imputados a un dirigente del club y a un perito por presuntas anomalías en los informes técnicos. La causa investiga sospechas de interferencias indebidas en los peritajes del derrumbe fatal que provocó 13 muertes."
       ],
       "fuentes": [
         {
@@ -15,8 +78,8 @@
           "url": "https://www.lanueva.com/nota/2026-12-9-11-7-0-bahiense-del-norte-ii-citan-a-indagatoria-a-un-perito-y-a-un-dirigente-del-club"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/09/causa-bahiense-del-norte-ii-imputan-a-un-perito-y-a-un-dirigente-n534743/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/derrumbe-en-bahiense-del-norte-citan-a-declarar-a-un-perito-y-un-dirigente/"
         },
         {
           "medio": "360 Más Noticias",
@@ -26,77 +89,18 @@
     },
     {
       "categoria": "Servicios",
-      "titulo": "Anuncian paros en 24 aeropuertos del país durante las Fiestas",
+      "titulo": "ATE anunció medidas de fuerza en aeropuertos durante las fiestas de fin de año",
       "resumen": [
-        "El gremio ATE llevará adelante medidas de fuerza entre el 15 y el 31 de diciembre en terminales aéreas de todo el país. La protesta afectará la operación habitual y podría generar demoras y cancelaciones de vuelos durante los viajes programados para fin de año."
+        "La Asociación Trabajadores del Estado convocó a protestas gremiales entre el 15 y el 31 de diciembre en reclamo salarial. El gremio advirtió que las medidas podrían ocasionar demoras en los vuelos en todo el país hacia fin de año."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/ate-anuncio-paros-24-aeropuertos-cuales-son-los-vuelos-afectados-y-que-pasa-si-ya-tengo-un-pasaje-n6354035"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/09/alerta-por-los-vuelos-en-las-fiestas-anuncian-medidas-de-fuerza-en-24-aeropuertos-n534741/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/"
         },
         {
           "medio": "Ingeniero White",
           "url": "https://www.ingenierowhite.com/2026/12/09/ate-anuncio-medidas-de-fuerza-en-aeropuertos-entre-el-15-y-el-31-de-diciembre/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "El Gobierno propuso aumentar a $ 9,3 billones el presupuesto universitario",
-      "resumen": [
-        "El Poder Ejecutivo ofreció a los rectores una partida de 9,3 billones de pesos para las casas de altos estudios, lo que representa una suba del 26% respecto del monto pautado al inicio. El Consejo Interuniversitario Nacional deberá definir si acepta la propuesta para destrabar el conflicto presupuestario."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/presupuesto-universitario-el-gobierno-les-envio-una-propuesta-economica-a-los-rectores-para-evitar-nid09122026/"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/financiamiento-universitario-el-gobierno-hizo-su-propuesta-y-la-decision-final-esta-manos-del-cin-n6354002"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/09/el-gobierno-mejoro-la-oferta-de-fondos-para-las-universidades-pero-sigue-por-debajo-de-lo-que-reclaman-n534767/"
-        }
-      ]
-    },
-    {
-      "categoria": "Seguridad",
-      "titulo": "Casación redujo a 10 años la pena para la conductora que mató a Sandra Romero",
-      "resumen": [
-        "El Tribunal de Casación bonaerense disminuyó de 14 a 10 años de cárcel la condena a Ángela Leguizamo. Aunque ratificó la figura de homicidio simple con dolo eventual por la muerte de la motociclista en Bahía Blanca, consideró excesivo el monto de la pena fijado en el juicio original."
-      ],
-      "fuentes": [
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/casacion-redujo-de-14-a-10-anos-la-condena-a-leguizamo-por-el-homicidio-de-sandra-romero/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-8-44-0-locura-al-volante-casacion-le-bajo-de-14-a-10-anos-la-pena-de-prision-a-leguizamo"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "Entró en vigencia la reforma de la Carta Orgánica del Banco Central",
-      "resumen": [
-        "El Gobierno nacional promulgó la Ley 27.833, que modifica la estructura y las facultades del Banco Central de la República Argentina. La normativa redefine límites y competencias de la autoridad monetaria, dejando sin efecto el esquema que regía desde 2012."
-      ],
-      "fuentes": [
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/el-gobierno-promulgo-la-reforma-de-la-carta-organica-del-banco-central/"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/reforma-del-bcra-uno-a-uno-los-cambios-clave-de-la-nueva-carta-organica-que-entra-en-vigencia-hoy/"
         }
       ]
     }
