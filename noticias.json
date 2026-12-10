@@ -1,13 +1,13 @@
 {
   "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Política",
-      "titulo": "Hubo principio de acuerdo universitario y el Senado dictaminó el Presupuesto",
+      "categoria": "Economía",
+      "titulo": "Acuerdo por el Presupuesto: dictaminan partidas de $9,3 billones para las universidades",
       "resumen": [
-        "Tras el reclamo de los rectores, el Gobierno aceptó conceder más partidas para garantizar la recomposición salarial y la actualización de gastos. Con ese entendimiento, La Libertad Avanza y bloques aliados lograron firmar el dictamen de mayoría en la Cámara alta para avanzar con el tratamiento de la ley."
+        "El oficialismo logró dictamen de mayoría en el Senado para el Presupuesto tras alcanzar un principio de acuerdo con los rectores de las universidades públicas. La propuesta fija partidas por 9,3 billones de pesos para garantizar el financiamiento y la recomposición salarial en las casas de altos estudios."
       ],
       "fuentes": [
         {
@@ -15,20 +15,41 @@
           "url": "https://www.ambito.com/politica/presupuesto-2027-el-senado-retoma-el-debate-el-financiamiento-universitario-el-centro-la-negociacion-n6354331"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/horas-decisivas-y-reuniones-contrarreloj-para-lograr-un-acuerdo-con-los-rectores-por-las-universidades/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-10-19-31-0-hemos-podido-avanzar-las-universidades-llegaron-a-un-principio-de-acuerdo-con-el-gobierno-por-el-presupuesto"
         },
         {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/horas-decisivas-y-reuniones-contrarreloj-para-lograr-un-acuerdo-con-los-rectores-por-las-universidades/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "La Provincia sancionó la ley contra la ludopatía y el control de apuestas online",
+      "resumen": [
+        "La Legislatura bonaerense aprobó por amplia mayoría una ley integral para regular los casinos virtuales. La normativa impone el reconocimiento facial obligatorio de los usuarios, restringe la publicidad de las plataformas, fija límites al tiempo de juego y prohíbe el uso de tarjetas de crédito para apostar."
+      ],
+      "fuentes": [
+        {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/10/el-gobierno-cedio-mas-fondos-a-las-universidades-y-hay-acuerdo-para-tratar-el-presupuesto-n534973/"
+          "url": "https://www.labrujula24.com/notas/2026/12/10/ludopatia-aprobaron-una-ley-que-endurece-los-controles-sobre-las-apuestas-online-en-la-provincia-n534958/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/el-peronismo-logro-torcer-a-la-oposicion-y-sanciono-la-ley-de-casinos-online-sus-puntos-clave/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/el-senado-bonaerense-aprobo-por-unanimidad-la-ley-de-ludopatia/"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Clausuraron la firma de fumigación responsable de la nube tóxica en White",
+      "titulo": "Clausuraron la empresa de fumigación que causó una nube tóxica en Ingeniero White",
       "resumen": [
-        "El Municipio dispuso el cierre preventivo de la empresa Ecotec tras una inspección conjunta de distintas áreas comunales. La medida se tomó un día después del escape químico que alertó a la comunidad, mientras que la trabajadora afectada presentó una evolución favorable y dejaría la terapia intensiva."
+        "Inspectores municipales clausuraron de manera preventiva a la firma Ecotec tras el incidente químico que generó una nube de gas tóxico y alarma vecinal en Ingeniero White. En tanto, la empleada que permanecía internada por inhalar los gases evoluciona favorablemente y está en condiciones de dejar la terapia intensiva."
       ],
       "fuentes": [
         {
@@ -46,65 +67,40 @@
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "La Provincia aprobó una ley para controlar las apuestas online y frenar la ludopatía",
+      "categoria": "Clima",
+      "titulo": "Rige un alerta amarillo por tormentas y fuertes vientos en Bahía Blanca y la región",
       "resumen": [
-        "El Senado bonaerense sancionó por unanimidad una normativa que impone el reconocimiento facial obligatorio para apostar, fija topes al tiempo continuo de juego y prohíbe el uso de tarjetas de crédito. El texto también establece fuertes límites a la publicidad y elimina los bonos de bienvenida."
+        "Emitieron un alerta amarillo para Bahía Blanca y el sudoeste bonaerense por tormentas y vientos fuertes previstos para gran parte del sábado. Para este viernes se anticipa una jornada nublada con temperaturas agradables, una mínima cercana a los 15 grados y una máxima de hasta 27 grados."
       ],
       "fuentes": [
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/10/ludopatia-aprobaron-una-ley-que-endurece-los-controles-sobre-las-apuestas-online-en-la-provincia-n534958/"
-        },
-        {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-14-4-0-el-senado-bonaerense-aprobo-la-ley-provincial-contra-la-ludopatia-cuales-seran-las-nuevas-reglas"
+          "url": "https://www.lanueva.com/nota/2026-12-10-19-18-0-tormenta-y-fuertes-vientos-alerta-amarillo-para-bahia-blanca-y-el-sudoeste-bonaerense"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-peronismo-logro-torcer-a-la-oposicion-y-sanciono-la-ley-de-casinos-online-sus-puntos-clave/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/10/se-anticipa-un-viernes-nublado-y-con-temperaturas-agradables-n534972/"
         }
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "El Gobierno denunciará penalmente a directivos de petroleras que operan en Malvinas",
+      "categoria": "Seguridad",
+      "titulo": "Murió un funcionario del PAMI en Santa Cruz investigado por corrupción",
       "resumen": [
-        "La Casa Rosada anunció que iniciará acciones legales contra 32 ejecutivos y representantes de cinco empresas internacionales por explorar hidrocarburos sin autorización argentina. Las compañías señaladas realizan actividades en la plataforma continental cercana a las islas."
+        "Maximiliano Kruger, responsable del PAMI en Santa Cruz, falleció tras caer desde un sexto piso en medio de una causa federal por presuntas coimas e irregularidades en contrataciones. La Justicia le había secuestrado el teléfono celular durante un allanamiento y la conducción nacional del organismo dispuso intervenir la delegación provincial."
       ],
       "fuentes": [
         {
           "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/el-gobierno-denunciara-penalmente-a-directivos-de-cinco-petroleras-por-la-explotacion-de-nid10122026/"
+          "url": "https://www.lanacion.com.ar/politica/murio-maximiliano-kruger-funcionario-del-pami-de-santa-cruz-estaba-investigado-por-corrupcion-nid10122026/"
         },
         {
           "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/el-gobierno-denunciara-a-ejecutivos-de-petroleras-que-operan-sin-permiso-en-la-plataforma-continental/"
-        },
-        {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/politica/malvinas-denunciaran-a-32-directivos-de-petroleras-agFm12G2IdaJ"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Vallaron y cortaron el tránsito frente a los Tribunales por riesgo de derrumbe",
-      "resumen": [
-        "Bomberos y personal de Defensa Civil colocaron un vallado en la fachada del Palacio de Justicia, sobre Estomba 34. La medida preventiva se adoptó tras constatar desprendimientos y peligro de caída de mampostería en la parte superior del edificio, cerca del garaje y del Banco Nación."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/10/cortaron-la-primera-cuadra-de-estomba-por-peligro-de-desprendimientos-en-tribunales-n534931/"
+          "url": "https://www.cronista.com/economia-politica/en-medio-de-la-intervencion-del-pami-en-santa-cruz-fallecio-maximiliano-krueguer-era-investagado-por-corrupcion/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-10-51-0-tribunales-cercan-preventivamente-el-exterior-del-edificio-por-la-posible-caida-de-mamposteria"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/vallaron-el-exterior-del-palacio-de-justicia-por-riesgo-de-desprendimiento-de-mamposteria/"
+          "url": "https://www.lanueva.com/nota/2026-12-10-14-30-0-el-jefe-de-administracion-del-pami-en-santa-cruz-cayo-de-un-sexto-piso-era-investigado-por-presuntas-coimas"
         }
       ]
     }
