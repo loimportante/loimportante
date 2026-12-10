@@ -1,106 +1,110 @@
 {
-  "fecha": "Miércoles 9 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Jueves 10 de diciembre de 2026",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "Una nube de gas tóxico causó alarma y una internación en Ingeniero White",
+      "categoria": "Política",
+      "titulo": "Hubo principio de acuerdo universitario y el Senado dictaminó el Presupuesto",
       "resumen": [
-        "Un escape de sustancias químicas al aire libre, que reaccionaron al contacto con la lluvia, provocó alerta en la calle Cárrega al 3.700. Personal especializado debió intervenir para controlar la situación y una empleada de la firma Ecotec Fumigation fue trasladada a un centro médico para su atención."
+        "Tras el reclamo de los rectores, el Gobierno aceptó conceder más partidas para garantizar la recomposición salarial y la actualización de gastos. Con ese entendimiento, La Libertad Avanza y bloques aliados lograron firmar el dictamen de mayoría en la Cámara alta para avanzar con el tratamiento de la ley."
       ],
       "fuentes": [
         {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/politica/presupuesto-2027-el-senado-retoma-el-debate-el-financiamiento-universitario-el-centro-la-negociacion-n6354331"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/horas-decisivas-y-reuniones-contrarreloj-para-lograr-un-acuerdo-con-los-rectores-por-las-universidades/"
+        },
+        {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/09/una-nube-de-gas-causo-alarma-en-white-una-persona-fue-internada-n534811/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-17-9-0-alarma-en-ingeniero-white-por-una-nube-de-gas-toxico-en-plena-calle"
-        },
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/09/la-calle-carrega-se-vio-afectada-por-una-nube-toxica-que-genero-preocupacion-en-los-vecinos/"
+          "url": "https://www.labrujula24.com/notas/2026/12/10/el-gobierno-cedio-mas-fondos-a-las-universidades-y-hay-acuerdo-para-tratar-el-presupuesto-n534973/"
         }
       ]
     },
     {
-      "categoria": "Economía",
-      "titulo": "El Gobierno promulgó la reforma a la Carta Orgánica del Banco Central",
+      "categoria": "Bahía Blanca",
+      "titulo": "Clausuraron la firma de fumigación responsable de la nube tóxica en White",
       "resumen": [
-        "El presidente Javier Milei encabezó un acto en la sede del Banco Central para formalizar las modificaciones a la Carta Orgánica de la entidad. Durante la actividad se retiró una placa instalada en 2012 y el mandatario afirmó que la nueva normativa busca ponerle fin a la emisión descontrolada de billetes para preservar la moneda."
+        "El Municipio dispuso el cierre preventivo de la empresa Ecotec tras una inspección conjunta de distintas áreas comunales. La medida se tomó un día después del escape químico que alertó a la comunidad, mientras que la trabajadora afectada presentó una evolución favorable y dejaría la terapia intensiva."
       ],
       "fuentes": [
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/milei-celebro-al-reforma-de-la-carta-organica-le-estamos-poniendo-un-cepo-a-la-maquina-de-imprimir-billetes/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-10-19-0-0-despues-de-la-nube-toxica-en-white-clausuran-preventivamente-a-la-empresa-responsable"
         },
         {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-encabeza-un-acto-para-celebrar-la-reforma-de-la-carta-organica-del-bcra-nid09122026/"
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/10/clausura-de-ecotec-y-monitoreo-del-estado-de-salud-de-la-empleada-internada/"
         },
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/javier-milei-encabezara-un-acto-el-banco-central-la-reforma-la-carta-organica-n6353489"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/evoluciona-favorablemente-la-joven-intoxicada-por-gases-toxicos-en-ingeniero-white/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Rectores universitarios rechazaron la propuesta de presupuesto del Gobierno nacional",
+      "titulo": "La Provincia aprobó una ley para controlar las apuestas online y frenar la ludopatía",
       "resumen": [
-        "Las autoridades de las universidades nacionales desestimaron la partida de 9,3 billones de pesos planteada por el Ejecutivo para 2027, tras considerarla insuficiente para el funcionamiento del sector. Desde el Consejo Interuniversitario Nacional reclamaron precisiones y elevaron una solicitud de 11 billones de pesos."
+        "El Senado bonaerense sancionó por unanimidad una normativa que impone el reconocimiento facial obligatorio para apostar, fija topes al tiempo continuo de juego y prohíbe el uso de tarjetas de crédito. El texto también establece fuertes límites a la publicidad y elimina los bonos de bienvenida."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/09/los-rectores-rechazaron-la-oferta-del-gobierno-y-se-tensa-la-negociacion-por-el-presupuesto-universitario-n534785/"
+          "url": "https://www.labrujula24.com/notas/2026/12/10/ludopatia-aprobaron-una-ley-que-endurece-los-controles-sobre-las-apuestas-online-en-la-provincia-n534958/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-14-21-0-los-rectores-rechazaron-la-oferta-del-gobierno-y-se-tensa-la-negociacion-por-el-presupuesto-universitario"
+          "url": "https://www.lanueva.com/nota/2026-12-10-14-4-0-el-senado-bonaerense-aprobo-la-ley-provincial-contra-la-ludopatia-cuales-seran-las-nuevas-reglas"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/el-cin-exigio-11-billones-para-el-sector-universitario-en-2027/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/el-peronismo-logro-torcer-a-la-oposicion-y-sanciono-la-ley-de-casinos-online-sus-puntos-clave/"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "El Gobierno denunciará penalmente a directivos de petroleras que operan en Malvinas",
+      "resumen": [
+        "La Casa Rosada anunció que iniciará acciones legales contra 32 ejecutivos y representantes de cinco empresas internacionales por explorar hidrocarburos sin autorización argentina. Las compañías señaladas realizan actividades en la plataforma continental cercana a las islas."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/el-gobierno-denunciara-penalmente-a-directivos-de-cinco-petroleras-por-la-explotacion-de-nid10122026/"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/el-gobierno-denunciara-a-ejecutivos-de-petroleras-que-operan-sin-permiso-en-la-plataforma-continental/"
+        },
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/politica/malvinas-denunciaran-a-32-directivos-de-petroleras-agFm12G2IdaJ"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Causa Bahiense del Norte: citan a indagatoria a un dirigente y a un perito",
+      "titulo": "Vallaron y cortaron el tránsito frente a los Tribunales por riesgo de derrumbe",
       "resumen": [
-        "La fiscal Marina Lara convocó como imputados a un miembro de la comisión directiva del club y a un perito de la causa que analiza el colapso del gimnasio ocurrido durante el temporal de diciembre de 2023. La investigación busca determinar si existieron contactos o agregados indebidos en los informes sobre el derrumbe fatal."
+        "Bomberos y personal de Defensa Civil colocaron un vallado en la fachada del Palacio de Justicia, sobre Estomba 34. La medida preventiva se adoptó tras constatar desprendimientos y peligro de caída de mampostería en la parte superior del edificio, cerca del garaje y del Banco Nación."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-11-7-0-bahiense-del-norte-ii-citan-a-indagatoria-a-un-perito-y-a-un-dirigente-del-club"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/10/cortaron-la-primera-cuadra-de-estomba-por-peligro-de-desprendimientos-en-tribunales-n534931/"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-bahiense-del-norte-citan-como-imputado-a-un-perito-y-a-un-integrante-de-la-comision-directiva-club/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-10-10-51-0-tribunales-cercan-preventivamente-el-exterior-del-edificio-por-la-posible-caida-de-mamposteria"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/derrumbe-en-bahiense-del-norte-citan-a-declarar-a-un-perito-y-un-dirigente/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "Las estaciones de servicio tendrán atención reducida durante las noches de las fiestas",
-      "resumen": [
-        "Los expendios de combustible no brindarán atención habitual al público durante las noches del 24 y el 31 de diciembre. En ambas fechas se mantendrán únicamente guardias mínimas operativas para atender vehículos afectados a emergencias, por lo que los usuarios deberán prever la carga con anticipación."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-9-18-39-0-horario-restringido-como-funcionaran-las-estaciones-de-servicio-durante-las-fiestas-de-fin-de-ano"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/estaciones-de-servicio-cerraran-en-navidad-y-ano-nuevo/"
+          "url": "https://bvcnoticias.com.ar/2026/12/vallaron-el-exterior-del-palacio-de-justicia-por-riesgo-de-desprendimiento-de-mamposteria/"
         }
       ]
     }
