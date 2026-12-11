@@ -1,13 +1,14 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "19:26",
+  "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Clima",
-      "titulo": "Alerta amarilla por tormentas fuertes y ráfagas para este sábado en Bahía Blanca",
+      "titulo": "Rige una alerta amarilla por tormentas fuertes para este sábado en Bahía Blanca",
       "resumen": [
-        "El Servicio Meteorológico emitió una advertencia para la ciudad y la zona por lluvias intensas a partir del mediodía. Se esperan acumulaciones de agua de entre 30 y 70 milímetros, eventual caída de granizo y vientos con ráfagas que podrían tocar los 90 kilómetros por hora."
+        "El Servicio Meteorológico Nacional emitió un aviso para la ciudad y la zona por lluvias intensas a partir del mediodía.",
+        "El fenómeno prevé acumulados de entre 30 y 70 milímetros, ráfagas de viento de hasta 90 kilómetros por hora y eventual caída de granizo."
       ],
       "fuentes": [
         {
@@ -25,10 +26,47 @@
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "El Senado emitió dictamen para el Presupuesto 2027 tras acordar con las universidades",
+      "categoria": "Servicios",
+      "titulo": "Las estaciones de servicio no despacharán combustible durante las madrugadas de las Fiestas",
       "resumen": [
-        "La comisión de Presupuesto y Hacienda de la Cámara alta dio despacho favorable al proyecto del oficialismo con vistas a debatirlo en el recinto el próximo jueves. La iniciativa avanzó tras sellarse un entendimiento en torno a las partidas destinadas a las casas de altos estudios."
+        "Los establecimientos permanecerán cerrados durante las noches de Navidad y Año Nuevo.",
+        "Desde el sector advierten sobre la medida y recomiendan cargar nafta con anticipación para prevenir demoras e inconvenientes en los traslados."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/11/fiestas-sin-nafta-de-madrugada-estaciones-de-servicio-cerraran-en-navidad-y-ano-nuevo-n535125/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "El Municipio presentó el plan para restaurar y reabrir el Teatro Municipal",
+      "resumen": [
+        "El proyecto comprende más de diez etapas de obras y requerirá una inversión de dos millones de dólares con el objetivo de finalizarlo antes del bicentenario bahiense.",
+        "El espacio permanece cerrado desde marzo de 2025 debido a los daños generados por una inundación."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-presentaron-el-plan-para-recuperar-el-teatro-municipal-demandara-una-inversion-de-2-millones-de-dolares/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-10-20-17-0-como-volvera-a-ser-el-teatro-municipal-presentaron-el-plan-para-recuperar-uno-de-los-simbolos-de-bahia"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/11/reparacion-del-teatro-municipal-es-un-escalon-dentro-de-una-larga-escalera-de-trabajo-n535131/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "El Senado avanzó con el dictamen del Presupuesto 2027 e incluyó fondos universitarios",
+      "resumen": [
+        "La comisión de Presupuesto y Hacienda logró despachar el proyecto que será tratado en el recinto en los próximos días.",
+        "La iniciativa oficialista sumó un acuerdo respecto a las partidas presupuestarias destinadas a las universidades públicas."
       ],
       "fuentes": [
         {
@@ -42,65 +80,20 @@
       ]
     },
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Municipio presentó un plan integral para reparar y reabrir el Teatro Municipal",
+      "categoria": "Salud",
+      "titulo": "Alertan sobre casos de sarampión y recuerdan revisar los esquemas de vacunación",
       "resumen": [
-        "El gobierno local anunció un proyecto de más de diez etapas que demandará una inversión de dos millones de dólares para restaurar el emblemático edificio. El espacio cultural permanece cerrado desde los daños que provocó la inundación de marzo de 2025 y prevén finalizarlo antes del bicentenario."
+        "Ante la detección reciente de contagios y el aumento de casos en la región, especialistas piden verificar las dosis antes y después de viajar.",
+        "Se aconseja hacer consultas médicas tempranas si aparecen síntomas compatibles como fiebre acompañada de erupción en la piel."
       ],
       "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-presentaron-el-plan-para-recuperar-el-teatro-municipal-demandara-una-inversion-de-2-millones-de-dolares/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-20-17-0-como-volvera-a-ser-el-teatro-municipal-presentaron-el-plan-para-recuperar-uno-de-los-simbolos-de-bahia"
-        },
         {
           "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/11/susbielles-presento-el-plan-de-obras-para-la-recuperacion-integral-del-teatro-municipal/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "Crecen las tensiones con Gran Bretaña por las sanciones petroleras en las Islas Malvinas",
-      "resumen": [
-        "Londres evalúa posibles embargos y represalias económicas contra bienes argentinos ante la decisión de la Casa Rosada de penalizar a ejecutivos de empresas hidrocarburíferas en el archipiélago. Desde el Gobierno nacional ratificaron la estrategia y rechazaron las advertencias británicas."
-      ],
-      "fuentes": [
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/frente-a-la-amenaza-britanica-el-gobierno-redobla-la-apuesta-por-malvinas-tienen-miedo/"
+          "url": "https://www.ingenierowhite.com/2026/12/11/alerta-por-sarampion-las-claves-para-prevenir-contagios-antes-y-despues-de-un-viaje/"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/malvinas-reino-unido-evalua-embargar-activos-argentinos-por-las-sanciones-de-milei/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-11-11-27-0-el-reino-unido-prepararia-represalias-economicas-contra-la-argentina-por-malvinas"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "La producción de petróleo superó el millón de barriles diarios en el país",
-      "resumen": [
-        "La actividad hidrocarburífera nacional alcanzó por primera vez esa marca de extracción diaria, con una suba cercana al 80% en los últimos tres años. A partir de este registro, desde la Secretaría de Energía proyectan duplicar el volumen y reducir hacia 2027 la necesidad de importar gas licuado."
-      ],
-      "fuentes": [
-        {
-          "medio": "Clarín",
-          "url": "https://www.clarin.com/energia-y-mineria/produccion-petroleo-rompio-barrera-millon-barriles-diarios-industria-ilusiona-duplicar-cifra_0_OVZAopHAvu.html"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/argentina-se-encamina-al-millon-de-barriles-diarios-y-la-industria-ya-proyecta-duplicarlo/"
-        },
-        {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/economia/la-produccion-de-petroleo-marco-un-nuevo-hito-con-la-produccion-de-un-millon-de-barriles-diarios-afbuf9E0OhB9"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/crece-la-preocupacion-por-los-casos-de-sarampion/"
         }
       ]
     }
