@@ -1,55 +1,85 @@
 {
-  "fecha": "Jueves 10 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Viernes 11 de diciembre de 2026",
+  "actualizado": "13:00",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Economía",
-      "titulo": "Acuerdo por el Presupuesto: dictaminan partidas de $9,3 billones para las universidades",
+      "categoria": "Clima",
+      "titulo": "Rige una alerta amarilla por tormentas para este sábado en Bahía Blanca y la región",
       "resumen": [
-        "El oficialismo logró dictamen de mayoría en el Senado para el Presupuesto tras alcanzar un principio de acuerdo con los rectores de las universidades públicas. La propuesta fija partidas por 9,3 billones de pesos para garantizar el financiamiento y la recomposición salarial en las casas de altos estudios."
+        "El Servicio Meteorológico Nacional emitió una advertencia que rige desde la tarde del sábado hasta la medianoche. El pronóstico anticipa precipitaciones y tormentas con registros acumulados previstos de entre 30 y 70 milímetros, situación que ya provocó suspensiones en el calendario deportivo regional."
       ],
       "fuentes": [
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/presupuesto-2027-el-senado-retoma-el-debate-el-financiamiento-universitario-el-centro-la-negociacion-n6354331"
-        },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-19-31-0-hemos-podido-avanzar-las-universidades-llegaron-a-un-principio-de-acuerdo-con-el-gobierno-por-el-presupuesto"
+          "url": "https://www.lanueva.com/nota/2026-12-10-19-18-0-tormenta-y-fuertes-vientos-alerta-amarillo-para-bahia-blanca-y-el-sudoeste-bonaerense"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/horas-decisivas-y-reuniones-contrarreloj-para-lograr-un-acuerdo-con-los-rectores-por-las-universidades/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "La Provincia sancionó la ley contra la ludopatía y el control de apuestas online",
-      "resumen": [
-        "La Legislatura bonaerense aprobó por amplia mayoría una ley integral para regular los casinos virtuales. La normativa impone el reconocimiento facial obligatorio de los usuarios, restringe la publicidad de las plataformas, fija límites al tiempo de juego y prohíbe el uso de tarjetas de crédito para apostar."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/10/ludopatia-aprobaron-una-ley-que-endurece-los-controles-sobre-las-apuestas-online-en-la-provincia-n534958/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/sabado-con-alerta-amarillo-por-tormentas-para-bahia-y-la-region/"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-peronismo-logro-torcer-a-la-oposicion-y-sanciono-la-ley-de-casinos-online-sus-puntos-clave/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/el-senado-bonaerense-aprobo-por-unanimidad-la-ley-de-ludopatia/"
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/11/panorama-meteorologico-alerta-amarillo-por-tormenta-para-este-sabado-12/"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Clausuraron la empresa de fumigación que causó una nube tóxica en Ingeniero White",
+      "titulo": "Presentaron el plan integral de obras para recuperar el Teatro Municipal",
       "resumen": [
-        "Inspectores municipales clausuraron de manera preventiva a la firma Ecotec tras el incidente químico que generó una nube de gas tóxico y alarma vecinal en Ingeniero White. En tanto, la empleada que permanecía internada por inhalar los gases evoluciona favorablemente y está en condiciones de dejar la terapia intensiva."
+        "El Municipio anunció el proyecto para restaurar el histórico edificio comunal, cerrado tras la inundación de marzo de 2025. El plan demandará dos millones de dólares y comprenderá más de diez fases de intervención estructural y estética para completarse antes del bicentenario de la ciudad."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-presentaron-el-plan-para-recuperar-el-teatro-municipal-demandara-una-inversion-de-2-millones-de-dolares/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-10-20-17-0-como-volvera-a-ser-el-teatro-municipal-presentaron-el-plan-para-recuperar-uno-de-los-simbolos-de-bahia"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/susbielles-anuncio-el-inicio-del-camino-de-recuperacion-del-teatro-municipal/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "ATE anunció medidas de fuerza en los aeródromos del país durante la segunda quincena",
+      "resumen": [
+        "El gremio comunicó protestas entre el 15 y el 31 de diciembre en aeródromos controlados donde opera personal de la ANAC. Si bien se informó que se garantizarán esquemas mínimos de servicio, la medida coincide con el pico de traslados por las fiestas y el inicio del receso estival."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/ate-anuncio-medidas-de-fuerza-entre-el-15-y-el-31-de-diciembre-a-que-aerodromos-afectara-y-cuales-son-los-servicios-minimos-que-se-garantizan/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "El Presupuesto 2027 obtuvo dictamen en el Senado tras acordar fondos universitarios",
+      "resumen": [
+        "La comisión de Presupuesto y Hacienda de la Cámara alta aprobó el despacho de mayoría de la ley de gastos para el próximo período, con debate previsto en el recinto para el jueves próximo. El aval legislativo se concretó tras destrabarse un entendimiento sobre las partidas para las universidades."
+      ],
+      "fuentes": [
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/el-gobierno-dictamino-el-presupuesto-2027-en-el-senado-y-logro-un-acuerdo-por-los-fondos-con-las-universidades/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/el-senado-dictamino-el-presupuesto-2027-y-encamina-un-acuerdo-con-las-universidades/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Clausuraron de manera preventiva la planta de Ingeniero White tras el escape de gas",
+      "resumen": [
+        "Autoridades de fiscalización y ambiente clausuraron las instalaciones de la empresa Ecotec luego de la emanación que causó preocupación en los vecinos del sector. La decisión se adoptó tras una inspección oficial, mientras se sigue de cerca la evolución de una empleada que debió ser internada."
       ],
       "fuentes": [
         {
@@ -59,48 +89,6 @@
         {
           "medio": "Ingeniero White",
           "url": "https://www.ingenierowhite.com/2026/12/10/clausura-de-ecotec-y-monitoreo-del-estado-de-salud-de-la-empleada-internada/"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/evoluciona-favorablemente-la-joven-intoxicada-por-gases-toxicos-en-ingeniero-white/"
-        }
-      ]
-    },
-    {
-      "categoria": "Clima",
-      "titulo": "Rige un alerta amarillo por tormentas y fuertes vientos en Bahía Blanca y la región",
-      "resumen": [
-        "Emitieron un alerta amarillo para Bahía Blanca y el sudoeste bonaerense por tormentas y vientos fuertes previstos para gran parte del sábado. Para este viernes se anticipa una jornada nublada con temperaturas agradables, una mínima cercana a los 15 grados y una máxima de hasta 27 grados."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-19-18-0-tormenta-y-fuertes-vientos-alerta-amarillo-para-bahia-blanca-y-el-sudoeste-bonaerense"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/10/se-anticipa-un-viernes-nublado-y-con-temperaturas-agradables-n534972/"
-        }
-      ]
-    },
-    {
-      "categoria": "Seguridad",
-      "titulo": "Murió un funcionario del PAMI en Santa Cruz investigado por corrupción",
-      "resumen": [
-        "Maximiliano Kruger, responsable del PAMI en Santa Cruz, falleció tras caer desde un sexto piso en medio de una causa federal por presuntas coimas e irregularidades en contrataciones. La Justicia le había secuestrado el teléfono celular durante un allanamiento y la conducción nacional del organismo dispuso intervenir la delegación provincial."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/murio-maximiliano-kruger-funcionario-del-pami-de-santa-cruz-estaba-investigado-por-corrupcion-nid10122026/"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/en-medio-de-la-intervencion-del-pami-en-santa-cruz-fallecio-maximiliano-krueguer-era-investagado-por-corrupcion/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-14-30-0-el-jefe-de-administracion-del-pami-en-santa-cruz-cayo-de-un-sexto-piso-era-investigado-por-presuntas-coimas"
         }
       ]
     }
