@@ -1,22 +1,22 @@
 {
   "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "13:00",
+  "actualizado": "19:26",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Clima",
-      "titulo": "Rige una alerta amarilla por tormentas para este sábado en Bahía Blanca y la región",
+      "titulo": "Alerta amarilla por tormentas fuertes y ráfagas para este sábado en Bahía Blanca",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió una advertencia que rige desde la tarde del sábado hasta la medianoche. El pronóstico anticipa precipitaciones y tormentas con registros acumulados previstos de entre 30 y 70 milímetros, situación que ya provocó suspensiones en el calendario deportivo regional."
+        "El Servicio Meteorológico emitió una advertencia para la ciudad y la zona por lluvias intensas a partir del mediodía. Se esperan acumulaciones de agua de entre 30 y 70 milímetros, eventual caída de granizo y vientos con ráfagas que podrían tocar los 90 kilómetros por hora."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-19-18-0-tormenta-y-fuertes-vientos-alerta-amarillo-para-bahia-blanca-y-el-sudoeste-bonaerense"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/11/alerta-amarilla-por-tormentas-en-bahia-y-la-region-para-este-sabado-n535115/"
         },
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/sabado-con-alerta-amarillo-por-tormentas-para-bahia-y-la-region/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-alerta-amarilla-por-tormentas-para-el-sabado/"
         },
         {
           "medio": "Ingeniero White",
@@ -25,44 +25,10 @@
       ]
     },
     {
-      "categoria": "Bahía Blanca",
-      "titulo": "Presentaron el plan integral de obras para recuperar el Teatro Municipal",
+      "categoria": "Política",
+      "titulo": "El Senado emitió dictamen para el Presupuesto 2027 tras acordar con las universidades",
       "resumen": [
-        "El Municipio anunció el proyecto para restaurar el histórico edificio comunal, cerrado tras la inundación de marzo de 2025. El plan demandará dos millones de dólares y comprenderá más de diez fases de intervención estructural y estética para completarse antes del bicentenario de la ciudad."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-presentaron-el-plan-para-recuperar-el-teatro-municipal-demandara-una-inversion-de-2-millones-de-dolares/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-20-17-0-como-volvera-a-ser-el-teatro-municipal-presentaron-el-plan-para-recuperar-uno-de-los-simbolos-de-bahia"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/susbielles-anuncio-el-inicio-del-camino-de-recuperacion-del-teatro-municipal/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "ATE anunció medidas de fuerza en los aeródromos del país durante la segunda quincena",
-      "resumen": [
-        "El gremio comunicó protestas entre el 15 y el 31 de diciembre en aeródromos controlados donde opera personal de la ANAC. Si bien se informó que se garantizarán esquemas mínimos de servicio, la medida coincide con el pico de traslados por las fiestas y el inicio del receso estival."
-      ],
-      "fuentes": [
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/ate-anuncio-medidas-de-fuerza-entre-el-15-y-el-31-de-diciembre-a-que-aerodromos-afectara-y-cuales-son-los-servicios-minimos-que-se-garantizan/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "El Presupuesto 2027 obtuvo dictamen en el Senado tras acordar fondos universitarios",
-      "resumen": [
-        "La comisión de Presupuesto y Hacienda de la Cámara alta aprobó el despacho de mayoría de la ley de gastos para el próximo período, con debate previsto en el recinto para el jueves próximo. El aval legislativo se concretó tras destrabarse un entendimiento sobre las partidas para las universidades."
+        "La comisión de Presupuesto y Hacienda de la Cámara alta dio despacho favorable al proyecto del oficialismo con vistas a debatirlo en el recinto el próximo jueves. La iniciativa avanzó tras sellarse un entendimiento en torno a las partidas destinadas a las casas de altos estudios."
       ],
       "fuentes": [
         {
@@ -76,19 +42,65 @@
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "Clausuraron de manera preventiva la planta de Ingeniero White tras el escape de gas",
+      "categoria": "Bahía Blanca",
+      "titulo": "El Municipio presentó un plan integral para reparar y reabrir el Teatro Municipal",
       "resumen": [
-        "Autoridades de fiscalización y ambiente clausuraron las instalaciones de la empresa Ecotec luego de la emanación que causó preocupación en los vecinos del sector. La decisión se adoptó tras una inspección oficial, mientras se sigue de cerca la evolución de una empleada que debió ser internada."
+        "El gobierno local anunció un proyecto de más de diez etapas que demandará una inversión de dos millones de dólares para restaurar el emblemático edificio. El espacio cultural permanece cerrado desde los daños que provocó la inundación de marzo de 2025 y prevén finalizarlo antes del bicentenario."
       ],
       "fuentes": [
         {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-presentaron-el-plan-para-recuperar-el-teatro-municipal-demandara-una-inversion-de-2-millones-de-dolares/"
+        },
+        {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-19-0-0-despues-de-la-nube-toxica-en-white-clausuran-preventivamente-a-la-empresa-responsable"
+          "url": "https://www.lanueva.com/nota/2026-12-10-20-17-0-como-volvera-a-ser-el-teatro-municipal-presentaron-el-plan-para-recuperar-uno-de-los-simbolos-de-bahia"
         },
         {
           "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/10/clausura-de-ecotec-y-monitoreo-del-estado-de-salud-de-la-empleada-internada/"
+          "url": "https://www.ingenierowhite.com/2026/12/11/susbielles-presento-el-plan-de-obras-para-la-recuperacion-integral-del-teatro-municipal/"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "Crecen las tensiones con Gran Bretaña por las sanciones petroleras en las Islas Malvinas",
+      "resumen": [
+        "Londres evalúa posibles embargos y represalias económicas contra bienes argentinos ante la decisión de la Casa Rosada de penalizar a ejecutivos de empresas hidrocarburíferas en el archipiélago. Desde el Gobierno nacional ratificaron la estrategia y rechazaron las advertencias británicas."
+      ],
+      "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/frente-a-la-amenaza-britanica-el-gobierno-redobla-la-apuesta-por-malvinas-tienen-miedo/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/malvinas-reino-unido-evalua-embargar-activos-argentinos-por-las-sanciones-de-milei/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-11-11-27-0-el-reino-unido-prepararia-represalias-economicas-contra-la-argentina-por-malvinas"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "La producción de petróleo superó el millón de barriles diarios en el país",
+      "resumen": [
+        "La actividad hidrocarburífera nacional alcanzó por primera vez esa marca de extracción diaria, con una suba cercana al 80% en los últimos tres años. A partir de este registro, desde la Secretaría de Energía proyectan duplicar el volumen y reducir hacia 2027 la necesidad de importar gas licuado."
+      ],
+      "fuentes": [
+        {
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/energia-y-mineria/produccion-petroleo-rompio-barrera-millon-barriles-diarios-industria-ilusiona-duplicar-cifra_0_OVZAopHAvu.html"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/argentina-se-encamina-al-millon-de-barriles-diarios-y-la-industria-ya-proyecta-duplicarlo/"
+        },
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/economia/la-produccion-de-petroleo-marco-un-nuevo-hito-con-la-produccion-de-un-millon-de-barriles-diarios-afbuf9E0OhB9"
         }
       ]
     }
