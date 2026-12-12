@@ -1,90 +1,86 @@
 {
   "fecha": "Sábado 12 de diciembre de 2026",
-  "actualizado": "08:01",
+  "actualizado": "10:14",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Clima",
-      "titulo": "Rige una alerta meteorológica por fuertes tormentas en Bahía Blanca y la zona",
+      "titulo": "Rige un alerta naranja por tormentas fuertes y ráfagas para Bahía Blanca",
       "resumen": [
-        "El Servicio Meteorológico emitió una alerta amarilla para la ciudad y naranja para Cabildo y Corti por tormentas intensas durante la tarde y la noche. Se prevén lluvias abundantes, con acumulados que podrían llegar a 150 milímetros en algunos sectores, y ráfagas de viento."
+        "El Servicio Meteorológico elevó a naranja la advertencia por el ingreso de un frente frío a la ciudad y la región. Se esperan precipitaciones abundantes, ocasional caída de granizo y vientos con ráfagas de más de 90 km/h, con el período de mayor inestabilidad entre la noche del sábado y la madrugada del domingo."
       ],
       "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-12-7-40-0-elevaron-a-naranja-la-alerta-por-tormentas-para-bahia-blanca-cuando-se-esperan-las-lluvias"
+        },
         {
           "medio": "La Brújula 24",
           "url": "https://www.labrujula24.com/notas/2026/12/12/sabado-de-tormentas-alerta-naranja-para-corti-y-cabildo-y-amarilla-para-bahia-n535161/"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-alerta-amarilla-por-tormentas-para-el-sabado/"
-        },
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/11/panorama-meteorologico-alerta-amarillo-por-tormenta-para-este-sabado-12/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/descripcion-de-la-alerta-naranja-por-tormentas-para-este-sabado/"
         }
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "Conflicto por Malvinas: el Reino Unido analiza embargar bienes de la Argentina",
+      "categoria": "Servicios",
+      "titulo": "Las boletas de gas llegan con un incremento del 46% en la ciudad",
       "resumen": [
-        "El gobierno británico evalúa confiscar activos argentinos como respuesta a las sanciones impulsadas por la gestión de Javier Milei contra petroleras que operan en las islas. Desde la Casa Rosada descartaron dar marcha atrás y ratificaron la vigencia de las medidas implementadas."
+        "Las facturas domiciliarias en Bahía Blanca comenzaron a reflejar subas del 46% como consecuencia de cambios en el régimen de Zona Fría. La medida alcanza a más de 3,3 millones de hogares en el territorio nacional, incluyendo usuarios de 94 distritos de la provincia de Buenos Aires."
       ],
       "fuentes": [
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/malvinas-reino-unido-evalua-embargar-activos-argentinos-por-las-sanciones-de-milei/"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/frente-a-la-amenaza-britanica-el-gobierno-redobla-la-apuesta-por-malvinas-tienen-miedo/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "Las universidades nacionales avanzan en un acuerdo presupuestario con el Gobierno",
-      "resumen": [
-        "El rector de la UBA señaló que las negociaciones por las partidas presupuestarias están cerradas en un 90%. Por su parte, el titular de la Universidad Nacional del Sur, Daniel Vega, afirmó que los fondos acordados brindan el oxígeno indispensable para encarar el próximo año."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/11/vega-tras-el-acuerdo-de-las-universidades-con-el-gobierno-era-el-minimo-oxigeno-que-necesitabamos-n535148/"
-        },
-        {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/sociedad/yacobitti-asumio-como-rector-de-la-uba-y-afirmo-que-el-acuerdo-presupuestario-con-el-gobierno-esta-cerrado-en-un-90-aVKf58g9rdZh"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/las-tarifas-de-gas-aumentaron-46-en-bahia-blanca-por-la-modificacion-del-regimen-de-zona-fria/"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Comenzaron las tareas para reparar el Paso Urbano en el sector de El Cholo",
+      "titulo": "La compañía brasileña Unipar evalúa vender su planta petroquímica local",
       "resumen": [
-        "Se pusieron en marcha los trabajos preliminares para la reparación de la calzada en el sector de El Cholo. El plan oficial prevé intensificar las tareas de repavimentación a partir de enero, con el objetivo de mejorar las condiciones de tránsito en esa vía neurálgica."
+        "La empresa Unipar puso en marcha un proceso para considerar la venta de su filial argentina, Unipar Indupa. La firma opera un complejo industrial situado en el Polo Petroquímico de Bahía Blanca, un enclave productivo central para la economía y el trabajo en la ciudad."
       ],
       "fuentes": [
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/paso-urbano-comenzaron-los-trabajos-preliminares-y-en-enero-se-intensificara-la-repavimentacion/"
+          "url": "https://bvcnoticias.com.ar/2026/12/la-brasilena-unipar-analiza-vender-su-planta-en-bahia-blanca/"
         }
       ]
     },
     {
-      "categoria": "Salud",
-      "titulo": "Emiten recomendaciones sanitarias y piden completar vacunas por el sarampión",
+      "categoria": "Economía",
+      "titulo": "Convocan a licitación para vender acciones de dos centrales termoeléctricas",
       "resumen": [
-        "Frente a la suba de infecciones en la región, especialistas remarcaron la necesidad de completar los esquemas de vacunación antes y después de viajar. También indicaron que debe consultarse al médico ante cuadros de fiebre acompañados por erupciones en la piel."
+        "El Gobierno nacional lanzó una licitación pública con el objetivo de desprenderse de las tenencias accionarias que la empresa estatal Enarsa posee en dos centrales de generación. La operación comprende a las plantas termoeléctricas Manuel Belgrano y José de San Martín, con apertura de ofertas programada para febrero."
       ],
       "fuentes": [
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/11/alerta-por-sarampion-las-claves-para-prevenir-contagios-antes-y-despues-de-un-viaje/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/privatizaciones-lanzan-una-licitacion-para-vender-acciones-en-dos-centrales-electricas/"
+        }
+      ]
+    },
+    {
+      "categoria": "Deportes",
+      "titulo": "River y Rosario Central definen este sábado el título del Torneo Clausura",
+      "resumen": [
+        "El conjunto de Núñez y el equipo rosarino se enfrentan a partir de las 19 en el estadio de La Plata en busca del campeonato de Primera División. Central arriba con trece partidos invicto de forma consecutiva, mientras que River llega tras golear a Independiente en la ronda previa."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/deportes/river-y-rosario-central-definen-el-torneo-clausura-hora-formaciones-y-como-ver-la-final-n6355140"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/crece-la-preocupacion-por-los-casos-de-sarampion/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-12-5-0-6-hora-tv-y-formaciones-river-y-rosario-central-se-enfrentan-en-la-gran-final-del-torneo-clausura"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/river-vs-rosario-central-por-la-final-del-torneo-clausura-2026-horarios-y-tv/"
         }
       ]
     }
