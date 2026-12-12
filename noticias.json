@@ -1,19 +1,18 @@
 {
-  "fecha": "Viernes 11 de diciembre de 2026",
-  "actualizado": "20:01",
+  "fecha": "Sábado 12 de diciembre de 2026",
+  "actualizado": "08:01",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Clima",
-      "titulo": "Rige una alerta amarilla por tormentas fuertes para este sábado en Bahía Blanca",
+      "titulo": "Rige una alerta meteorológica por fuertes tormentas en Bahía Blanca y la zona",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió un aviso para la ciudad y la zona por lluvias intensas a partir del mediodía.",
-        "El fenómeno prevé acumulados de entre 30 y 70 milímetros, ráfagas de viento de hasta 90 kilómetros por hora y eventual caída de granizo."
+        "El Servicio Meteorológico emitió una alerta amarilla para la ciudad y naranja para Cabildo y Corti por tormentas intensas durante la tarde y la noche. Se prevén lluvias abundantes, con acumulados que podrían llegar a 150 milímetros en algunos sectores, y ráfagas de viento."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/11/alerta-amarilla-por-tormentas-en-bahia-y-la-region-para-este-sabado-n535115/"
+          "url": "https://www.labrujula24.com/notas/2026/12/12/sabado-de-tormentas-alerta-naranja-para-corti-y-cabildo-y-amarilla-para-bahia-n535161/"
         },
         {
           "medio": "360 Más Noticias",
@@ -26,65 +25,57 @@
       ]
     },
     {
-      "categoria": "Servicios",
-      "titulo": "Las estaciones de servicio no despacharán combustible durante las madrugadas de las Fiestas",
+      "categoria": "Política",
+      "titulo": "Conflicto por Malvinas: el Reino Unido analiza embargar bienes de la Argentina",
       "resumen": [
-        "Los establecimientos permanecerán cerrados durante las noches de Navidad y Año Nuevo.",
-        "Desde el sector advierten sobre la medida y recomiendan cargar nafta con anticipación para prevenir demoras e inconvenientes en los traslados."
+        "El gobierno británico evalúa confiscar activos argentinos como respuesta a las sanciones impulsadas por la gestión de Javier Milei contra petroleras que operan en las islas. Desde la Casa Rosada descartaron dar marcha atrás y ratificaron la vigencia de las medidas implementadas."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/malvinas-reino-unido-evalua-embargar-activos-argentinos-por-las-sanciones-de-milei/"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/frente-a-la-amenaza-britanica-el-gobierno-redobla-la-apuesta-por-malvinas-tienen-miedo/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "Las universidades nacionales avanzan en un acuerdo presupuestario con el Gobierno",
+      "resumen": [
+        "El rector de la UBA señaló que las negociaciones por las partidas presupuestarias están cerradas en un 90%. Por su parte, el titular de la Universidad Nacional del Sur, Daniel Vega, afirmó que los fondos acordados brindan el oxígeno indispensable para encarar el próximo año."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/11/fiestas-sin-nafta-de-madrugada-estaciones-de-servicio-cerraran-en-navidad-y-ano-nuevo-n535125/"
+          "url": "https://www.labrujula24.com/notas/2026/12/11/vega-tras-el-acuerdo-de-las-universidades-con-el-gobierno-era-el-minimo-oxigeno-que-necesitabamos-n535148/"
+        },
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/sociedad/yacobitti-asumio-como-rector-de-la-uba-y-afirmo-que-el-acuerdo-presupuestario-con-el-gobierno-esta-cerrado-en-un-90-aVKf58g9rdZh"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "El Municipio presentó el plan para restaurar y reabrir el Teatro Municipal",
+      "titulo": "Comenzaron las tareas para reparar el Paso Urbano en el sector de El Cholo",
       "resumen": [
-        "El proyecto comprende más de diez etapas de obras y requerirá una inversión de dos millones de dólares con el objetivo de finalizarlo antes del bicentenario bahiense.",
-        "El espacio permanece cerrado desde marzo de 2025 debido a los daños generados por una inundación."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-presentaron-el-plan-para-recuperar-el-teatro-municipal-demandara-una-inversion-de-2-millones-de-dolares/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-10-20-17-0-como-volvera-a-ser-el-teatro-municipal-presentaron-el-plan-para-recuperar-uno-de-los-simbolos-de-bahia"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/11/reparacion-del-teatro-municipal-es-un-escalon-dentro-de-una-larga-escalera-de-trabajo-n535131/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "El Senado avanzó con el dictamen del Presupuesto 2027 e incluyó fondos universitarios",
-      "resumen": [
-        "La comisión de Presupuesto y Hacienda logró despachar el proyecto que será tratado en el recinto en los próximos días.",
-        "La iniciativa oficialista sumó un acuerdo respecto a las partidas presupuestarias destinadas a las universidades públicas."
+        "Se pusieron en marcha los trabajos preliminares para la reparación de la calzada en el sector de El Cholo. El plan oficial prevé intensificar las tareas de repavimentación a partir de enero, con el objetivo de mejorar las condiciones de tránsito en esa vía neurálgica."
       ],
       "fuentes": [
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/el-gobierno-dictamino-el-presupuesto-2027-en-el-senado-y-logro-un-acuerdo-por-los-fondos-con-las-universidades/"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-senado-dictamino-el-presupuesto-2027-y-encamina-un-acuerdo-con-las-universidades/"
+          "url": "https://bvcnoticias.com.ar/2026/12/paso-urbano-comenzaron-los-trabajos-preliminares-y-en-enero-se-intensificara-la-repavimentacion/"
         }
       ]
     },
     {
       "categoria": "Salud",
-      "titulo": "Alertan sobre casos de sarampión y recuerdan revisar los esquemas de vacunación",
+      "titulo": "Emiten recomendaciones sanitarias y piden completar vacunas por el sarampión",
       "resumen": [
-        "Ante la detección reciente de contagios y el aumento de casos en la región, especialistas piden verificar las dosis antes y después de viajar.",
-        "Se aconseja hacer consultas médicas tempranas si aparecen síntomas compatibles como fiebre acompañada de erupción en la piel."
+        "Frente a la suba de infecciones en la región, especialistas remarcaron la necesidad de completar los esquemas de vacunación antes y después de viajar. También indicaron que debe consultarse al médico ante cuadros de fiebre acompañados por erupciones en la piel."
       ],
       "fuentes": [
         {
