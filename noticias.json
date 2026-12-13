@@ -1,94 +1,90 @@
 {
-  "fecha": "Sábado 12 de diciembre de 2026",
+  "fecha": "Domingo 13 de diciembre de 2026",
   "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Clima",
-      "titulo": "Rige una alerta naranja por tormentas fuertes con ráfagas y granizo en Bahía Blanca",
+      "categoria": "Economía",
+      "titulo": "Las consultoras estiman que la inflación de noviembre rondará el 1,7%",
       "resumen": [
-        "El Servicio Meteorológico Nacional elevó a naranja el alerta por lluvias abundantes y vientos de más de 90 km/h para la noche del sábado en Bahía Blanca. El Municipio activó un operativo preventivo con puntos seguros en White, Cerri, Cabildo y Noroeste. Hasta la tarde habían caído 20 mm sin registrarse emergencias de gravedad."
+        "Tras difundirse la cifra de la Ciudad de Buenos Aires, consultoras privadas recalcularon sus mediciones y proyectan que el índice de precios al consumidor nacional de noviembre se ubicará por debajo del 2%, con estimaciones situadas en torno al 1,7%."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-12-7-40-0-elevaron-a-naranja-la-alerta-por-tormentas-para-bahia-blanca-cuando-se-esperan-las-lluvias"
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053"
         },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/proyectan-que-noviembre-cerraria-con-una-inflacion-debajo-del-2/"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titulo": "La Provincia usará drones con inteligencia artificial para sancionar faltas en las rutas",
+      "resumen": [
+        "El Ministerio de Transporte bonaerense implementará dispositivos con tecnología de inteligencia artificial en las rutas más transitadas durante el verano. El objetivo será detectar conductas de riesgo al volante, como la falta de cinturón de seguridad y el uso del teléfono celular."
+      ],
+      "fuentes": [
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-alerta-naranja-el-municipio-desplego-operativos-preventivos-ante-la-llegada-de-fuertes-tormentas/"
+          "url": "https://360masnoticias.com/drones-con-ia-vigilaran-las-rutas-bonaerenses-este-verano-que-infracciones-pueden-detectar/"
         },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/12/asi-evoluciona-el-monitoreo-por-las-alertas-meteorologicas-en-la-ciudad-n535239/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "Las facturas de gas llegan con subas del 46% tras los cambios en la Zona Fría",
-      "resumen": [
-        "Las boletas de gas registran un incremento del 46% en la ciudad tras las modificaciones aplicadas al régimen de Zona Fría. El cambio normativo, que comenzó a reflejarse en los consumos locales, alcanza a unas 3.350.000 familias en todo el país y a más de 1.200.000 hogares ubicados en municipios de la provincia de Buenos Aires."
-      ],
-      "fuentes": [
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/las-tarifas-de-gas-aumentaron-46-en-bahia-blanca-por-la-modificacion-del-regimen-de-zona-fria/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "El Gobierno relevó al embajador en Chile y a la cúpula de la Fuerza Aérea",
-      "resumen": [
-        "El presidente Javier Milei desplazó al embajador Jorge Faurie y al jefe de la Fuerza Aérea en medio de tensiones diplomáticas por la navegación de un buque comercial chileno rumbo a las Islas Malvinas. La salida del diplomático se conoció luego de que el gobierno trasandino afirmara que no debe solicitar autorización para operar hacia las islas."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/politica/con-la-salida-de-faurie-y-el-recambio-en-la-cupula-de-la-fuerza-aerea-el-gobierno-redisena-su-nid12122026/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-12-13-12-0-desplazado-de-chile-faurie-advirtio-por-el-buque-a-malvinas-siempre-hay-canales-para-desalentar"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/milei-decidio-reemplazar-al-embajador-faurie-en-medio-de-la-tension-con-chile/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Empezaron los trabajos preliminares para la repavimentación en El Cholo",
-      "resumen": [
-        "Comenzaron las tareas preliminares en el sector de El Cholo correspondientes a la reparación de la obra del Paso Urbano. Los trabajos buscan mejorar las condiciones de circulación en la zona durante estos días, mientras que el cronograma prevé intensificar las tareas de repavimentación a partir de enero."
-      ],
-      "fuentes": [
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/paso-urbano-comenzaron-los-trabajos-preliminares-y-en-enero-se-intensificara-la-repavimentacion/"
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/sociedad/la-provincia-desplegara-drones-con-inteligencia-artificial-para-detectar-infracciones-en-el-verano-aKIJR2d8eaIY"
         }
       ]
     },
     {
       "categoria": "Deportes",
-      "titulo": "Tensión en los accesos y críticas al estado del campo en la final de La Plata",
+      "titulo": "Olimpo cayó ante Cipolletti en Río Negro y no logró el ascenso a la Primera Nacional",
       "resumen": [
-        "La definición del Torneo Clausura entre River y Rosario Central en el Estadio Único de La Plata registró momentos de extrema tensión antes del inicio, con empujones y represión policial en los ingresos. A su vez, el encuentro se disputó sobre un terreno de juego en deplorables condiciones, con pozos de arena y pasto pintado."
+        "El conjunto aurinegro perdió 2 a 0 frente a Cipolletti en la final de vuelta disputada en La Visera de Cemento y deberá jugar una temporada más en el Torneo Federal A. Los goles del equipo rionegrino los marcaron Peralta y Vallejos."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/13/olimpo-perdio-con-cipolletti-y-jugara-un-ano-mas-en-el-federal-a-n535376/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/cipolletti-vencio-a-olimpo-en-rio-negro-y-ascendio-a-primera-nacional/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-13-13-13-0-en-vivo-cipolletti-y-olimpo-igualan-0-a-0-la-segunda-final-de-la-revalida"
+        }
+      ]
+    },
+    {
+      "categoria": "Salud",
+      "titulo": "Refuerzan la alerta sanitaria tras confirmarse un segundo caso de sarampión en el país",
+      "resumen": [
+        "Las autoridades sanitarias desplegaron un operativo de contención tras registrarse un segundo contagio en Neuquén. El protocolo incluye el seguimiento de más de 400 contactos estrechos en distintas jurisdicciones y la ampliación de los puntos de vacunación."
       ],
       "fuentes": [
         {
           "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/deportes/futbol/la-final-del-futbol-argentino-entre-river-y-rosario-central-se-juega-en-un-potrero-nid12122026/"
-        },
+          "url": "https://www.lanacion.com.ar/sociedad/confirman-un-segundo-caso-de-sarampion-en-neuquen-y-refuerzan-la-alerta-sanitaria-nid13122026/"
+        }
+      ]
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Cesó el alerta naranja en Bahía Blanca pero prevén más lluvias para el inicio de semana",
+      "resumen": [
+        "Bahía Blanca dejó atrás el nivel de alerta naranja tras las tormentas del fin de semana. No obstante, los pronósticos meteorológicos advierten que durante las próximas horas y el comienzo de la semana laboral persistirá la inestabilidad y la probabilidad de precipitaciones."
+      ],
+      "fuentes": [
         {
-          "medio": "Clarín",
-          "url": "https://www.clarin.com/deportes/caos-ingreso-hinchas-river-estadio-plata-miles-personas-entrada-quedaron-afuera-incidentes-policia_0_Fv0lkH1OcA.html"
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/13/bahia-blanca-salio-del-alerta-naranja/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-12-17-3-0-incidentes-y-tension-en-la-plata-antes-de-la-final-del-torneo-clausura"
+          "url": "https://www.lanueva.com/nota/2026-12-13-17-7-0-vuelven-las-lluvias-como-sera-el-comienzo-de-la-semana-en-bahia-blanca"
         }
       ]
     }
