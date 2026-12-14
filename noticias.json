@@ -1,90 +1,98 @@
 {
-  "fecha": "Domingo 13 de diciembre de 2026",
+  "fecha": "Lunes 14 de diciembre de 2026",
   "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Economía",
-      "titulo": "Las consultoras estiman que la inflación de noviembre rondará el 1,7%",
+      "categoria": "Bahía Blanca",
+      "titulo": "Comenzaron las obras para reparar el Paso Urbano con desvíos en el tránsito",
       "resumen": [
-        "Tras difundirse la cifra de la Ciudad de Buenos Aires, consultoras privadas recalcularon sus mediciones y proyectan que el índice de precios al consumidor nacional de noviembre se ubicará por debajo del 2%, con estimaciones situadas en torno al 1,7%."
+        "Empezaron los trabajos de señalización, fresado y arreglos sobre la calzada, coordinados por el Municipio y el Consorcio del Puerto. Las tareas llevarán cerca de 180 días con una inversión superior a los 2.600 millones de pesos, por lo que se habilitaron desvíos por caminos laterales."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/inflacion-noviembre-el-dato-caba-consultoras-recalibran-pronosticos-y-preven-un-ipc-del-17-n6355053"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-14-9-37-0-senalizacion-fresado-y-desvios-comenzaron-las-tareas-para-reparar-la-zona-del-paso-urbano"
         },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/proyectan-que-noviembre-cerraria-con-una-inflacion-debajo-del-2/"
-        }
-      ]
-    },
-    {
-      "categoria": "Sociedad",
-      "titulo": "La Provincia usará drones con inteligencia artificial para sancionar faltas en las rutas",
-      "resumen": [
-        "El Ministerio de Transporte bonaerense implementará dispositivos con tecnología de inteligencia artificial en las rutas más transitadas durante el verano. El objetivo será detectar conductas de riesgo al volante, como la falta de cinturón de seguridad y el uso del teléfono celular."
-      ],
-      "fuentes": [
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/drones-con-ia-vigilaran-las-rutas-bonaerenses-este-verano-que-infracciones-pueden-detectar/"
-        },
-        {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/sociedad/la-provincia-desplegara-drones-con-inteligencia-artificial-para-detectar-infracciones-en-el-verano-aKIJR2d8eaIY"
-        }
-      ]
-    },
-    {
-      "categoria": "Deportes",
-      "titulo": "Olimpo cayó ante Cipolletti en Río Negro y no logró el ascenso a la Primera Nacional",
-      "resumen": [
-        "El conjunto aurinegro perdió 2 a 0 frente a Cipolletti en la final de vuelta disputada en La Visera de Cemento y deberá jugar una temporada más en el Torneo Federal A. Los goles del equipo rionegrino los marcaron Peralta y Vallejos."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/13/olimpo-perdio-con-cipolletti-y-jugara-un-ano-mas-en-el-federal-a-n535376/"
+          "url": "https://360masnoticias.com/bahia-blanca-comenzaron-las-obras-de-reparacion-del-paso-urbano/"
         },
         {
           "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/cipolletti-vencio-a-olimpo-en-rio-negro-y-ascendio-a-primera-nacional/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-13-13-13-0-en-vivo-cipolletti-y-olimpo-igualan-0-a-0-la-segunda-final-de-la-revalida"
-        }
-      ]
-    },
-    {
-      "categoria": "Salud",
-      "titulo": "Refuerzan la alerta sanitaria tras confirmarse un segundo caso de sarampión en el país",
-      "resumen": [
-        "Las autoridades sanitarias desplegaron un operativo de contención tras registrarse un segundo contagio en Neuquén. El protocolo incluye el seguimiento de más de 400 contactos estrechos en distintas jurisdicciones y la ampliación de los puntos de vacunación."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nación",
-          "url": "https://www.lanacion.com.ar/sociedad/confirman-un-segundo-caso-de-sarampion-en-neuquen-y-refuerzan-la-alerta-sanitaria-nid13122026/"
+          "url": "https://bvcnoticias.com.ar/2026/12/comenzaron-los-trabajos-de-reparacion-en-el-paso-urbano/"
         }
       ]
     },
     {
       "categoria": "Clima",
-      "titulo": "Cesó el alerta naranja en Bahía Blanca pero prevén más lluvias para el inicio de semana",
+      "titulo": "Rige un alerta amarillo por tormentas para Bahía Blanca y distritos vecinos",
       "resumen": [
-        "Bahía Blanca dejó atrás el nivel de alerta naranja tras las tormentas del fin de semana. No obstante, los pronósticos meteorológicos advierten que durante las próximas horas y el comienzo de la semana laboral persistirá la inestabilidad y la probabilidad de precipitaciones."
+        "El Servicio Meteorológico emitió un aviso por posibles tormentas de variada intensidad que abarca a Bahía Blanca y partidos cercanos como Coronel Rosales, Monte Hermoso, Villarino y Coronel Dorrego. Se prevén condiciones climáticas inestables durante la jornada."
       ],
       "fuentes": [
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/13/bahia-blanca-salio-del-alerta-naranja/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-14-16-29-0-el-servicio-meteorologico-emitio-un-alerta-amarillo-por-posibles-nuevas-tormentas-en-bahia-blanca-y-la-region"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/alerta-amarillo-por-tormentas-para-esta-tarde/"
+        }
+      ]
+    },
+    {
+      "categoria": "Política",
+      "titulo": "Promulgan la Ley de Inviolabilidad de la Propiedad Privada",
+      "resumen": [
+        "El Poder Ejecutivo promulgó la Ley 27.831, que acorta los plazos de los juicios de desalojo y modifica el régimen de expropiaciones. Además, la nueva normativa restablece límites a la adquisición de tierras rurales por parte de extranjeros."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/desalojos-promulgan-la-ley-de-inviolabilidad-de-la-propiedad-privada/"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/promulgan-la-ley-de-inviolabilidad-de-la-propiedad-privada-los-cambios-que-vienen/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "Argentina y Estados Unidos firmaron un acuerdo sobre energía, tecnología y minería",
+      "resumen": [
+        "En el marco de la cumbre del G20, ambos gobiernos rubricaron un memorando de entendimiento para incentivar inversiones y cooperar en inteligencia artificial, energía nuclear, Vaca Muerta, litio, cobre y exploración espacial, sin fijar montos obligatorios."
+      ],
+      "fuentes": [
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/politica/argentina-y-eeuu-firmaron-un-acuerdo-impulsar-inversiones-ia-energia-nuclear-y-el-espacio-n6355838"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-13-17-7-0-vuelven-las-lluvias-como-sera-el-comienzo-de-la-semana-en-bahia-blanca"
+          "url": "https://www.lanueva.com/nota/2026-12-14-19-35-0-argentina-firmo-con-eeuu-un-acuerdo-para-impulsar-la-inversion-en-ia-energia-nuclear-y-exploracion-espacial"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/g20-argentina-y-estados-unidos-firmaron-un-acuerdo-que-abarca-desde-vaca-muerta-hasta-el-5g/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "Colectivos: la UTA Bahía Blanca no se sumará al paro de la CGT del 21 de diciembre",
+      "resumen": [
+        "La seccional local del gremio de choferes confirmó que no acatará la medida de fuerza de cuatro horas convocada por la CGT. De esta manera, el servicio de transporte público urbano funcionará con normalidad en la ciudad durante esa jornada."
+      ],
+      "fuentes": [
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/la-uta-bahia-blanca-confirmo-que-no-se-sumara-al-paro-de-la-cgt-del-21-de-diciembre/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-14-15-10-0-una-tomada-de-pelo-pablo-moyano-cuestiono-duramente-el-paro-de-4-horas-dispuesto-por-la-cgt"
         }
       ]
     }
