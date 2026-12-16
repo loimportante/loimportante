@@ -1,106 +1,106 @@
 {
-  "fecha": "Martes 15 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Miércoles 16 de diciembre de 2026",
+  "actualizado": "20:07",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Economía",
-      "titulo": "La inflación bajó al 1,5% en noviembre y marcó el nivel más bajo del año",
+      "categoria": "Política",
+      "titulo": "Diputados aprobó la reforma política y suspendió las elecciones PASO para 2027",
       "resumen": [
-        "El Indec informó que el Índice de Precios al Consumidor se desaceleró al 1,5% mensual, tras el 2,2% registrado en octubre. La cifra marca el registro más bajo de 2026 y define los incrementos que se aplicarán a jubilaciones, AUH y otras asignaciones sociales a partir de enero."
+        "La Cámara de Diputados convirtió en ley la reforma electoral con 139 votos a favor y 113 en contra. La iniciativa suspende las elecciones primarias de 2027, incorpora la norma de Ficha Limpia y establece modificaciones en el financiamiento y los tiempos de campaña."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-15-15-20-0-un-respiro-la-inflacion-de-noviembre-fue-del-1-5-y-marco-el-registro-mas-bajo-en-lo-que-va-del-ano"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/diputados-aprobo-la-reforma-electoral-no-habra-paso-en-2027/"
+        },
+        {
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/16/gran-jornada-legislativa-karina-milei-celebro-la-aprobacion-de-la-reforma-electoral-en-diputados/"
         },
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/la-inflacion-se-desacelero-fuerte-15-noviembre-y-acumula-un-283-2026-n6356172"
-        },
-        {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/el-indec-publica-la-inflacion-de-noviembre-que-numero-proyectan-las-consultoras/"
+          "url": "https://www.ambito.com/politica/reforma-electoral-todos-los-cambios-que-regiran-2027-n6356700"
         }
       ]
     },
     {
-      "categoria": "Clima",
-      "titulo": "Rige un alerta amarillo por tormentas y lluvias intensas en Bahía Blanca",
+      "categoria": "Economía",
+      "titulo": "El INDEC confirmó que la economía cayó 1,6% y el país entró en recesión técnica",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió una advertencia para Bahía Blanca y el sudoeste bonaerense por tormentas previstas entre la noche del miércoles y las horas siguientes, con precipitaciones acumuladas de hasta 60 milímetros y temperaturas máximas cercanas a los 33 grados."
+        "El Producto Bruto Interno retrocedió un 1,6% en el tercer trimestre del año y acumuló dos trimestres seguidos en baja. Según las mediciones oficiales, el freno en el nivel de actividad estuvo marcado por un fuerte desplome en la inversión."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-15-18-44-0-tormentas-y-acumulados-de-hasta-60mm-nuevo-alerta-amarillo-para-bahia-blanca-y-la-zona"
-        },
-        {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/15/vuelve-el-calor-a-bahia-maxima-de-33-grados-y-alerta-amarilla-por-tormentas-n535728/"
+          "url": "https://www.labrujula24.com/notas/2026/12/16/el-indec-confirmo-que-la-argentina-entro-en-recesion-la-economia-cayo-16-en-el-tercer-trimestre-n535887/"
         },
         {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/el-smn-emitio-alerta-amarilla-por-tormentas-para-manana-a-la-noche/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-16-17-30-0-confirmado-argentina-esta-en-recesion-tecnica-segun-los-numeros-del-indec"
+        },
+        {
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636"
         }
       ]
     },
     {
       "categoria": "Servicios",
-      "titulo": "Las empresas de colectivos advierten pérdidas graves y piden apurar el pliego",
+      "titulo": "EDES reprogramó para este viernes el corte de luz previsto en el centro bahiense",
       "resumen": [
-        "Representantes de las compañías Rastreador Fournier y San Gabriel se reunieron con concejales bahienses para alertar sobre la crítica situación financiera del transporte urbano. Reclamaron apurar el tratamiento del nuevo pliego licitatorio para garantizar la continuidad del servicio."
+        "Tras el reclamo de los comerciantes, la distribuidora trasladó los trabajos previstos para el jueves al viernes 18 de diciembre, entre las 5 y las 14. La interrupción del suministro abarcará el cuadrante de Yrigoyen, Zeballos, Lavalle y San Martín."
       ],
       "fuentes": [
         {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/16/edes-reprogramo-el-corte-de-luz-de-nueve-horas-en-el-microcentro-n535851/"
+        },
+        {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-15-11-17-0-colectivos-las-empresas-piden-apuran-el-nuevo-pliego-y-afirman-que-la-situacion-actual-es-grave"
+          "url": "https://www.lanueva.com/nota/2026-12-16-12-34-0-edes-modifica-el-corte-programado-en-el-centro"
         },
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/rastreador-fournier-el-ultimo-balance-dio-2-000-millones-de-pesos-de-perdida-en-el-transporte-publico/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/las-empresas-de-transporte-publico-respaldan-el-nuevo-pliego-pero-exigen-respuestas-rapidas/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-edes-reprogramo-el-corte-de-luz-en-el-microcentro-tras-el-reclamo-de-comerciantes/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Estatales de ATE convocaron a un paro nacional de 24 horas para el 21 de diciembre",
+      "titulo": "La UNS registró una inscripción récord con más de 9.000 aspirantes para 2027",
       "resumen": [
-        "El gremio de trabajadores del Estado anunció una huelga total para el próximo lunes en rechazo al ajuste del Gobierno nacional. La protesta coincidirá con la medida de fuerza parcial de 4 horas resuelta por la CGT para esa misma jornada."
+        "La Universidad Nacional del Sur cerró el período de registro para el ciclo 2027 con un total histórico de 9.060 postulantes. La Licenciatura en Seguridad Pública encabezó las preferencias con 3.320 solicitudes, seguida por Abogacía y Acompañamiento Terapéutico."
       ],
       "fuentes": [
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-15-15-12-0-ate-convoco-a-un-paro-nacional-de-24-horas-el-mismo-dia-de-la-huelga-parcial-de-la-cgt"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-la-uns-alcanzo-un-record-historico-de-inscriptos-para-el-ingreso-2027-se-anotaron-mas-de-9-000-aspirantes/"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/ate-anuncio-un-paro-general-el-lunes-21/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-16-9-39-0-uns-record-de-inscriptos-para-el-2027"
         },
         {
           "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/15/ate-anuncio-un-paro-nacional-para-el-21-de-diciembre/"
+          "url": "https://www.ingenierowhite.com/2026/12/16/record-de-inscripciones-para-ingresar-en-2027-a-la-uns/"
         }
       ]
     },
     {
-      "categoria": "Política",
-      "titulo": "El Senado y rectores acordaron una partida de 9,7 billones para universidades",
+      "categoria": "Bahía Blanca",
+      "titulo": "A tres años del trágico temporal, la comuna conmemoró a las 13 víctimas fatales",
       "resumen": [
-        "Senadores y autoridades universitarias consensuaron un fondo de 9,7 billones de pesos para incluir en el Presupuesto, de los cuales 9,2 billones tendrán asignación específica. La iniciativa se votará en la Cámara alta para luego regresar a Diputados en segunda revisión."
+        "Al cumplirse tres años de la catástrofe climática del 16 de diciembre de 2023, la ciudad dispuso una jornada de duelo con banderas a media asta y un oficio religioso en la Catedral, mientras avanzan demandas y obras de reparación en las zonas afectadas."
       ],
       "fuentes": [
         {
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/15/bullrich-y-aliados-recibieron-en-el-senado-a-rectores-universitarios-y-blindaron-el-acuerdo-por-97-billones/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-16-7-11-0-a-tres-anos-del-temporal-bahia-blanca-decreto-una-jornada-de-duelo"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/presupuesto-2027-los-rectores-vuelven-al-senado-y-ponen-el-foco-en-la-letra-chica-del-acuerdo/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-a-tres-anos-del-temporal-que-dejo-13-muertos-bahia-blanca-recuerda-una-de-las-jornadas-mas-tragicas-de-su-historia/"
         }
       ]
     }
