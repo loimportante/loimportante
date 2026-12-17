@@ -1,106 +1,106 @@
 {
-  "fecha": "Miércoles 16 de diciembre de 2026",
-  "actualizado": "20:07",
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Política",
-      "titulo": "Diputados aprobó la reforma política y suspendió las elecciones PASO para 2027",
-      "resumen": [
-        "La Cámara de Diputados convirtió en ley la reforma electoral con 139 votos a favor y 113 en contra. La iniciativa suspende las elecciones primarias de 2027, incorpora la norma de Ficha Limpia y establece modificaciones en el financiamiento y los tiempos de campaña."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/diputados-aprobo-la-reforma-electoral-no-habra-paso-en-2027/"
-        },
-        {
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/politica/2026/12/16/gran-jornada-legislativa-karina-milei-celebro-la-aprobacion-de-la-reforma-electoral-en-diputados/"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/reforma-electoral-todos-los-cambios-que-regiran-2027-n6356700"
-        }
-      ]
-    },
-    {
       "categoria": "Economía",
-      "titulo": "El INDEC confirmó que la economía cayó 1,6% y el país entró en recesión técnica",
+      "titulo": "La inflación mayorista fue del 0% en noviembre",
       "resumen": [
-        "El Producto Bruto Interno retrocedió un 1,6% en el tercer trimestre del año y acumuló dos trimestres seguidos en baja. Según las mediciones oficiales, el freno en el nivel de actividad estuvo marcado por un fuerte desplome en la inversión."
+        "El INDEC informó que los precios al por mayor no sufrieron variaciones durante noviembre, e incluso registraron una leve baja impulsada por los sectores de petróleo crudo, gas y productos agropecuarios. El Gobierno celebró el resultado como una señal clave para el rumbo económico general."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/16/el-indec-confirmo-que-la-argentina-entro-en-recesion-la-economia-cayo-16-en-el-tercer-trimestre-n535887/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-16-17-30-0-confirmado-argentina-esta-en-recesion-tecnica-segun-los-numeros-del-indec"
+          "url": "https://www.labrujula24.com/notas/2026/12/17/la-inflacion-mayorista-fue-del-0-en-noviembre-y-acumula-un-247-en-lo-que-va-del-ano-n536053/"
         },
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/recesion-confirmada-el-pbi-cayo-16-el-tercer-trimestre-un-nuevo-desplome-la-inversion-n6356636"
+          "url": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084"
+        },
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/milei-y-caputo-celebraron-el-0-de-inflacion-mayorista-de-noviembre-no-mas-palabras-senor-juez/"
         }
       ]
     },
     {
       "categoria": "Servicios",
-      "titulo": "EDES reprogramó para este viernes el corte de luz previsto en el centro bahiense",
+      "titulo": "EDES canceló el corte de luz previsto para este viernes en el centro",
       "resumen": [
-        "Tras el reclamo de los comerciantes, la distribuidora trasladó los trabajos previstos para el jueves al viernes 18 de diciembre, entre las 5 y las 14. La interrupción del suministro abarcará el cuadrante de Yrigoyen, Zeballos, Lavalle y San Martín."
+        "La empresa distribuidora de energía postergó por cuestiones técnicas los trabajos que implicaban una interrupción del suministro por nueve horas en un sector neurálgico de la ciudad. El servicio funcionará con normalidad y la reprogramación se informará más adelante."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/16/edes-reprogramo-el-corte-de-luz-de-nueve-horas-en-el-microcentro-n535851/"
+          "url": "https://www.labrujula24.com/notas/2026/12/17/finalmente-no-habra-corte-de-luz-este-viernes-en-el-centro-de-bahia-n536047/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-16-12-34-0-edes-modifica-el-corte-programado-en-el-centro"
+          "url": "https://www.lanueva.com/nota/2026-12-17-14-16-0-por-cuestiones-tecnicas-edes-postergo-el-corte-programado-para-este-viernes-en-la-zona-centrica"
         },
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-edes-reprogramo-el-corte-de-luz-en-el-microcentro-tras-el-reclamo-de-comerciantes/"
+          "url": "https://360masnoticias.com/bahia-blanca-edes-suspendio-los-trabajos-de-mantenimiento-previstos-para-este-viernes-en-el-centro/"
         }
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "La UNS registró una inscripción récord con más de 9.000 aspirantes para 2027",
+      "categoria": "Política",
+      "titulo": "La Justicia resolvió quitarle la tobillera electrónica a Cristina Kirchner",
       "resumen": [
-        "La Universidad Nacional del Sur cerró el período de registro para el ciclo 2027 con un total histórico de 9.060 postulantes. La Licenciatura en Seguridad Pública encabezó las preferencias con 3.320 solicitudes, seguida por Abogacía y Acompañamiento Terapéutico."
+        "La Cámara Federal de Casación Penal aceptó el reclamo de la defensa de la expresidenta para retirarle el dispositivo electrónico y flexibilizar el régimen de visitas que mantenía. La exmandataria continuará cumpliendo con su prisión domiciliaria."
       ],
       "fuentes": [
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-la-uns-alcanzo-un-record-historico-de-inscriptos-para-el-ingreso-2027-se-anotaron-mas-de-9-000-aspirantes/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/17/la-justicia-ordeno-retirarle-la-tobillera-electronica-a-cfk-y-flexibilizo-las-visitas-n536061/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-16-9-39-0-uns-record-de-inscriptos-para-el-2027"
+          "url": "https://www.lanueva.com/nota/2026-12-17-16-38-0-causa-vialidad-ordenan-sacarle-la-tobillera-a-cristina-kirchner-y-flexibilizar-el-regimen-de-visitas"
         },
         {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/16/record-de-inscripciones-para-ingresar-en-2027-a-la-uns/"
+          "medio": "Clarín",
+          "url": "https://www.clarin.com/politica/cristina-kirchner-salio-balcon-celebrar-orden-justicia-sacarle-tobillera-electronica_0_1EwQKxTVY5.html"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "A tres años del trágico temporal, la comuna conmemoró a las 13 víctimas fatales",
+      "titulo": "El Concejo Deliberante debate el Presupuesto, los colectivos y los cuidacoches",
       "resumen": [
-        "Al cumplirse tres años de la catástrofe climática del 16 de diciembre de 2023, la ciudad dispuso una jornada de duelo con banderas a media asta y un oficio religioso en la Catedral, mientras avanzan demandas y obras de reparación en las zonas afectadas."
+        "El cuerpo legislativo local afronta una sesión cargada donde se discuten temas directos para la vida cotidiana de la ciudad: las pautas de gastos comunales para 2027, el proceso de licitación para las líneas de colectivos y la regulación sobre los denominados trapitos."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-16-7-11-0-a-tres-anos-del-temporal-bahia-blanca-decreto-una-jornada-de-duelo"
+          "url": "https://www.lanueva.com/nota/2026-12-17-11-2-0-en-una-sesion-tratan-el-presupuesto-2027-la-licitacion-de-colectivos-y-la-prohibicion-de-trapitos-en-bahia"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-a-tres-anos-del-temporal-que-dejo-13-muertos-bahia-blanca-recuerda-una-de-las-jornadas-mas-tragicas-de-su-historia/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/el-presupuesto-2027-divide-opiniones-en-el-concejo-que-plantearon-los-distintos-bloques/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/la-libertad-avanza-no-acompanara-el-presupuesto-2027-ni-la-fiscal-e-impositiva/"
+        }
+      ]
+    },
+    {
+      "categoria": "Clima",
+      "titulo": "Rige un alerta meteorológico por vientos fuertes y tormentas en la región",
+      "resumen": [
+        "El Servicio Meteorológico Nacional emitió una advertencia amarilla que alcanza a Bahía Blanca y al sudoeste bonaerense de cara al fin de semana. El informe anticipa tormentas y ráfagas que podrían trepar hasta los 90 kilómetros por hora durante el sábado."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-17-18-30-0-vientos-de-hasta-90km-h-y-tormentas-alerta-para-gran-parte-del-sabado-en-bahia-y-la-zona"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/17/se-anticipan-lluvias-aisladas-para-este-viernes-n536071/"
         }
       ]
     }
