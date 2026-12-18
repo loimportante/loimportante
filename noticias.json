@@ -1,106 +1,102 @@
 {
-  "fecha": "Jueves 17 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Viernes 18 de diciembre de 2026",
+  "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Economía",
-      "titulo": "La inflación mayorista fue del 0% en noviembre",
+      "titulo": "El desempleo subió al 8,3% en el país y en Bahía Blanca se ubicó en 9,1%",
       "resumen": [
-        "El INDEC informó que los precios al por mayor no sufrieron variaciones durante noviembre, e incluso registraron una leve baja impulsada por los sectores de petróleo crudo, gas y productos agropecuarios. El Gobierno celebró el resultado como una señal clave para el rumbo económico general."
+        "El INDEC informó que la desocupación nacional alcanzó al 8,3% de la población en el tercer trimestre. En Bahía Blanca el índice bajó respecto al período previo, pero se mantiene por encima de la media del país y creció en la comparación interanual, con cerca de 14 mil personas sin trabajo."
       ],
       "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/17/la-inflacion-mayorista-fue-del-0-en-noviembre-y-acumula-un-247-en-lo-que-va-del-ano-n536053/"
+          "url": "https://www.labrujula24.com/notas/2026/12/18/el-desempleo-bajo-al-91-en-la-ciudad-pero-se-mantiene-por-encima-del-promedio-nacional-n536184/"
         },
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/los-precios-mayoristas-cayeron-noviembre-primera-vez-un-ano-y-medio-n6357084"
+          "url": "https://www.ambito.com/economia/el-desempleo-salto-83-el-tercer-trimestre-y-toco-un-nuevo-maximo-la-pandemia-n6357526"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/milei-y-caputo-celebraron-el-0-de-inflacion-mayorista-de-noviembre-no-mas-palabras-senor-juez/"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/el-desempleo-local-bajo-en-el-tercer-trimestre-pero-crecio-17-interanual/"
         }
       ]
     },
     {
       "categoria": "Servicios",
-      "titulo": "EDES canceló el corte de luz previsto para este viernes en el centro",
+      "titulo": "La CGT anunció un paro de cuatro horas para este lunes que afectará servicios",
       "resumen": [
-        "La empresa distribuidora de energía postergó por cuestiones técnicas los trabajos que implicaban una interrupción del suministro por nueve horas en un sector neurálgico de la ciudad. El servicio funcionará con normalidad y la reprogramación se informará más adelante."
+        "La central obrera convocó a una medida de fuerza de 10 a 14 horas este lunes 21 de diciembre. El cese parcial de actividades alcanzará a la atención en bancos, vuelos, dependencias públicas y el servicio de recolección de residuos."
       ],
       "fuentes": [
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/17/finalmente-no-habra-corte-de-luz-este-viernes-en-el-centro-de-bahia-n536047/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-17-14-16-0-por-cuestiones-tecnicas-edes-postergo-el-corte-programado-para-este-viernes-en-la-zona-centrica"
-        },
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/sociedad/paro-de-la-cgt-que-servicios-afectara-y-como-funcionara-el-transporte-nid17122026/"
+        }
+      ]
+    },
+    {
+      "categoria": "Seguridad",
+      "titulo": "Desactivaron un paquete con explosivos enviado a la sede central de YPF",
+      "resumen": [
+        "Personal de seguridad desalojó el edificio de la petrolera en Puerto Madero tras detectar una encomienda con material explosivo dirigida al presidente de la compañía, Horacio Marín. La Justicia analiza cámaras de seguridad y Javier Milei calificó el hecho como un intento de atentado."
+      ],
+      "fuentes": [
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-edes-suspendio-los-trabajos-de-mantenimiento-previstos-para-este-viernes-en-el-centro/"
-        }
-      ]
-    },
-    {
-      "categoria": "Política",
-      "titulo": "La Justicia resolvió quitarle la tobillera electrónica a Cristina Kirchner",
-      "resumen": [
-        "La Cámara Federal de Casación Penal aceptó el reclamo de la defensa de la expresidenta para retirarle el dispositivo electrónico y flexibilizar el régimen de visitas que mantenía. La exmandataria continuará cumpliendo con su prisión domiciliaria."
-      ],
-      "fuentes": [
+          "url": "https://360masnoticias.com/desactivaron-un-paquete-con-explosivos-en-el-edificio-de-ypf-dirigido-a-horacio-marin/"
+        },
         {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/17/la-justicia-ordeno-retirarle-la-tobillera-electronica-a-cfk-y-flexibilizo-las-visitas-n536061/"
+          "medio": "La Nación",
+          "url": "https://www.lanacion.com.ar/politica/milei-definio-el-episodio-en-ypf-como-un-intento-de-atentado-y-revelo-que-hubo-otro-envio-a-un-nid18122026/"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-17-16-38-0-causa-vialidad-ordenan-sacarle-la-tobillera-a-cristina-kirchner-y-flexibilizar-el-regimen-de-visitas"
-        },
-        {
-          "medio": "Clarín",
-          "url": "https://www.clarin.com/politica/cristina-kirchner-salio-balcon-celebrar-orden-justicia-sacarle-tobillera-electronica_0_1EwQKxTVY5.html"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "El Concejo Deliberante debate el Presupuesto, los colectivos y los cuidacoches",
-      "resumen": [
-        "El cuerpo legislativo local afronta una sesión cargada donde se discuten temas directos para la vida cotidiana de la ciudad: las pautas de gastos comunales para 2027, el proceso de licitación para las líneas de colectivos y la regulación sobre los denominados trapitos."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-17-11-2-0-en-una-sesion-tratan-el-presupuesto-2027-la-licitacion-de-colectivos-y-la-prohibicion-de-trapitos-en-bahia"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/el-presupuesto-2027-divide-opiniones-en-el-concejo-que-plantearon-los-distintos-bloques/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/la-libertad-avanza-no-acompanara-el-presupuesto-2027-ni-la-fiscal-e-impositiva/"
+          "url": "https://www.lanueva.com/nota/2026-12-18-12-47-0-ataque-a-ypf-la-justicia-analiza-las-camaras-de-seguridad-para-identificar-al-sospechoso"
         }
       ]
     },
     {
       "categoria": "Clima",
-      "titulo": "Rige un alerta meteorológico por vientos fuertes y tormentas en la región",
+      "titulo": "Rige un alerta amarillo por lluvias y tormentas para este sábado en Bahía Blanca",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió una advertencia amarilla que alcanza a Bahía Blanca y al sudoeste bonaerense de cara al fin de semana. El informe anticipa tormentas y ráfagas que podrían trepar hasta los 90 kilómetros por hora durante el sábado."
+        "El Servicio Meteorológico Nacional emitió una advertencia para la ciudad y la zona por tormentas de variada intensidad previstas para la tarde y la noche del sábado. Hacia el domingo se espera una mejora en las condiciones del tiempo."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-17-18-30-0-vientos-de-hasta-90km-h-y-tormentas-alerta-para-gran-parte-del-sabado-en-bahia-y-la-zona"
+          "url": "https://www.lanueva.com/nota/2026-12-18-19-32-0-alerta-amarilla-por-lluvias-para-este-sabado-en-bahia-blanca"
         },
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/17/se-anticipan-lluvias-aisladas-para-este-viernes-n536071/"
+          "url": "https://www.labrujula24.com/notas/2026/12/18/sabado-con-alerta-por-tormentas-y-domingo-con-buen-tiempo-en-bahia-n536202/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/alerta-amarillo-por-tormentas-para-el-sabado-en-la-ciudad-y-la-region/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "El Parque de Mayo recupera el tránsito en doble mano por el puente de Urquiza",
+      "resumen": [
+        "Desde este viernes quedó rehabilitada la circulación en ambos sentidos sobre el puente del partidor del Napostá, únicamente para vehículos livianos de hasta cuatro toneladas. La medida incluye un nuevo acceso y modificaciones en el recorrido interno y zonas de estacionamiento."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-18-13-47-0-vuelve-la-doble-circulacion-al-puente-de-urquiza-y-habra-cambios-en-el-transito-dentro-del-parque-de-mayo"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/18/el-parque-de-mayo-recupera-la-doble-mano-de-circulacion-por-el-puente-de-urquiza-n536167/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-el-parque-de-mayo-recupera-la-doble-mano-de-circulacion-vehicular-por-el-puente-de-urquiza-y-tendra-nuevas-readecuaciones-en-su-movilidad/"
         }
       ]
     }
