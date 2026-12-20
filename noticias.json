@@ -1,106 +1,94 @@
 {
-  "fecha": "Sábado 19 de diciembre de 2026",
+  "fecha": "Domingo 20 de diciembre de 2026",
   "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Economía",
-      "titulo": "El desempleo subió al 8,3% en el país y lidera el alza en territorio bonaerense",
-      "resumen": [
-        "El INDEC informó que la desocupación alcanzó al 8,3% en el tercer trimestre, lo que equivale a unas 1.850.000 personas sin empleo que buscan activamente. Buenos Aires se ubica entre las provincias con mayores registros, mientras que el FMI alertó sobre la pérdida de puestos laborales en la industria."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-desempleo-trepo-al-83-el-nivel-mas-alto-desde-2021/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-19-15-28-0-el-mapa-provincial-del-desempleo-la-pampa-cordoba-y-buenos-aires-lideran-la-suba-nacional-al-8-3"
-        },
-        {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/economia/desempleo-83-la-advertencia-del-fmi-que-pone-foco-un-riesgo-javier-milei-cara-2027-n6357762"
-        }
-      ]
-    },
-    {
       "categoria": "Clima",
-      "titulo": "Alerta amarilla por tormentas fuertes y lluvias para Bahía Blanca y la región",
+      "titulo": "Alerta naranja por tormentas y ráfagas de 90 km/h en Bahía Blanca y la región",
       "resumen": [
-        "El Servicio Meteorológico Nacional emitió una advertencia para la ciudad y la zona por tormentas de variada intensidad. Se esperan precipitaciones acumuladas de hasta 60 milímetros y ráfagas de viento que podrían alcanzar los 50 kilómetros por hora entre la tarde y la noche de este sábado."
+        "El Servicio Meteorológico Nacional emitió una alerta naranja que rige desde el mediodía hasta la medianoche del lunes. Se pronostican tormentas fuertes con acumulados de hasta 100 milímetros y ráfagas de viento que podrían alcanzar los 90 km/h."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-19-7-40-0-sabado-de-calor-y-tormentas-rige-una-alerta-amarilla-en-bahia-blanca-y-la-region"
+          "url": "https://www.lanueva.com/nota/2026-12-20-18-26-0-vientos-de-90km-h-y-acumulados-de-100mm-alerta-naranja-para-bahia-blanca-y-toda-la-zona"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-alerta-amarilla-por-tormentas-para-la-tarde-noche-de-este-sabado/"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/19/emiten-un-aviso-a-corto-plazo-por-tormentas-en-bahia-blanca-y-la-region-n536286/"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/lunes-caluroso-y-con-tormentas-por-la-tarde/"
         }
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "Murió el humorista Luis Landriscina a los 91 años",
+      "categoria": "Servicios",
+      "titulo": "Paro de cuatro horas de la CGT: qué servicios se verán afectados este lunes",
       "resumen": [
-        "El histórico cuentista y narrador chaqueño falleció este sábado en Buenos Aires, el mismo día de su cumpleaños 91. Con una extensa trayectoria en radio, televisión y festivales de todo el país, fue una figura central de la cultura popular argentina gracias a sus relatos costumbristas."
+        "La central obrera convocó a un cese de actividades de cuatro horas, entre las 10 y las 14. La medida de fuerza afectará la atención presencial en bancos, vuelos, administración pública y recolección de residuos, mientras que el transporte de colectivos funcionará con normalidad."
       ],
       "fuentes": [
         {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/paro-de-la-cgt-del-lunes-21-de-diciembre-que-servicios-se-veran-afectados-cuales-funcionaran-y-los-gremios-que-no-adhieren-a-la-medida-de-fuerza/"
+        },
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/politica/las-razones-del-paro-y-las-asambleas-actQr5w4Kty4"
+        },
+        {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/espectaculos/murio-luis-landriscina-el-humorista-que-convirtio-los-cuentos-populares-un-sello-identidad-n6357714"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-19-14-56-0-murio-luis-landriscina-gran-narrador-y-referente-del-humor-argentino"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/murio-luis-landriscina-a-los-91-anos-en-el-mismo-dia-de-su-cumpleanos/"
+          "url": "https://www.ambito.com/economia/paro-bancos-que-servicios-estaran-afectados-cuanto-tiempo-y-que-tramites-se-podran-realizar-n6356508"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Avanzan las obras para reconstruir el puente ferroviario sobre el Canal Maldonado",
+      "titulo": "ABSA colocará caudalímetros para medir en tiempo real el agua que entra a la ciudad",
       "resumen": [
-        "Los trabajos en el sector continúan con una máquina pilotera destinada a levantar la estructura de hormigón. El intendente Susbielles mostró los progresos de la obra que busca reponer el paso ferroviario sobre el canal en Bahía Blanca."
+        "Después de 55 años, la empresa instalará 15 caudalímetros en distintos puntos del sistema de captación, potabilización y distribución. La medida apunta a conocer de forma continua y exacta cuánta agua sale desde el dique Paso de las Piedras hacia la red local."
       ],
       "fuentes": [
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/susbielles-mostro-los-avances-en-la-reconstruccion-del-puente-ferroviario/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/susbielles-mostro-como-avanza-la-construccion-del-nuevo-puente-ferroviario/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-20-5-0-14-despues-de-55-anos-mediran-por-primera-vez-como-llega-el-agua-a-bahia"
         }
       ]
     },
     {
-      "categoria": "Economía",
-      "titulo": "Licitan con capital privado la construcción de una nueva central nuclear en Zárate",
+      "categoria": "Política",
+      "titulo": "El Congreso define proyectos clave en sesiones previstas para ambas cámaras",
       "resumen": [
-        "Nucleoeléctrica Argentina puso en marcha una convocatoria para edificar un reactor modular pequeño, de entre 200 y 400 MW, en un terreno contiguo al complejo Atucha. El proyecto contará con financiamiento privado y contempla el derecho de preferencia para una compañía del sector."
+        "El Parlamento se prepara para tratar temas centrales de la agenda oficialista. Diputados buscará avanzar con el Presupuesto, el Súper RIGI y la Ley de Cabotaje, mientras que el Senado tiene previsto sesionar para votar el acuerdo comercial y de inversiones con Estados Unidos."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/energia/nuclear-lanzan-licitacion-construir-la-cuarta-central-nuclear-del-pais-n6357684"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-20-19-17-0-el-congreso-se-prepara-para-un-supermartes-en-ambas-camaras-que-proyectos-se-votaran"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/luz-verde-a-la-nueva-central-atucha-iii-los-detalles-de-la-licitacion-y-por-que-hay-un-actor-con-preferencia/"
-        },
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/politica/el-senado-volveria-sesionar-el-acuerdo-comercial-eeuu-pedido-casa-rosada-n6357432"
+        }
+      ]
+    },
+    {
+      "categoria": "Deportes",
+      "titulo": "Huracán de Ingeniero White ascendió al Torneo Federal A",
+      "resumen": [
+        "El conjunto cangrejero venció por 2 a 1 a Alianza de Cutral Co en la final disputada en Santa Rosa, con tantos de Facundo Aguirre y Leonel Navarro de penal. Con esta victoria histórica, se sumará a la categoría donde ya compiten Olimpo y Villa Mitre."
+      ],
+      "fuentes": [
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/19/nucleoelectrica-argentina-abre-una-licitacion-para-construir-un-reactor-modular-junto-a-atucha-n536275/"
+          "url": "https://www.labrujula24.com/notas/2026/12/20/huracan-es-del-federal-a-el-globo-hizo-historia-y-consiguio-el-ascenso-n536410/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-20-16-53-0-en-vivo-huracan-empata-sin-goles-ante-alianza-de-cutral-co-en-busca-del-ascenso-al-federal-a"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/huracan-ascendio-al-federal-a/"
         }
       ]
     }
