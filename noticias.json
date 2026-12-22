@@ -1,102 +1,102 @@
 {
-  "fecha": "Lunes 21 de diciembre de 2026",
-  "actualizado": "20:07",
+  "fecha": "Martes 22 de diciembre de 2026",
+  "actualizado": "20:04",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Clima",
-      "titulo": "Un fuerte temporal de granizo causó cortes de luz y daños en Bahía Blanca",
+      "categoria": "Política",
+      "titulo": "Diputados convirtió en ley el Presupuesto 2027 y aprobó el Súper RIGI",
       "resumen": [
-        "Una tormenta con granizada afectó a la ciudad y provocó interrupciones en el servicio eléctrico en varios sectores. Defensa Civil atendió unos 60 reclamos por ramas, cables y postes caídos, sin registrar heridos de gravedad. Tras el cese de la alerta naranja, rige una advertencia amarilla hacia la noche mientras la empresa EDES trabaja para normalizar el suministro."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/21/la-tormenta-dejo-sin-luz-a-varios-sectores-de-la-ciudad-y-la-zona-n536571/"
-        },
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-ceso-la-alerta-naranja-y-rige-una-advertencia-amarilla-hasta-la-medianoche/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-21-16-45-0-emiten-un-alerta-a-muy-corto-plazo-por-tormentas-y-granizo-sobre-bahia"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "El Gobierno dictó la conciliación obligatoria y no habrá paro de aviones en las Fiestas",
-      "resumen": [
-        "La Secretaría de Trabajo intervino con una conciliación por 15 días en la disputa con los gremios del sector aéreo, como ATE y ANAC. La medida frena las acciones de fuerza que ponían en riesgo más de 100 vuelos y asegura el funcionamiento normal de los aeropuertos para Navidad y Año Nuevo."
+        "La Cámara de Diputados sancionó el Presupuesto 2027, que incluye fondos por 9,3 billones de pesos para las universidades nacionales. Además, el oficialismo logró aprobar el Súper RIGI para inversiones mayores a 1.000 millones de dólares y la reforma del régimen de cabotaje y marina mercante."
       ],
       "fuentes": [
         {
           "medio": "Ámbito",
-          "url": "https://www.ambito.com/continua-el-paro-los-aeropuertos-ate-y-el-gobierno-no-llegaron-un-acuerdo-y-la-medida-fuerza-sigue-pie-n6358267"
+          "url": "https://www.ambito.com/politica/el-gobierno-busca-blindar-su-presupuesto-2027-diputados-necesita-que-no-haya-mas-cambios-n6358670"
         },
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-21-17-56-0-el-gobierno-dicto-la-conciliacion-obligatoria-por-15-dias-en-el-conflicto-entre-ate-y-la-anac"
+          "url": "https://www.lanueva.com/nota/2026-12-22-15-46-0-diputados-convirtio-en-ley-el-presupuesto-2027-con-el-aumento-a-las-universidades"
         },
         {
-          "medio": "El Cronista",
-          "url": "https://www.cronista.com/economia-politica/el-gobierno-dicto-la-conciliacion-obligatoria-para-frenar-el-paro-en-los-aeropuertos-antes-de-las-fiestas/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/22/diputados-convirtio-en-ley-el-presupuesto-2027-y-el-super-rigi-n536728/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Decretaron asueto para los empleados públicos nacionales y bonaerenses el 24 y 31",
+      "titulo": "Condenaron a los acusados por la muerte de Maradona pero ninguno irá preso",
       "resumen": [
-        "El Ejecutivo nacional dispuso asueto para el personal de la administración pública en las vísperas de las fiestas para facilitar traslados y preparativos, garantizando la atención en servicios esenciales. El gobierno bonaerense confirmó que adoptará idéntica medida para los trabajadores estatales de la provincia."
+        "El Tribunal Oral en lo Criminal N°7 de San Isidro sentenció por homicidio al neurocirujano Leopoldo Luque, a la psiquiatra Agustina Cosachov y al resto de los imputados tras concluir que dejaron morir al exfutbolista. Sin embargo, los jueces determinaron que continuarán en libertad."
       ],
       "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-21-13-57-0-el-gobierno-decreto-asueto-para-el-24-y-el-31-de-diciembre-a-quienes-alcanza-y-quienes-quedan-excluidos"
-        },
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/otorgan-asueto-el-24-y-31-a-los-estatales-que-tendran-asi-dos-fines-de-semana-de-4-dias-seguidos/"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Falleció a los 76 años el exvocero presidencial bahiense Juan Pablo Baylac",
-      "resumen": [
-        "El histórico referente radical y abogado bahiense falleció en su domicilio a los 76 años. A lo largo de su carrera pública se desempeñó como concejal, diputado bonaerense, legislador nacional y vocero durante la presidencia de Fernando de la Rúa. Dirigentes de diferentes fuerzas políticas expresaron su pesar y sus restos serán despedidos este martes."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-21-8-30-0-murio-el-bahiense-juan-pablo-baylac-exvocero-presidencial"
+          "url": "https://360masnoticias.com/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-a-la-psiquiatra-cosachov-y-a-resto-de-los-acusado-por-homicidio-pero-no-iran-presos/"
         },
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-fallecio-juan-pablo-baylac-exvocero-presidencial-y-referente-del-radicalismo-bahiense/"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/21/el-ultimo-adios-a-juan-pablo-baylac-cuando-y-donde-sera-velado-n536548/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "Caputo anunció una inversión de casi 220 millones de dólares en la refinería de Bahía",
-      "resumen": [
-        "El ministro de Economía informó la incorporación de la empresa Trafigura al Régimen de Incentivo para Grandes Inversiones (RIGI). El proyecto contempla destinar cerca de 220 millones de dólares para instalar una nueva torre de destilación en la Refinería Bahía Blanca."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-21-15-54-0-caputo-anuncio-un-nuevo-proyecto-rigi-en-bahia-por-casi-us-220-millones"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/condenaron-a-luque-cosachov-y-otros-acusados-por-la-muerte-de-maradona/"
         },
         {
           "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/caputo-anuncio-un-nuevo-proyecto-rigi-en-bahia-blanca/"
+          "url": "https://frenteacano.com.ar/juicio-por-maradona-luque-cosachov-y-los-demas-acusados-condenados-pero-en-libertad/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "EDES restableció la luz a más del 90% de los usuarios afectados por el temporal",
+      "resumen": [
+        "La distribuidora eléctrica informó que logró recuperar el suministro en la mayor parte de las zonas dañadas por la tormenta de viento y granizo. Cuadrillas técnicas continúan trabajando de forma ininterrumpida para solucionar los cortes restantes en distintos sectores de la ciudad."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-tras-el-temporal-edes-restablecio-el-servicio-electrico-a-mas-del-90-de-los-usuarios-afectados/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-22-7-53-0-edes-restituyo-el-servicio-a-mas-del-90-de-los-usuarios-afectados-por-el-temporal"
+        },
+        {
+          "medio": "Ingeniero White",
+          "url": "https://www.ingenierowhite.com/2026/12/22/edes-restituyo-el-servicio-a-mas-del-90-de-los-usuarios-afectados-por-el-temporal-de-viento-y-granizo/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "Suspenden por fallas técnicas los trámites de licencias de conducir en Bahía",
+      "resumen": [
+        "Por inconvenientes en el sistema, la dependencia local interrumpió la realización de trámites vinculados a los registros. Solo se mantiene habilitada la entrega de carnets que ya estaban impresos y la toma de exámenes prácticos de manejo."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-22-12-36-0-por-inconvenientes-tecnicos-suspenden-los-tramites-de-licencias-de-conducir"
+        }
+      ]
+    },
+    {
+      "categoria": "Seguridad",
+      "titulo": "Casi seis años de cárcel a un hombre por atropellar y matar a otro en Bahía Blanca",
+      "resumen": [
+        "El Tribunal en lo Criminal N° 3 condenó a Franco Andrés Lembo a 5 años y 9 meses de prisión por la muerte de Cristian Matías Lucero tras una discusión. Un jurado popular lo había declarado culpable de homicidio culposo agravado por la conducción de un vehículo."
+      ],
+      "fuentes": [
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/bahia-blanca-condenaron-a-5-anos-y-9-meses-de-prision-a-un-hombre-por-atropellar-y-matar-a-otro-tras-una-discusion/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/la-hermana-de-cristian-lucero-tras-la-condena-a-lembo-seis-anos-no-valen-una-vida/"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/condenaron-a-un-hombre-por-atropellar-y-matar-a-otro-tras-una-discusion/"
         }
       ]
     }
