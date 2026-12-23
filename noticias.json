@@ -1,102 +1,86 @@
 {
-  "fecha": "Martes 22 de diciembre de 2026",
-  "actualizado": "20:04",
+  "fecha": "Miércoles 23 de diciembre de 2026",
+  "actualizado": "20:03",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Política",
-      "titulo": "Diputados convirtió en ley el Presupuesto 2027 y aprobó el Súper RIGI",
+      "categoria": "Servicios",
+      "titulo": "Cronograma de servicios públicos en Bahía Blanca para el 24 y 25 de diciembre",
       "resumen": [
-        "La Cámara de Diputados sancionó el Presupuesto 2027, que incluye fondos por 9,3 billones de pesos para las universidades nacionales. Además, el oficialismo logró aprobar el Súper RIGI para inversiones mayores a 1.000 millones de dólares y la reforma del régimen de cabotaje y marina mercante."
+        "Con motivo de la Nochebuena y la Navidad, la recolección de residuos, el transporte público y las guardias sanitarias funcionan con esquemas especiales en la ciudad. El servicio de recolección se presta hoy y se retomará el domingo, mientras que los micros circulan con modificaciones horarias."
       ],
       "fuentes": [
         {
-          "medio": "Ámbito",
-          "url": "https://www.ambito.com/politica/el-gobierno-busca-blindar-su-presupuesto-2027-diputados-necesita-que-no-haya-mas-cambios-n6358670"
-        },
-        {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-22-15-46-0-diputados-convirtio-en-ley-el-presupuesto-2027-con-el-aumento-a-las-universidades"
+          "url": "https://www.lanueva.com/nota/2026-12-23-17-22-0-como-funcionaran-los-servicios-en-bahia-blanca-durante-el-24-y-25-de-diciembre"
         },
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/22/diputados-convirtio-en-ley-el-presupuesto-2027-y-el-super-rigi-n536728/"
+          "url": "https://www.labrujula24.com/notas/2026/12/23/asi-sera-la-prestacion-de-servicios-el-24-y-25-de-diciembre-n536897/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/disposicion-de-los-servicios-para-el-24-y-25-de-diciembre/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "El Gobierno postergó hasta febrero la suba del impuesto a los combustibles",
+      "resumen": [
+        "A través de un decreto oficial, el Ejecutivo nacional resolvió aplazar hasta el 1° de febrero de 2027 el aumento en los impuestos a los combustibles líquidos y al dióxido de carbono. La decisión frena temporalmente la presión de estos gravámenes sobre el precio del gasoil y las naftas."
+      ],
+      "fuentes": [
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/"
+        },
+        {
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/el-gobierno-traslado-a-febrero-el-aumento-en-el-impuesto-a-los-combustibles/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "Oficializan un bono extraordinario de hasta 70.000 pesos para jubilados en enero",
+      "resumen": [
+        "El Gobierno nacional formalizó el otorgamiento de un bono previsional de hasta 70.000 pesos correspondiente al cobro de enero de 2027. La medida busca recomponer los ingresos de los beneficiarios al inicio del próximo mes."
+      ],
+      "fuentes": [
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/el-gobierno-oficializo-un-bono-de-hasta-70-000-para-jubilados-en-enero-de-2027/"
+        }
+      ]
+    },
+    {
+      "categoria": "Bahía Blanca",
+      "titulo": "Bahiense del Norte: la fiscalía planea pedir la elevación a juicio de la causa",
+      "resumen": [
+        "La titular de la UFIJ N° 7 adelantó que, tras indagar a los dos imputados, estará en condiciones de solicitar que la causa por la tragedia en el club vaya a juicio oral. Al mismo tiempo, familiares de las víctimas cuestionaron las decisiones y los avances de la fiscal."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-23-9-29-0-bahiense-del-norte-ii-hay-cuestiones-que-tienen-que-resolverse-en-un-debate-dijo-la-fiscal-lara"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/tragedia-en-bahiense-del-norte-cuestionan-la-decision-de-la-fiscal-lara/"
         }
       ]
     },
     {
       "categoria": "Sociedad",
-      "titulo": "Condenaron a los acusados por la muerte de Maradona pero ninguno irá preso",
+      "titulo": "Inundaciones en el Litoral: hay miles de evacuados y rutas cortadas en tres provincias",
       "resumen": [
-        "El Tribunal Oral en lo Criminal N°7 de San Isidro sentenció por homicidio al neurocirujano Leopoldo Luque, a la psiquiatra Agustina Cosachov y al resto de los imputados tras concluir que dejaron morir al exfutbolista. Sin embargo, los jueces determinaron que continuarán en libertad."
+        "Un intenso temporal castiga a Chaco, Corrientes y Formosa, con barrios anegados y caminos interrumpidos. Ante el avance del agua, las fuerzas federales desplegaron operativos especiales de asistencia para auxiliar a los miles de vecinos evacuados."
       ],
       "fuentes": [
         {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/juicio-por-la-muerte-de-maradona-condenaron-al-neurocirujano-luque-a-la-psiquiatra-cosachov-y-a-resto-de-los-acusado-por-homicidio-pero-no-iran-presos/"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/condenaron-a-luque-cosachov-y-otros-acusados-por-la-muerte-de-maradona/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/juicio-por-maradona-luque-cosachov-y-los-demas-acusados-condenados-pero-en-libertad/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "EDES restableció la luz a más del 90% de los usuarios afectados por el temporal",
-      "resumen": [
-        "La distribuidora eléctrica informó que logró recuperar el suministro en la mayor parte de las zonas dañadas por la tormenta de viento y granizo. Cuadrillas técnicas continúan trabajando de forma ininterrumpida para solucionar los cortes restantes en distintos sectores de la ciudad."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-tras-el-temporal-edes-restablecio-el-servicio-electrico-a-mas-del-90-de-los-usuarios-afectados/"
-        },
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-22-7-53-0-edes-restituyo-el-servicio-a-mas-del-90-de-los-usuarios-afectados-por-el-temporal"
-        },
-        {
-          "medio": "Ingeniero White",
-          "url": "https://www.ingenierowhite.com/2026/12/22/edes-restituyo-el-servicio-a-mas-del-90-de-los-usuarios-afectados-por-el-temporal-de-viento-y-granizo/"
-        }
-      ]
-    },
-    {
-      "categoria": "Servicios",
-      "titulo": "Suspenden por fallas técnicas los trámites de licencias de conducir en Bahía",
-      "resumen": [
-        "Por inconvenientes en el sistema, la dependencia local interrumpió la realización de trámites vinculados a los registros. Solo se mantiene habilitada la entrega de carnets que ya estaban impresos y la toma de exámenes prácticos de manejo."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-22-12-36-0-por-inconvenientes-tecnicos-suspenden-los-tramites-de-licencias-de-conducir"
-        }
-      ]
-    },
-    {
-      "categoria": "Seguridad",
-      "titulo": "Casi seis años de cárcel a un hombre por atropellar y matar a otro en Bahía Blanca",
-      "resumen": [
-        "El Tribunal en lo Criminal N° 3 condenó a Franco Andrés Lembo a 5 años y 9 meses de prisión por la muerte de Cristian Matías Lucero tras una discusión. Un jurado popular lo había declarado culpable de homicidio culposo agravado por la conducción de un vehículo."
-      ],
-      "fuentes": [
-        {
-          "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-condenaron-a-5-anos-y-9-meses-de-prision-a-un-hombre-por-atropellar-y-matar-a-otro-tras-una-discusion/"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/la-hermana-de-cristian-lucero-tras-la-condena-a-lembo-seis-anos-no-valen-una-vida/"
-        },
-        {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/condenaron-a-un-hombre-por-atropellar-y-matar-a-otro-tras-una-discusion/"
+          "medio": "Infobae",
+          "url": "https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/"
         }
       ]
     }
