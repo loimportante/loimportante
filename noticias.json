@@ -1,86 +1,90 @@
 {
-  "fecha": "Miércoles 23 de diciembre de 2026",
-  "actualizado": "20:03",
+  "fecha": "Jueves 24 de diciembre de 2026",
+  "actualizado": "20:02",
   "cotizaciones": [],
   "notas": [
     {
       "categoria": "Servicios",
-      "titulo": "Cronograma de servicios públicos en Bahía Blanca para el 24 y 25 de diciembre",
+      "titulo": "Cronograma de servicios municipales y operativos de control en Bahía por las Fiestas",
       "resumen": [
-        "Con motivo de la Nochebuena y la Navidad, la recolección de residuos, el transporte público y las guardias sanitarias funcionan con esquemas especiales en la ciudad. El servicio de recolección se presta hoy y se retomará el domingo, mientras que los micros circulan con modificaciones horarias."
+        "El Municipio informó el esquema de guardias por el asueto del 24 y el feriado del 25 de diciembre, con la suspensión de tareas en el Paso Urbano hasta el 4 de enero. Además, inspectores y policías desplegaron controles fijos y dinámicos de tránsito, alcoholemia y drogas en diferentes puntos de la ciudad."
       ],
       "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-23-17-22-0-como-funcionaran-los-servicios-en-bahia-blanca-durante-el-24-y-25-de-diciembre"
-        },
-        {
-          "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/23/asi-sera-la-prestacion-de-servicios-el-24-y-25-de-diciembre-n536897/"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/disposicion-de-los-servicios-para-el-24-y-25-de-diciembre/"
-        }
-      ]
-    },
-    {
-      "categoria": "Economía",
-      "titulo": "El Gobierno postergó hasta febrero la suba del impuesto a los combustibles",
-      "resumen": [
-        "A través de un decreto oficial, el Ejecutivo nacional resolvió aplazar hasta el 1° de febrero de 2027 el aumento en los impuestos a los combustibles líquidos y al dióxido de carbono. La decisión frena temporalmente la presión de estos gravámenes sobre el precio del gasoil y las naftas."
-      ],
-      "fuentes": [
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/el-gobierno-postergo-hasta-febrero-la-aplicacion-de-los-aumentos-impositivos-sobre-los-combustibles/"
-        },
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/el-gobierno-traslado-a-febrero-el-aumento-en-el-impuesto-a-los-combustibles/"
+          "url": "https://360masnoticias.com/bahia-blanca-navidad-en-la-cuidad-como-funcionaran-los-servicios-municipales/"
+        },
+        {
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/nochebuena-habra-controles-de-alcoholemia-y-drogas-en-distintos-puntos-de-bahia/"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/mas-de-40-inspectores-realizaran-controles-de-transito-durante-la-fiesta-de-navidad/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "Oficializan un bono extraordinario de hasta 70.000 pesos para jubilados en enero",
+      "titulo": "Habrá asueto bancario el 31 de diciembre y la actividad cerrará un día antes",
       "resumen": [
-        "El Gobierno nacional formalizó el otorgamiento de un bono previsional de hasta 70.000 pesos correspondiente al cobro de enero de 2027. La medida busca recomponer los ingresos de los beneficiarios al inicio del próximo mes."
+        "Tras un reclamo gremial, se determinó que el 31 de diciembre habrá asueto, por lo que las entidades bancarias no abrirán sus puertas. La actividad del sistema financiero formal en todo el país concluirá el 30 de diciembre."
       ],
       "fuentes": [
         {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/el-gobierno-oficializo-un-bono-de-hasta-70-000-para-jubilados-en-enero-de-2027/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/24/despues-de-un-reclamo-del-gremio-habra-asueto-para-el-31-de-diciembre-y-no-abriran-los-bancos-n537000/"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titulo": "El Gobierno canceló el último pago del año con el FMI por 332 millones de dólares",
+      "resumen": [
+        "El Ejecutivo completó el cronograma de obligaciones de 2026 con el organismo multilateral con un desembolso de 332 millones de dólares. Con esta cancelación finaliza el calendario anual, antes de encarar compromisos por más de 28.000 millones durante 2027."
+      ],
+      "fuentes": [
+        {
+          "medio": "Perfil",
+          "url": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-24-16-59-0-en-la-vispera-de-navidad-el-gobierno-debio-pagarle-us-332-millones-al-fmi"
         }
       ]
     },
     {
       "categoria": "Bahía Blanca",
-      "titulo": "Bahiense del Norte: la fiscalía planea pedir la elevación a juicio de la causa",
+      "titulo": "Un camión arrancó cables en barrio San Martín y causó un apagón de servicios",
       "resumen": [
-        "La titular de la UFIJ N° 7 adelantó que, tras indagar a los dos imputados, estará en condiciones de solicitar que la causa por la tragedia en el club vaya a juicio oral. Al mismo tiempo, familiares de las víctimas cuestionaron las decisiones y los avances de la fiscal."
+        "Un camión derribó postes y cableado en la intersección de Ingeniero Luiggi y Miñones, dejando sin suministro eléctrico e internet a los vecinos del sector. Una de las estructuras se desplomó sobre un vehículo estacionado, aunque no se registraron heridos de gravedad."
       ],
       "fuentes": [
         {
           "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-23-9-29-0-bahiense-del-norte-ii-hay-cuestiones-que-tienen-que-resolverse-en-un-debate-dijo-la-fiscal-lara"
+          "url": "https://www.lanueva.com/nota/2026-12-24-16-37-0-susto-y-cortes-de-servicios-en-el-barrio-san-martin-un-camion-derribo-postes-y-cables-y-uno-cayo-sobre-un-auto"
         },
         {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/tragedia-en-bahiense-del-norte-cuestionan-la-decision-de-la-fiscal-lara/"
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/barrio-san-martin-un-camion-dejo-sin-luz-e-internet-a-todo-el-sector/"
         }
       ]
     },
     {
-      "categoria": "Sociedad",
-      "titulo": "Inundaciones en el Litoral: hay miles de evacuados y rutas cortadas en tres provincias",
+      "categoria": "Deportes",
+      "titulo": "Leandro N. Alem se consagró campeón del básquet bahiense tras 46 años",
       "resumen": [
-        "Un intenso temporal castiga a Chaco, Corrientes y Formosa, con barrios anegados y caminos interrumpidos. Ante el avance del agua, las fuerzas federales desplegaron operativos especiales de asistencia para auxiliar a los miles de vecinos evacuados."
+        "El club verdirrojo superó a Napostá por 70 a 68 en la definición del certamen de Primera División masculina y volvió a coronarse en la Liga del Sur. El conjunto guiado por Hernán Jasen cortó una racha de más de cuatro décadas sin títulos."
       ],
       "fuentes": [
         {
-          "medio": "Infobae",
-          "url": "https://www.infobae.com/sociedad/2026/12/23/siguen-los-operativos-por-las-inundaciones-que-golpean-al-litoral-hay-miles-de-evacuados-y-crece-la-preocupacion/"
+          "medio": "BVC Noticias",
+          "url": "https://bvcnoticias.com.ar/2026/12/l-n-alem-volvio-a-ser-campeon-despues-de-46-anos/"
+        },
+        {
+          "medio": "De la Bahía Noticias",
+          "url": "https://www.delabahia.com.ar/alem-se-consagro-campeon-de-la-temporada-2026-del-basquet-bahiense/"
         }
       ]
     }
