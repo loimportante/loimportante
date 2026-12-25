@@ -1,90 +1,94 @@
 {
-  "fecha": "Jueves 24 de diciembre de 2026",
-  "actualizado": "20:02",
+  "fecha": "Viernes 25 de diciembre de 2026",
+  "actualizado": "20:01",
   "cotizaciones": [],
   "notas": [
     {
-      "categoria": "Servicios",
-      "titulo": "Cronograma de servicios municipales y operativos de control en Bahía por las Fiestas",
+      "categoria": "Clima",
+      "titulo": "Rige un alerta por tormentas fuertes, ráfagas y ocasional granizo en Bahía y la región",
       "resumen": [
-        "El Municipio informó el esquema de guardias por el asueto del 24 y el feriado del 25 de diciembre, con la suspensión de tareas en el Paso Urbano hasta el 4 de enero. Además, inspectores y policías desplegaron controles fijos y dinámicos de tránsito, alcoholemia y drogas en diferentes puntos de la ciudad."
+        "El Servicio Meteorológico Nacional emitió un aviso a muy corto plazo que abarca a Bahía Blanca y a los distritos vecinos de Villarino, Puan y Tornquist. Se pronostican lluvias intensas, fuerte actividad eléctrica y ráfagas de viento."
+      ],
+      "fuentes": [
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-25-14-4-0-alerta-en-bahia-blanca-y-la-region-por-tormentas-fuertes-rafagas-y-ocasional-caida-de-granizo"
+        },
+        {
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/25/emiten-alerta-por-tormentas-fuertes-y-posible-caida-de-granizo-n537094/"
+        }
+      ]
+    },
+    {
+      "categoria": "Servicios",
+      "titulo": "El transporte público de Bahía Blanca pasa a circular con frecuencia de verano",
+      "resumen": [
+        "A partir de este sábado 26 de diciembre, las líneas de colectivos locales comenzarán a prestar servicio con el cronograma estival. Los usuarios pueden consultar los recorridos y horarios correspondientes a través del sitio gpsbahia.com.ar."
       ],
       "fuentes": [
         {
           "medio": "360 Más Noticias",
-          "url": "https://360masnoticias.com/bahia-blanca-navidad-en-la-cuidad-como-funcionaran-los-servicios-municipales/"
-        },
-        {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/nochebuena-habra-controles-de-alcoholemia-y-drogas-en-distintos-puntos-de-bahia/"
-        },
-        {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/mas-de-40-inspectores-realizaran-controles-de-transito-durante-la-fiesta-de-navidad/"
+          "url": "https://360masnoticias.com/bahia-blanca-nueva-frecuencia-para-el-transporte-publico/"
         }
       ]
     },
     {
       "categoria": "Economía",
-      "titulo": "Habrá asueto bancario el 31 de diciembre y la actividad cerrará un día antes",
+      "titulo": "Las ventas minoristas de Navidad apenas subieron 0,1% sostenidas por las promociones",
       "resumen": [
-        "Tras un reclamo gremial, se determinó que el 31 de diciembre habrá asueto, por lo que las entidades bancarias no abrirán sus puertas. La actividad del sistema financiero formal en todo el país concluirá el 30 de diciembre."
+        "Según informó la CAME, el comercio minorista pyme registró una suba interanual prácticamente nula a precios constantes. La mayoría de los locales apeló a descuentos especiales y financiamiento con tarjetas para incentivar las compras, con un gasto promedio de $65.173."
       ],
       "fuentes": [
+        {
+          "medio": "El Cronista",
+          "url": "https://www.cronista.com/economia-politica/navidad-sin-repunte-del-consumo-las-ventas-crecieron-apenas-01-y-el-credito-fue-protagonista/"
+        },
+        {
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-25-19-26-0-las-ventas-navidenas-apenas-crecieron-y-reflejaron-el-consumo-cauteloso-de-las-familias"
+        },
         {
           "medio": "La Brújula 24",
-          "url": "https://www.labrujula24.com/notas/2026/12/24/despues-de-un-reclamo-del-gremio-habra-asueto-para-el-31-de-diciembre-y-no-abriran-los-bancos-n537000/"
+          "url": "https://www.labrujula24.com/notas/2026/12/25/las-ventas-navidenas-apenas-crecieron-y-estuvieron-sostenidas-por-las-promociones-n537117/"
         }
       ]
     },
     {
-      "categoria": "Economía",
-      "titulo": "El Gobierno canceló el último pago del año con el FMI por 332 millones de dólares",
+      "categoria": "Sociedad",
+      "titulo": "Nación giró $19.500 millones a cinco provincias afectadas por graves inundaciones",
       "resumen": [
-        "El Ejecutivo completó el cronograma de obligaciones de 2026 con el organismo multilateral con un desembolso de 332 millones de dólares. Con esta cancelación finaliza el calendario anual, antes de encarar compromisos por más de 28.000 millones durante 2027."
+        "El Gobierno nacional transfirió fondos de asistencia a Formosa, Chaco, Corrientes, Misiones y Córdoba para responder a las crecidas provocadas por el fenómeno de El Niño. La situación de emergencia mantiene a más de 10.000 personas evacuadas en esas regiones."
       ],
       "fuentes": [
         {
-          "medio": "Perfil",
-          "url": "https://www.perfil.com/economia/el-gobierno-pago-usd-332-millones-al-fmi-en-navidad-y-enfrenta-vencimientos-por-mas-de-usd-28.000-millones-en-2027-aOa0i0I6FMaL"
+          "medio": "Ámbito",
+          "url": "https://www.ambito.com/economia/nacion-giro-19500-millones-cinco-provincias-reforzar-las-respuestas-las-inundaciones-n6359741"
         },
         {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-24-16-59-0-en-la-vispera-de-navidad-el-gobierno-debio-pagarle-us-332-millones-al-fmi"
-        }
-      ]
-    },
-    {
-      "categoria": "Bahía Blanca",
-      "titulo": "Un camión arrancó cables en barrio San Martín y causó un apagón de servicios",
-      "resumen": [
-        "Un camión derribó postes y cableado en la intersección de Ingeniero Luiggi y Miñones, dejando sin suministro eléctrico e internet a los vecinos del sector. Una de las estructuras se desplomó sobre un vehículo estacionado, aunque no se registraron heridos de gravedad."
-      ],
-      "fuentes": [
-        {
-          "medio": "La Nueva",
-          "url": "https://www.lanueva.com/nota/2026-12-24-16-37-0-susto-y-cortes-de-servicios-en-el-barrio-san-martin-un-camion-derribo-postes-y-cables-y-uno-cayo-sobre-un-auto"
-        },
-        {
-          "medio": "Frente a Cano",
-          "url": "https://frenteacano.com.ar/barrio-san-martin-un-camion-dejo-sin-luz-e-internet-a-todo-el-sector/"
+          "medio": "360 Más Noticias",
+          "url": "https://360masnoticias.com/por-las-inundaciones-el-gobierno-le-giro-19-500-millones-a-cinco-provincias-afectadas/"
         }
       ]
     },
     {
       "categoria": "Deportes",
-      "titulo": "Leandro N. Alem se consagró campeón del básquet bahiense tras 46 años",
+      "titulo": "La AFA aumentó un 20% el valor de las entradas generales para el fútbol argentino",
       "resumen": [
-        "El club verdirrojo superó a Napostá por 70 a 68 en la definición del certamen de Primera División masculina y volvió a coronarse en la Liga del Sur. El conjunto guiado por Hernán Jasen cortó una racha de más de cuatro décadas sin títulos."
+        "La entidad rectora publicó en su último Boletín un incremento en los precios que rige para la Liga Profesional y todas las categorías de ascenso. El ajuste alcanza también a los boletos de jubilados, pensionados, menores, futsal y la disciplina femenina."
       ],
       "fuentes": [
         {
-          "medio": "BVC Noticias",
-          "url": "https://bvcnoticias.com.ar/2026/12/l-n-alem-volvio-a-ser-campeon-despues-de-46-anos/"
+          "medio": "La Nueva",
+          "url": "https://www.lanueva.com/nota/2026-12-25-16-50-0-la-afa-aumento-un-20-el-valor-de-la-entrada-general-en-la-liga-profesional-cuanto-costara"
         },
         {
-          "medio": "De la Bahía Noticias",
-          "url": "https://www.delabahia.com.ar/alem-se-consagro-campeon-de-la-temporada-2026-del-basquet-bahiense/"
+          "medio": "La Brújula 24",
+          "url": "https://www.labrujula24.com/notas/2026/12/25/la-afa-aumento-un-20-el-valor-de-la-entrada-general-en-la-liga-profesional-n537107/"
+        },
+        {
+          "medio": "Frente a Cano",
+          "url": "https://frenteacano.com.ar/la-afa-aumento-un-20-el-valor-de-la-entrada-general-en-la-liga-profesional/"
         }
       ]
     }
